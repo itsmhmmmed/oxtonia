@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All visible copy lives in `src/lib/i18n.ts` as a FR dictionary with an EN dictionary typed against it; components read text via `useLang()` so both languages stay in sync.
+- The landing page is one long scrolling page at `/` with in-page anchor sections, as the brief explicitly requested.
+- Landing sections live in `src/components/landing/`; animated visuals read colors from CSS tokens rather than hardcoding them.

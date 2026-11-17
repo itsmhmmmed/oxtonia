@@ -1,23 +1,71 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useEffect, useMemo, useState } from "react";
+import { LangContext, dictionaries, type Lang } from "@/lib/i18n";
+import { Navbar } from "@/components/landing/Navbar";
+import { Hero } from "@/components/landing/Hero";
+import {
+  Audience,
+  Concept,
+  Ecosystem,
+  Labs,
+  Modes,
+  Principles,
+  Problem,
+  Traceability,
+  Video,
+} from "@/components/landing/Sections";
+import { Contact } from "@/components/landing/Contact";
+import { Footer } from "@/components/landing/Footer";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const TITLE = "OXTONIA AI Model Factory — Where Minds Create Value";
+const DESCRIPTION =
+  "Concevoir, expérimenter et documenter vos modèles d’IA dans un environnement unique, avec des résultats traçables et reproductibles. Six Labs, un socle commun.";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESCRIPTION },
+      { property: "og:type", content: "website" },
+      { property: "og:locale", content: "fr_FR" },
+      { property: "og:locale:alternate", content: "en_GB" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: TITLE },
+      { name: "twitter:description", content: DESCRIPTION },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
+  const [lang, setLang] = useState<Lang>("fr");
+  const value = useMemo(() => ({ lang, setLang, t: dictionaries[lang] }), [lang]);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <LangContext.Provider value={value}>
+      <div className="relative overflow-x-clip">
+        <Navbar />
+        <main>
+          <Hero />
+          <Problem />
+          <Concept />
+          <Labs />
+          <Video />
+          <Modes />
+          <Traceability />
+          <Audience />
+          <Principles />
+          <Ecosystem />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
+    </LangContext.Provider>
   );
 }
