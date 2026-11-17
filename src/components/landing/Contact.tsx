@@ -1,5 +1,5 @@
 import { useState, type FormEvent, type ReactNode } from "react";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLang } from "@/lib/i18n";
 import {
@@ -102,24 +102,30 @@ export function Contact() {
                 </Field>
               </div>
               <Field id="profile" label={c.profile} error={errors.profile && c.errors.profile}>
-                <select
-                  id="profile"
-                  name="profile"
-                  className="field appearance-none"
-                  value={values.profile}
-                  onChange={update("profile")}
-                  aria-invalid={!!errors.profile}
-                  aria-describedby={errors.profile ? "profile-error" : undefined}
-                >
-                  <option value="" disabled>
-                    {c.profilePh}
-                  </option>
-                  {PROFILES.map((p) => (
-                    <option key={p} value={p} className="bg-navy text-foreground">
-                      {c.profiles[p]}
+                <div className="relative">
+                  <select
+                    id="profile"
+                    name="profile"
+                    className="field appearance-none pr-10"
+                    value={values.profile}
+                    onChange={update("profile")}
+                    aria-invalid={!!errors.profile}
+                    aria-describedby={errors.profile ? "profile-error" : undefined}
+                  >
+                    <option value="" disabled>
+                      {c.profilePh}
                     </option>
-                  ))}
-                </select>
+                    {PROFILES.map((p) => (
+                      <option key={p} value={p} className="bg-navy text-foreground">
+                        {c.profiles[p]}
+                      </option>
+                    ))}
+                  </select>
+                  <ChevronDown
+                    aria-hidden
+                    className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+                  />
+                </div>
               </Field>
               <Field id="message" label={c.message}>
                 <textarea
