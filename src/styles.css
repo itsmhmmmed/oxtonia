@@ -9,16 +9,13 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Newsreader", ui-serif, Georgia, serif;
 
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --radius-2xl: calc(var(--radius) + 8px);
-  --radius-3xl: calc(var(--radius) + 12px);
-  --radius-4xl: calc(var(--radius) + 16px);
+  --radius-xl: calc(var(--radius) + 2px);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -53,69 +50,54 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
 
-  --color-amber: var(--amber);
-  --color-amber-glow: var(--amber-glow);
-  --color-cyan: var(--cyan);
-  --color-cyan-glow: var(--cyan-glow);
-  --color-navy: var(--navy);
-  --color-navy-deep: var(--navy-deep);
-  --color-success: var(--success);
+  --color-trace: var(--trace);
 }
 
-/* OXTONIA — dark cinematic palette (navy / amber / cyan). The site is dark-only. */
+/*
+ * OXTONIA — four colors plus one trace color. Dark-only.
+ * Amber (--trace / --primary) is reserved for the page trace line and the primary button.
+ */
 :root {
-  --radius: 0.875rem;
+  --radius: 0.25rem;
 
-  --navy-deep: oklch(0.175 0.05 266);   /* #0A1128 */
-  --navy: oklch(0.235 0.07 266);        /* #0F1B3D */
-  --amber: oklch(0.785 0.158 72);       /* #F5A623 */
-  --amber-glow: oklch(0.86 0.13 82);
-  --cyan: oklch(0.8 0.13 212);          /* #22D3EE */
-  --cyan-glow: oklch(0.88 0.09 205);
-  --success: oklch(0.8 0.15 160);
+  --midnight: oklch(0.207 0.054 266);   /* #0C1630 background */
+  --deep-line: oklch(0.322 0.076 270);  /* #24305A borders, dividers */
+  --mist: oklch(0.678 0.051 268);       /* #8A97B8 secondary text */
+  --signal: oklch(0.95 0.024 270);      /* #E8EEFF primary text */
+  --trace: oklch(0.776 0.148 69.4);     /* #F2A33A trace + primary button only */
 
-  --background: var(--navy-deep);
-  --foreground: oklch(0.96 0.01 250);
-  --card: oklch(0.25 0.06 266);
-  --card-foreground: var(--foreground);
-  --popover: oklch(0.22 0.06 266);
-  --popover-foreground: var(--foreground);
-  --primary: var(--amber);
-  --primary-foreground: oklch(0.2 0.05 266);
-  --secondary: oklch(0.28 0.06 266);
-  --secondary-foreground: var(--foreground);
-  --muted: oklch(0.27 0.05 266);
-  --muted-foreground: oklch(0.74 0.035 255);
-  --accent: oklch(0.3 0.07 250);
-  --accent-foreground: var(--foreground);
-  --destructive: oklch(0.68 0.2 25);
-  --destructive-foreground: var(--foreground);
-  --border: oklch(0.96 0.01 250 / 10%);
-  --input: oklch(0.96 0.01 250 / 14%);
-  --ring: var(--cyan);
-  --chart-1: var(--amber);
-  --chart-2: var(--cyan);
-  --chart-3: oklch(0.7 0.1 250);
-  --chart-4: oklch(0.82 0.12 120);
-  --chart-5: oklch(0.7 0.15 30);
-  --sidebar: var(--navy);
-  --sidebar-foreground: var(--foreground);
-  --sidebar-primary: var(--amber);
-  --sidebar-primary-foreground: var(--primary-foreground);
-  --sidebar-accent: var(--accent);
-  --sidebar-accent-foreground: var(--foreground);
-  --sidebar-border: var(--border);
-  --sidebar-ring: var(--cyan);
-
-  --gradient-page: radial-gradient(1200px 700px at 80% -10%, color-mix(in oklab, var(--cyan) 12%, transparent), transparent 60%),
-    radial-gradient(900px 600px at -10% 30%, color-mix(in oklab, var(--amber) 7%, transparent), transparent 60%),
-    linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 45%, var(--navy-deep) 100%);
-  --gradient-amber: linear-gradient(135deg, var(--amber) 0%, var(--amber-glow) 100%);
-  --gradient-cyan: linear-gradient(135deg, var(--cyan) 0%, var(--cyan-glow) 100%);
-  --gradient-signal: linear-gradient(90deg, var(--cyan), var(--amber));
-  --shadow-amber: 0 10px 40px -10px color-mix(in oklab, var(--amber) 55%, transparent);
-  --shadow-cyan: 0 10px 50px -12px color-mix(in oklab, var(--cyan) 45%, transparent);
-  --shadow-card: 0 30px 60px -30px oklch(0.05 0.03 266 / 80%);
+  --background: var(--midnight);
+  --foreground: var(--signal);
+  --card: var(--midnight);
+  --card-foreground: var(--signal);
+  --popover: var(--midnight);
+  --popover-foreground: var(--signal);
+  --primary: var(--trace);
+  --primary-foreground: var(--midnight);
+  --secondary: var(--deep-line);
+  --secondary-foreground: var(--signal);
+  --muted: var(--deep-line);
+  --muted-foreground: var(--mist);
+  --accent: var(--deep-line);
+  --accent-foreground: var(--signal);
+  --destructive: var(--signal);
+  --destructive-foreground: var(--midnight);
+  --border: var(--deep-line);
+  --input: var(--deep-line);
+  --ring: var(--mist);
+  --chart-1: var(--signal);
+  --chart-2: var(--mist);
+  --chart-3: var(--deep-line);
+  --chart-4: var(--signal);
+  --chart-5: var(--mist);
+  --sidebar: var(--midnight);
+  --sidebar-foreground: var(--signal);
+  --sidebar-primary: var(--trace);
+  --sidebar-primary-foreground: var(--midnight);
+  --sidebar-accent: var(--deep-line);
+  --sidebar-accent-foreground: var(--signal);
+  --sidebar-border: var(--deep-line);
+  --sidebar-ring: var(--mist);
 }
 
 @layer base {
@@ -128,21 +110,25 @@
   }
   body {
     background-color: var(--color-background);
-    background-image: var(--gradient-page);
-    background-attachment: fixed;
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
   }
   h1, h2, h3 {
     font-family: var(--font-display);
-    letter-spacing: -0.02em;
+    font-weight: 400;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
   }
   section[id] {
-    scroll-margin-top: 5.5rem;
+    scroll-margin-top: 4.5rem;
   }
   ::selection {
-    background: color-mix(in oklab, var(--amber) 40%, transparent);
+    background: var(--deep-line);
+  }
+  :focus-visible {
+    outline: 1px solid var(--signal);
+    outline-offset: 3px;
   }
 }
 
@@ -150,153 +136,55 @@
   html { scroll-behavior: auto; }
 }
 
-/* ---------- Surfaces ---------- */
-@utility glass {
-  background: color-mix(in oklab, var(--card) 45%, transparent);
-  border: 1px solid var(--border);
-  backdrop-filter: blur(18px) saturate(140%);
-  box-shadow: var(--shadow-card), inset 0 1px 0 oklch(1 0 0 / 6%);
-}
-
-@utility glass-strong {
-  background: color-mix(in oklab, var(--navy-deep) 72%, transparent);
-  border-bottom: 1px solid var(--border);
-  backdrop-filter: blur(20px) saturate(150%);
-}
-
-@utility card-hover {
-  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.4s, box-shadow 0.4s;
-  &:hover {
-    transform: translateY(-4px);
-    border-color: color-mix(in oklab, var(--cyan) 40%, transparent);
-    box-shadow: var(--shadow-card), var(--shadow-cyan);
-  }
-}
-
+/* ---------- Form field ---------- */
 @utility field {
   width: 100%;
   border-radius: var(--radius-md);
   border: 1px solid var(--input);
-  background: color-mix(in oklab, var(--navy-deep) 55%, transparent);
-  padding: 0.75rem 1rem;
+  background: transparent;
+  padding: 0.75rem 0.9rem;
   font-size: 0.95rem;
   color: var(--foreground);
-  transition: border-color 0.2s, box-shadow 0.2s;
+  transition: border-color 0.2s;
   &::placeholder { color: var(--muted-foreground); }
   &:focus {
     outline: none;
-    border-color: var(--cyan);
-    box-shadow: 0 0 0 3px color-mix(in oklab, var(--cyan) 22%, transparent);
+    border-color: var(--mist);
   }
-  &[aria-invalid="true"] { border-color: var(--destructive); }
+  &[aria-invalid="true"] { border-color: var(--signal); }
 }
 
-/* ---------- Type ---------- */
-@utility text-gradient-amber {
-  background: var(--gradient-amber);
-  background-clip: text;
-  color: transparent;
-}
-@utility text-gradient-signal {
-  background: var(--gradient-signal);
-  background-clip: text;
-  color: transparent;
-}
-@utility eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-family: var(--font-sans);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--cyan);
-  &::before {
-    content: "";
-    width: 1.75rem;
-    height: 1px;
-    background: var(--gradient-signal);
-  }
-}
-
-/* ---------- Effects ---------- */
-@utility bg-gradient-amber { background-image: var(--gradient-amber); }
-@utility bg-gradient-signal { background-image: var(--gradient-signal); }
-@utility shadow-amber { box-shadow: var(--shadow-amber); }
-@utility shadow-cyan { box-shadow: var(--shadow-cyan); }
-
-@utility glow-orb {
-  background: radial-gradient(circle at center,
-    color-mix(in oklab, var(--cyan) 28%, transparent) 0%,
-    color-mix(in oklab, var(--amber) 10%, transparent) 35%,
-    transparent 70%);
-  filter: blur(20px);
-}
-
-@utility grid-lines {
-  background-image:
-    linear-gradient(to right, oklch(1 0 0 / 4%) 1px, transparent 1px),
-    linear-gradient(to bottom, oklch(1 0 0 / 4%) 1px, transparent 1px);
-  background-size: 64px 64px;
-  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
-}
-
-@utility divider-glow {
-  height: 1px;
-  background: linear-gradient(90deg, transparent, color-mix(in oklab, var(--cyan) 50%, transparent), transparent);
-}
-
-/* Scroll reveal */
-@utility reveal {
-  opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.9s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
-  transition-delay: var(--reveal-delay, 0ms);
-  &[data-visible="true"] {
-    opacity: 1;
-    transform: none;
+/* ---------- Hero sphere: fragments assemble once, then stay still ---------- */
+@utility sphere-frag {
+  opacity: var(--o, 1);
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform 1.5s cubic-bezier(0.7, 0, 0.18, 1),
+    opacity 1.5s cubic-bezier(0.7, 0, 0.18, 1);
+  transition-delay: var(--d, 0ms);
+  [data-state="scattered"] & {
+    transform: var(--from);
+    opacity: 0.16;
   }
   @media (prefers-reduced-motion: reduce) {
-    opacity: 1;
-    transform: none;
-    transition: none;
+    [data-state] & {
+      transform: none;
+      opacity: var(--o, 1);
+      transition: none;
+    }
   }
 }
 
-/* Traceability chain */
-@utility chain-track {
-  position: relative;
-  height: 2px;
-  background: color-mix(in oklab, var(--foreground) 10%, transparent);
-  overflow: hidden;
-  &::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: var(--gradient-signal);
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 1.2s cubic-bezier(0.6, 0, 0.2, 1);
-    transition-delay: var(--chain-delay, 0ms);
+@utility sphere-node {
+  opacity: var(--o, 1);
+  transition: opacity 0.6s ease-out;
+  transition-delay: var(--d, 0ms);
+  [data-state="scattered"] & { opacity: 0; }
+  @media (prefers-reduced-motion: reduce) {
+    [data-state] & {
+      opacity: var(--o, 1);
+      transition: none;
+    }
   }
-  [data-visible="true"] &::after { transform: scaleX(1); }
-}
-
-@utility chain-pulse {
-  animation: chain-pulse 2.8s ease-in-out infinite;
-}
-
-@utility float-slow {
-  animation: float-slow 9s ease-in-out infinite;
-}
-
-@keyframes chain-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--success) 45%, transparent); }
-  50% { box-shadow: 0 0 0 12px transparent; }
-}
-
-@keyframes float-slow {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
 }

@@ -5,10 +5,11 @@ export type Lang = "fr" | "en";
 const fr = {
   meta: {
     sphereLabel:
-      "Sphère lumineuse de nœuds connectés, symbole des méthodes d’IA reliées entre elles",
+      "Des fragments épars se rassemblent en une sphère de nœuds reliés, image des méthodes d’IA réunies",
     langToggle: "Changer de langue",
     menu: "Ouvrir le menu",
     closeMenu: "Fermer le menu",
+    expand: "Afficher la description",
   },
   nav: {
     concept: "Concept",
@@ -19,17 +20,15 @@ const fr = {
     cta: "Demander un accès",
   },
   hero: {
-    eyebrow: "AI Model Factory · Plateforme en développement",
-    titleA: "L’intelligence artificielle ne manque pas d’algorithmes.",
-    titleB: "Elle manque de clarté.",
+    label: "AI Model Factory, plateforme en développement",
+    title: "L’intelligence artificielle ne manque pas d’algorithmes. Elle manque de clarté.",
     subtitle:
-      "OXTONIA AI Model Factory est un environnement unique pour concevoir, expérimenter et documenter vos modèles d’IA, avec des résultats traçables et reproductibles.",
+      "OXTONIA AI Model Factory réunit en un seul environnement la conception, l’expérimentation et la documentation de vos modèles d’IA. Chaque résultat reste traçable et reproductible.",
     primary: "Demander un accès",
-    secondary: "Voir la vidéo",
-    scroll: "Défiler",
+    secondary: "Regarder le film de 60 secondes",
   },
   problem: {
-    eyebrow: "Le constat",
+    label: "Le constat",
     title: "Trois questions que toute démarche d’IA finit par poser",
     items: [
       {
@@ -42,60 +41,83 @@ const fr = {
       },
       {
         title: "Vos résultats sont-ils reproductibles ?",
-        text: "Sans historique des données et des paramètres, un résultat ne peut pas être reproduit.",
+        text: "Sans historique des données et des paramètres, personne ne peut reproduire un résultat.",
       },
     ],
   },
   concept: {
-    eyebrow: "Le concept",
+    label: "Le concept",
     title: "Une usine à modèles, multi-paradigme par nature",
     quote:
-      "L’IA ne se résume pas aux réseaux de neurones. Selon le problème, il faut prédire, raisonner, décider sous contrainte ou optimiser. Chaque approche garde sa place.",
+      "L’IA ne se résume pas aux réseaux de neurones. Selon le problème, vous devez prédire, raisonner, décider sous contrainte ou optimiser. Chaque approche garde sa place.",
+    paradigmsLabel: "Quatre façons de résoudre un problème",
     paradigms: ["Prédire", "Raisonner", "Décider", "Optimiser"],
     engineTitle: "Common Intelligence Engine",
-    engineText: "Le socle commun qui relie tous les Labs et assure la continuité de chaque projet.",
+    engineText: "Le socle commun relie tous les Labs et suit chaque projet d’un Lab à l’autre.",
     engineFeatures: [
       {
         title: "Identification des ressources",
-        text: "Données, modèles et auteurs clairement référencés.",
+        text: "Il référence clairement les données, les modèles et leurs auteurs.",
       },
-      { title: "Historique des projets", text: "Chaque étape et chaque version conservées." },
-      { title: "Documentation", text: "Hypothèses et choix méthodologiques explicites." },
+      { title: "Historique des projets", text: "Il conserve chaque étape et chaque version." },
+      {
+        title: "Documentation",
+        text: "Il rend explicites les hypothèses et les choix de méthode.",
+      },
     ],
   },
   labs: {
-    eyebrow: "Les six Labs",
+    label: "Les six Labs",
     title: "Chaque famille de méthodes a son laboratoire",
-    subtitle: "Six environnements spécialisés, reliés par un même socle.",
+    subtitle:
+      "Six environnements spécialisés, reliés par le même socle. Ouvrez un Lab pour lire ce qu’il fait.",
     items: [
-      { name: "Data Lab", text: "Préparer, documenter et générer des données." },
-      { name: "Learning & Neuronal Lab", text: "Machine learning et deep learning." },
+      {
+        name: "Data Lab",
+        question: "Mes données sont-elles prêtes à l’emploi ?",
+        text: "Préparez, documentez et générez des données. Chaque jeu de données garde sa source et l’historique de ses transformations.",
+      },
+      {
+        name: "Learning & Neuronal Lab",
+        question: "Quel modèle apprend le mieux de mes données ?",
+        text: "Entraînez et comparez des modèles de machine learning et de deep learning, paramètres consignés.",
+      },
       {
         name: "Intelligent Reasoning Lab",
-        text: "Règles, probabilités, logique floue, décision multicritère, optimisation.",
+        question: "Comment décider quand les règles et l’incertitude comptent ?",
+        text: "Combinez règles, probabilités, logique floue, décision multicritère et optimisation.",
       },
-      { name: "NLP & LLM Lab", text: "Langage, modèles génératifs et assistants." },
-      { name: "Hybrid AI Lab", text: "Combiner plusieurs approches quand c’est justifié." },
+      {
+        name: "NLP & LLM Lab",
+        question: "Comment faire travailler un modèle de langage sur mes textes ?",
+        text: "Travaillez le langage avec des modèles génératifs et construisez des assistants.",
+      },
+      {
+        name: "Hybrid AI Lab",
+        question: "Faut-il combiner plusieurs approches ?",
+        text: "Associez plusieurs familles de méthodes, et seulement quand le problème le justifie.",
+      },
       {
         name: "Deployment & Frugal AI Lab",
-        text: "Modèles légers et exploitables, y compris sur appareils Edge.",
+        question: "Mon modèle peut-il tourner sur un petit appareil ?",
+        text: "Allégez vos modèles pour les exploiter, y compris sur des appareils Edge.",
       },
     ],
   },
   video: {
-    eyebrow: "Vidéo",
+    label: "Vidéo",
     title: "Découvrez OXTONIA en 60 secondes",
-    placeholder: "La vidéo de présentation sera ajoutée prochainement.",
-    playLabel: "Vidéo de présentation d’OXTONIA",
+    placeholder: "Le film de présentation sera ajouté prochainement.",
+    playLabel: "Film de présentation d’OXTONIA",
   },
   modes: {
-    eyebrow: "Trois façons de travailler",
-    title:
-      "Étudiant, chercheur, ingénieur : choisissez votre niveau, sans jamais cacher vos hypothèses.",
+    label: "Trois façons de travailler",
+    title: "Choisissez votre niveau. Vos hypothèses restent visibles à chaque étape.",
+    tabsLabel: "Modes de travail",
     items: [
       {
         name: "NoCode",
-        lead: "Composer une expérience visuellement, étape par étape.",
+        lead: "Composez une expérience visuellement, étape par étape.",
         points: [
           "Parcours guidés",
           "Hypothèses visibles à chaque étape",
@@ -104,12 +126,12 @@ const fr = {
       },
       {
         name: "LowCode",
-        lead: "Ajuster les étapes clés avec des blocs paramétrables.",
+        lead: "Ajustez les étapes clés avec des blocs paramétrables.",
         points: ["Blocs configurables", "Scripts ciblés", "Comparaison de méthodes"],
       },
       {
         name: "Code",
-        lead: "Accéder à l’ensemble du pipeline et l’étendre librement.",
+        lead: "Accédez à tout le pipeline et étendez-le librement.",
         points: [
           "Contrôle complet des paramètres",
           "Extension par le code",
@@ -119,11 +141,11 @@ const fr = {
     ],
   },
   trace: {
-    eyebrow: "Traçabilité",
+    label: "Traçabilité",
     title: "Chaque donnée, chaque paramètre, chaque résultat reste traçable et reproductible.",
     steps: ["Donnée", "Modèle", "Résultat"],
     verified: "Reproductible",
-    fairIntro: "Les projets s’appuient sur les principes FAIR :",
+    fairIntro: "Les projets suivent les principes FAIR.",
     fair: [
       { letter: "F", word: "Faciles à trouver" },
       { letter: "A", word: "Accessibles" },
@@ -132,42 +154,42 @@ const fr = {
     ],
   },
   audience: {
-    eyebrow: "Pour qui",
+    label: "Pour qui",
     title: "Une plateforme pour chaque façon de faire de la science",
     items: [
       {
         name: "Étudiants",
-        text: "Comprendre les méthodes en les manipulant, hypothèses comprises.",
+        text: "Comprenez les méthodes en les manipulant, hypothèses comprises.",
       },
       {
         name: "Chercheurs",
-        text: "Comparer des approches et partager des résultats reproductibles.",
+        text: "Comparez des approches et partagez des résultats reproductibles.",
       },
       {
         name: "Ingénieurs",
-        text: "Prototyper, évaluer et déployer des modèles adaptés au terrain.",
+        text: "Prototypez, évaluez et déployez des modèles adaptés au terrain.",
       },
-      { name: "Organisations", text: "Explorer des solutions d’IA documentées et maîtrisées." },
+      { name: "Organisations", text: "Explorez des solutions d’IA documentées et maîtrisées." },
     ],
   },
   principles: {
-    eyebrow: "Nos principes",
+    label: "Nos principes",
     items: [
-      "L’humain reste responsable",
-      "Frugalité",
-      "Respect de la propriété intellectuelle et reconnaissance des auteurs",
+      "L’humain reste responsable.",
+      "Frugalité.",
+      "Respect de la propriété intellectuelle et reconnaissance des auteurs.",
     ],
   },
   ecosystem: {
-    eyebrow: "Écosystème",
+    label: "Écosystème",
     title: "La composante scientifique de l’écosystème OXTONIA",
-    text: "AI Model Factory s’inscrit dans un ensemble de plateformes complémentaires, dédiées à la recherche, à la formation et à l’usage responsable de l’IA.",
-    core: "AI Model Factory",
+    text: "AI Model Factory fait partie d’un ensemble de plateformes complémentaires, consacrées à la recherche, à la formation et à l’usage responsable de l’IA.",
+    current: "cette plateforme",
   },
   cta: {
-    eyebrow: "Accès anticipé",
+    label: "Accès anticipé",
     title: "Une communauté qui partage, qui crée, dans le respect de chaque contribution.",
-    subtitle: "Demandez un accès anticipé et suivez le développement de la plateforme.",
+    subtitle: "Demandez un accès anticipé. Nous vous écrirons à l’ouverture des premiers accès.",
     name: "Nom",
     namePh: "Votre nom",
     email: "E-mail",
@@ -182,20 +204,20 @@ const fr = {
     },
     message: "Message",
     messagePh: "Parlez-nous de votre projet ou de vos attentes (facultatif)",
-    submit: "Envoyer la demande",
+    submit: "Demander un accès",
     errors: {
       name: "Indiquez votre nom.",
       email: "Indiquez une adresse e-mail valide.",
       profile: "Choisissez un profil.",
     },
-    successTitle: "Merci, votre demande a bien été reçue.",
-    successText: "Nous reviendrons vers vous à l’ouverture des premiers accès.",
+    successTitle: "Merci, nous avons reçu votre demande.",
+    successText: "Nous vous écrirons à l’ouverture des premiers accès.",
     again: "Envoyer une autre demande",
   },
   footer: {
     tagline: "Where Minds Create Value",
     rights: "© 2026 OXTONIA",
-    status: "Plateforme en développement",
+    status: "Version provisoire, novembre 2026",
   },
 };
 
@@ -203,10 +225,12 @@ export type Dict = typeof fr;
 
 const en: Dict = {
   meta: {
-    sphereLabel: "Luminous sphere of connected nodes, a symbol of interlinked AI methods",
+    sphereLabel:
+      "Scattered fragments come together into a sphere of connected nodes, an image of AI methods brought together",
     langToggle: "Switch language",
     menu: "Open menu",
     closeMenu: "Close menu",
+    expand: "Show description",
   },
   nav: {
     concept: "Concept",
@@ -217,17 +241,15 @@ const en: Dict = {
     cta: "Request access",
   },
   hero: {
-    eyebrow: "AI Model Factory · Platform in development",
-    titleA: "Artificial intelligence has no shortage of algorithms.",
-    titleB: "It lacks clarity.",
+    label: "AI Model Factory, platform in development",
+    title: "Artificial intelligence has no shortage of algorithms. It lacks clarity.",
     subtitle:
-      "OXTONIA AI Model Factory is a single environment to design, experiment with and document your AI models, with traceable and reproducible results.",
+      "OXTONIA AI Model Factory brings designing, testing and documenting your AI models into one environment. Every result stays traceable and reproducible.",
     primary: "Request access",
-    secondary: "Watch the video",
-    scroll: "Scroll",
+    secondary: "Watch the 60-second film",
   },
   problem: {
-    eyebrow: "The challenge",
+    label: "The challenge",
     title: "Three questions every AI project eventually raises",
     items: [
       {
@@ -240,53 +262,77 @@ const en: Dict = {
       },
       {
         title: "Are your results reproducible?",
-        text: "Without a history of data and parameters, a result cannot be reproduced.",
+        text: "Without a history of data and parameters, nobody can reproduce a result.",
       },
     ],
   },
   concept: {
-    eyebrow: "The concept",
+    label: "The concept",
     title: "A model factory, multi-paradigm by design",
     quote:
       "AI is not just neural networks. Depending on the problem, you need to predict, reason, decide under constraints or optimize. Every approach keeps its place.",
+    paradigmsLabel: "Four ways to solve a problem",
     paradigms: ["Predict", "Reason", "Decide", "Optimize"],
     engineTitle: "Common Intelligence Engine",
-    engineText: "The shared foundation that links every Lab and keeps each project continuous.",
+    engineText:
+      "The shared foundation links every Lab and follows each project from one Lab to the next.",
     engineFeatures: [
-      { title: "Resource identification", text: "Data, models and authors clearly referenced." },
-      { title: "Project history", text: "Every step and every version preserved." },
-      { title: "Documentation", text: "Assumptions and methodological choices made explicit." },
+      {
+        title: "Resource identification",
+        text: "It clearly references data, models and their authors.",
+      },
+      { title: "Project history", text: "It keeps every step and every version." },
+      { title: "Documentation", text: "It makes assumptions and method choices explicit." },
     ],
   },
   labs: {
-    eyebrow: "The six Labs",
+    label: "The six Labs",
     title: "Every family of methods has its own lab",
-    subtitle: "Six specialised environments, connected by one shared foundation.",
+    subtitle:
+      "Six specialised environments, connected by one foundation. Open a Lab to read what it does.",
     items: [
-      { name: "Data Lab", text: "Prepare, document and generate data." },
-      { name: "Learning & Neuronal Lab", text: "Machine learning and deep learning." },
+      {
+        name: "Data Lab",
+        question: "Is my data ready to use?",
+        text: "Prepare, document and generate data. Every dataset keeps its source and the history of its transformations.",
+      },
+      {
+        name: "Learning & Neuronal Lab",
+        question: "Which model learns best from my data?",
+        text: "Train and compare machine learning and deep learning models, with parameters recorded.",
+      },
       {
         name: "Intelligent Reasoning Lab",
-        text: "Rules, probabilities, fuzzy logic, multi-criteria decision, optimization.",
+        question: "How do I decide when rules and uncertainty matter?",
+        text: "Combine rules, probabilities, fuzzy logic, multi-criteria decision and optimization.",
       },
-      { name: "NLP & LLM Lab", text: "Language, generative models and assistants." },
-      { name: "Hybrid AI Lab", text: "Combine several approaches when it is justified." },
+      {
+        name: "NLP & LLM Lab",
+        question: "How do I put a language model to work on my texts?",
+        text: "Work with language through generative models and build assistants.",
+      },
+      {
+        name: "Hybrid AI Lab",
+        question: "Should I combine several approaches?",
+        text: "Pair several families of methods, and only when the problem justifies it.",
+      },
       {
         name: "Deployment & Frugal AI Lab",
-        text: "Lightweight, usable models, including on Edge devices.",
+        question: "Can my model run on a small device?",
+        text: "Make your models lighter so you can run them, including on Edge devices.",
       },
     ],
   },
   video: {
-    eyebrow: "Video",
+    label: "Video",
     title: "Discover OXTONIA in 60 seconds",
-    placeholder: "The presentation video will be added soon.",
-    playLabel: "OXTONIA presentation video",
+    placeholder: "The presentation film will be added soon.",
+    playLabel: "OXTONIA presentation film",
   },
   modes: {
-    eyebrow: "Three ways to work",
-    title:
-      "Student, researcher, engineer: choose your level, without ever hiding your assumptions.",
+    label: "Three ways to work",
+    title: "Choose your level. Your assumptions stay visible at every step.",
+    tabsLabel: "Ways of working",
     items: [
       {
         name: "NoCode",
@@ -314,11 +360,11 @@ const en: Dict = {
     ],
   },
   trace: {
-    eyebrow: "Traceability",
+    label: "Traceability",
     title: "Every dataset, every parameter, every result stays traceable and reproducible.",
     steps: ["Data", "Model", "Result"],
     verified: "Reproducible",
-    fairIntro: "Projects follow the FAIR principles:",
+    fairIntro: "Projects follow the FAIR principles.",
     fair: [
       { letter: "F", word: "Findable" },
       { letter: "A", word: "Accessible" },
@@ -327,7 +373,7 @@ const en: Dict = {
     ],
   },
   audience: {
-    eyebrow: "Who it’s for",
+    label: "Who it’s for",
     title: "A platform for every way of doing science",
     items: [
       { name: "Students", text: "Understand methods by working with them, assumptions included." },
@@ -337,23 +383,23 @@ const en: Dict = {
     ],
   },
   principles: {
-    eyebrow: "Our principles",
+    label: "Our principles",
     items: [
-      "Humans remain accountable",
-      "Frugality",
-      "Respect for intellectual property and recognition of authors",
+      "Humans remain accountable.",
+      "Frugality.",
+      "Respect for intellectual property and recognition of authors.",
     ],
   },
   ecosystem: {
-    eyebrow: "Ecosystem",
+    label: "Ecosystem",
     title: "The scientific component of the OXTONIA ecosystem",
     text: "AI Model Factory is part of a set of complementary platforms dedicated to research, training and the responsible use of AI.",
-    core: "AI Model Factory",
+    current: "this platform",
   },
   cta: {
-    eyebrow: "Early access",
+    label: "Early access",
     title: "A community that shares and creates, respecting every contribution.",
-    subtitle: "Request early access and follow the platform’s development.",
+    subtitle: "Request early access. We will write to you when the first access opens.",
     name: "Name",
     namePh: "Your name",
     email: "Email",
@@ -368,26 +414,28 @@ const en: Dict = {
     },
     message: "Message",
     messagePh: "Tell us about your project or expectations (optional)",
-    submit: "Send request",
+    submit: "Request access",
     errors: {
       name: "Please enter your name.",
       email: "Please enter a valid email address.",
       profile: "Please choose a profile.",
     },
-    successTitle: "Thank you, your request has been received.",
-    successText: "We will get back to you when the first access opens.",
+    successTitle: "Thank you, we have received your request.",
+    successText: "We will write to you when the first access opens.",
     again: "Send another request",
   },
   footer: {
     tagline: "Where Minds Create Value",
     rights: "© 2026 OXTONIA",
-    status: "Platform in development",
+    status: "Provisional version, November 2026",
   },
 };
 
 export const dictionaries: Record<Lang, Dict> = { fr, en };
 
+/** Platforms of the OXTONIA ecosystem. AI Model Factory is this platform. */
 export const ECOSYSTEM = [
+  "AI Model Factory",
   "AI Solutions Marketplace",
   "Scientific Research Platform",
   "AI Experts Federation",

@@ -84,7 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "OXTONIA AI Model Factory" },
       { name: "description", content: "OXTONIA AI Model Factory — Where Minds Create Value." },
       { name: "author", content: "OXTONIA" },
-      { name: "theme-color", content: "#0A1128" },
+      { name: "theme-color", content: "#0C1630" },
       { property: "og:title", content: "OXTONIA AI Model Factory" },
       {
         property: "og:description",
@@ -103,7 +103,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300..500&display=swap",
       },
     ],
   }),

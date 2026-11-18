@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { useLang, type Lang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import { Logo } from "./Logo";
+import { COLUMN } from "./Trace";
 
 const LINKS = ["concept", "labs", "audience", "ecosystem", "contact"] as const;
 
@@ -13,7 +14,7 @@ function LangToggle() {
     <div
       role="group"
       aria-label={t.meta.langToggle}
-      className="flex rounded-full border border-border p-0.5 text-xs font-semibold"
+      className="flex rounded-sm border border-border p-0.5 text-xs font-medium"
     >
       {(["fr", "en"] as Lang[]).map((l) => (
         <button
@@ -22,13 +23,13 @@ function LangToggle() {
           onClick={() => setLang(l)}
           aria-pressed={lang === l}
           className={cn(
-            "rounded-full px-2.5 py-1 uppercase tracking-wider transition-colors",
+            "cursor-pointer rounded-sm px-2.5 py-1 transition-colors",
             lang === l
-              ? "bg-foreground text-background"
+              ? "bg-secondary text-foreground"
               : "text-muted-foreground hover:text-foreground",
           )}
         >
-          {l}
+          {l.toUpperCase()}
         </button>
       ))}
     </div>
@@ -50,11 +51,11 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-all duration-500",
-        scrolled || open ? "glass-strong" : "border-b border-transparent",
+        "fixed inset-x-0 top-0 z-50 border-b bg-background transition-colors duration-300",
+        scrolled || open ? "border-border" : "border-transparent",
       )}
     >
-      <nav className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-5 py-4 md:px-8">
+      <nav className={cn(COLUMN, "flex h-16 items-center justify-between gap-6")}>
         <a href="#top" aria-label="OXTONIA" onClick={() => setOpen(false)}>
           <Logo />
         </a>
@@ -74,12 +75,17 @@ export function Navbar() {
 
         <div className="flex items-center gap-3">
           <LangToggle />
-          <Button asChild variant="hero" size="sm" className="hidden h-9 px-5 sm:inline-flex">
+          <Button
+            asChild
+            variant="primary"
+            size="sm"
+            className="hidden h-9 px-4 text-sm sm:inline-flex"
+          >
             <a href="#contact">{t.nav.cta}</a>
           </Button>
           <button
             type="button"
-            className="rounded-full p-2 text-foreground lg:hidden"
+            className="cursor-pointer rounded-sm p-2 text-foreground lg:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-label={open ? t.meta.closeMenu : t.meta.menu}
@@ -90,7 +96,7 @@ export function Navbar() {
       </nav>
 
       {open && (
-        <div className="border-t border-border px-5 pb-6 pt-2 lg:hidden">
+        <div className={cn(COLUMN, "border-t border-border pt-2 pb-6 lg:hidden")}>
           <ul className="flex flex-col">
             {LINKS.map((id) => (
               <li key={id}>
@@ -104,7 +110,7 @@ export function Navbar() {
               </li>
             ))}
           </ul>
-          <Button asChild variant="hero" size="xl" className="mt-6 w-full">
+          <Button asChild variant="primary" size="xl" className="mt-6 w-full">
             <a href="#contact" onClick={() => setOpen(false)}>
               {t.nav.cta}
             </a>

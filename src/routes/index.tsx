@@ -16,6 +16,7 @@ import {
 } from "@/components/landing/Sections";
 import { Contact } from "@/components/landing/Contact";
 import { Footer } from "@/components/landing/Footer";
+import { TraceLine } from "@/components/landing/Trace";
 
 const TITLE = "OXTONIA AI Model Factory — Where Minds Create Value";
 const DESCRIPTION =
@@ -50,8 +51,9 @@ function Index() {
   return (
     <LangContext.Provider value={value}>
       <div className="relative overflow-x-clip">
+        <TraceLine />
         <Navbar />
-        <main>
+        <main className="relative">
           <Hero />
           <Problem />
           <Concept />
