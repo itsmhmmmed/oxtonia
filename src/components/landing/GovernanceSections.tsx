@@ -3,10 +3,10 @@ import { Heading, Section } from "./Trace";
 
 const LOOP_POINTS = [
   { x: 200, y: 60, labelY: 35 },
-  { x: 320, y: 140, labelY: 75 },
+  { x: 320, y: 140, labelY: 45 },
   { x: 280, y: 250, labelY: 290 },
   { x: 120, y: 250, labelY: 290 },
-  { x: 80, y: 140, labelY: 75 },
+  { x: 80, y: 140, labelY: 45 },
 ];
 
 function ScientificLoop() {
