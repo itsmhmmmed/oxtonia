@@ -1,6 +1,5 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { ChevronDown } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { useLang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import {
@@ -44,23 +43,22 @@ export function Contact() {
 
           <div className="lg:pt-3">
             {sent ? (
-              <div role="status" className="rounded-xl border p-8 md:p-10 border-t-trace/30 bg-card/30">
+              <div role="status" className="panel p-8 md:p-10 border-t-2 border-primary">
                 <h3 className="font-display text-3xl text-foreground">{c.successTitle}</h3>
                 <p className="mt-4 text-muted-foreground">{c.successText}</p>
-                <Button
-                  variant="quiet"
-                  size="xl"
-                  className="mt-6 border border-border hover:border-foreground hover:bg-accent/10"
+                <button
+                  type="button"
+                  className="btn-secondary mt-6 hover:scale-up transition-transform duration-300"
                   onClick={() => {
                     setValues(EMPTY);
                     setSent(false);
                   }}
                 >
                   {c.again}
-                </Button>
+                </button>
               </div>
             ) : (
-              <form noValidate onSubmit={onSubmit} className="rounded-xl border p-8 md:p-10 space-y-6 bg-card/30">
+              <form noValidate onSubmit={onSubmit} className="panel p-8 md:p-10 space-y-6">
                 <div className="grid gap-6 sm:grid-cols-2">
                   <Field id="name" label={c.name} error={errors.name && c.errors.name}>
                     <input
@@ -105,7 +103,7 @@ export function Contact() {
                         {c.profilePh}
                       </option>
                       {PROFILES.map((p) => (
-                        <option key={p} value={p} className="bg-background text-foreground">
+                        <option key={p} value={p} className="bg-surface-1 text-foreground">
                           {c.profiles[p]}
                         </option>
                       ))}
@@ -127,9 +125,9 @@ export function Contact() {
                     onChange={update("message")}
                   />
                 </Field>
-                <Button type="submit" variant="primary" size="xl" className="w-full sm:w-auto hover:scale-up transition-transform duration-300">
+                <button type="submit" className="btn-primary w-full sm:w-auto hover:scale-up transition-transform duration-300">
                   {c.submit}
-                </Button>
+                </button>
               </form>
             )}
           </div>

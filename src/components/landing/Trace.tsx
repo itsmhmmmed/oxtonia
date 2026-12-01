@@ -2,17 +2,18 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 /**
- * Page column shared by every section. The amber trace line sits in its left padding:
- * at 1.25rem (md: 2.5rem) from the column edge; content starts at 3rem (md: 6rem).
+ * Page column shared by every section. The trace line sits in its left padding:
+ * at 1.5rem from the column edge; content starts at 4rem.
+ * Max content width 1120px.
  */
-export const COLUMN = "relative mx-auto w-full max-w-7xl pl-12 pr-5 md:pl-24 md:pr-10";
+export const COLUMN = "relative mx-auto w-full max-w-[1120px] pl-6 pr-4 md:pl-16 md:pr-4";
 
-/** The vertical amber line that runs down the whole page. */
+/** The vertical trace line that runs down the whole page. */
 export function TraceLine() {
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0">
-      <div className="relative mx-auto h-full max-w-7xl">
-        <span className="absolute inset-y-0 left-5 w-px -translate-x-1/2 bg-trace md:left-10" />
+      <div className="relative mx-auto h-full max-w-[1120px]">
+        <span className="absolute inset-y-0 left-3 w-px -translate-x-1/2 trace-line md:left-8" />
       </div>
     </div>
   );
@@ -25,11 +26,11 @@ export function TraceMark({ label, filled }: { label: string; filled?: boolean }
       <span
         aria-hidden
         className={cn(
-          "absolute top-1/2 -left-7 h-[9px] w-[9px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-trace md:-left-14",
+          "absolute top-1/2 -left-4 h-6 w-6 -translate-x-1/2 -translate-y-1/2 rounded-full border border-trace md:-left-10",
           filled ? "bg-trace" : "bg-background",
         )}
       />
-      <span className="text-sm text-muted-foreground">{label}</span>
+      <span className="text-sm font-medium text-muted-foreground">{label}</span>
     </div>
   );
 }

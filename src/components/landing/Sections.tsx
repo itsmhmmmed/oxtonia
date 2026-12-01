@@ -12,7 +12,7 @@ export function Problem() {
       <Heading>{t.problem.title}</Heading>
       <div className="mt-24 max-w-3xl space-y-20">
         {t.problem.items.map((item) => (
-          <div key={item.title}>
+          <div key={item.title} className="panel p-8">
             <h3 className="text-2.2rem leading-tight text-foreground md:text-2.5rem">{item.title}</h3>
             <p className="mt-5 max-w-[60ch] text-lg leading-relaxed text-muted-foreground">{item.text}</p>
           </div>
@@ -50,9 +50,9 @@ export function Concept() {
         <div className="lg:pt-36">
           <h3 className="text-2.2rem text-foreground md:text-2.8rem">{c.engineTitle}</h3>
           <p className="mt-5 max-w-[52ch] text-muted-foreground">{c.engineText}</p>
-          <dl className="mt-12 border-t border-border">
+          <dl className="mt-12 space-y-6">
             {c.engineFeatures.map((f) => (
-              <div key={f.title} className="border-b border-border py-7">
+              <div key={f.title} className="panel p-6">
                 <dt className="font-medium text-foreground">{f.title}</dt>
                 <dd className="mt-3 text-muted-foreground max-w-[52ch]">{f.text}</dd>
               </div>
@@ -80,7 +80,7 @@ export function Labs() {
           const isOpen = open === i;
           const panelId = `${baseId}-lab-${i}`;
           return (
-            <li key={lab.name} className="border-b border-border">
+            <li key={lab.name} className={`border-b border-border ${isOpen ? "bg-surface-1 border-primary" : ""} transition-all duration-200`}>
               <h3 className="font-sans">
                 <button
                   type="button"
@@ -94,7 +94,7 @@ export function Labs() {
                       className={cn(
                         "h-9 w-9 transition-colors md:h-10 md:w-10",
                         isOpen
-                          ? "text-foreground"
+                          ? "text-primary"
                           : "text-muted-foreground group-hover:text-foreground",
                       )}
                     />
@@ -162,7 +162,7 @@ export function Video() {
   return (
     <Section id="video" label={t.video.label}>
       <Heading>{t.video.title}</Heading>
-      <div className="mt-16 aspect-video max-w-5xl overflow-hidden rounded-xl border border-border">
+      <div className="mt-16 aspect-video max-w-5xl overflow-hidden rounded-xl border border-border panel">
         {VIDEO_EMBED_URL ? (
           <iframe
             src={VIDEO_EMBED_URL}
@@ -204,9 +204,9 @@ export function Modes() {
             aria-controls="mode-panel"
             onClick={() => setActive(i)}
             className={cn(
-              "-mb-px cursor-pointer border-b py-3 text-base font-medium transition-colors duration-200",
+              "-mb-px cursor-pointer border-b-2 py-3 text-base font-medium transition-colors duration-200",
               active === i
-                ? "border-foreground text-foreground"
+                ? "border-primary text-foreground"
                 : "border-transparent text-muted-foreground hover:text-foreground",
             )}
           >
@@ -224,7 +224,7 @@ export function Modes() {
           <p className="max-w-[34ch] font-display text-2.5rem leading-snug text-foreground md:text-3rem">
             {mode.lead}
           </p>
-          <ul className="border-t border-border">
+          <ul className="border-t border-border space-y-4">
             {mode.points.map((p) => (
               <li key={p} className="border-b border-border py-6 text-foreground">
                 {p}
@@ -265,8 +265,9 @@ export function Traceability() {
                 <span
                   aria-hidden
                   className={cn(
-                    "mt-3.5 h-3.5 w-3.5 shrink-0 rounded-full border border-foreground md:mt-0",
-                    last && "bg-foreground",
+                    "mt-3.5 h-3.5 w-3.5 shrink-0 rounded-full border-2 border-primary md:mt-0",
+                    last && "bg-primary",
+                    !last && "bg-background",
                   )}
                 />
                 {!last && (
@@ -302,7 +303,7 @@ export function Audience() {
       <Heading>{t.audience.title}</Heading>
       <dl className="mt-20 grid max-w-5xl gap-x-24 md:grid-cols-2">
         {t.audience.items.map((a) => (
-          <div key={a.name} className="border-t border-border py-10">
+          <div key={a.name} className="panel p-6">
             <dt className="font-display text-2.5rem text-foreground md:text-3rem">{a.name}</dt>
             <dd className="mt-4 max-w-[50ch] text-base text-muted-foreground">{a.text}</dd>
           </div>
@@ -343,10 +344,7 @@ export function Ecosystem() {
         {t.ecosystem.universities.map((uni, i) => (
           <div
             key={uni.name}
-            className={cn(
-              "rounded-xl border p-10 hover:scale-up transition-transform duration-300",
-              i % 2 === 0 ? "bg-card/40" : "bg-card/25"
-            )}
+            className="panel p-10 hover:scale-up transition-transform duration-300"
           >
             <h3 className="font-display text-2.5rem text-foreground md:text-3rem">{uni.name}</h3>
             <p className="mt-4 text-base text-muted-foreground font-medium">{uni.benefit}</p>
@@ -387,7 +385,7 @@ export function SosExpert() {
 
         <div className="mt-12 grid gap-8 md:grid-cols-3">
           {s.badges.map((b) => (
-            <div className="rounded-xl border p-8 bg-card/30 hover:scale-up transition-transform duration-300">
+            <div className="panel p-8 hover:scale-up transition-transform duration-300">
               <h4 className="font-display text-2rem text-foreground">{b.grade}</h4>
               <p className="mt-3 text-muted-foreground font-medium">{b.level}</p>
               <p className="mt-4 text-sm text-muted-foreground">{b.description}</p>
@@ -406,7 +404,7 @@ export function SosExpert() {
 
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           {s.portals.items.map((p) => (
-            <div className="rounded-xl border p-8 hover:scale-up transition-transform duration-300">
+            <div className="panel p-8 hover:scale-up transition-transform duration-300">
               <h4 className="font-display text-2rem text-foreground">{p.name}</h4>
               <p className="mt-3 text-muted-foreground">{p.benefit}</p>
               <ul className="mt-5 list-disc list-inside text-sm text-muted-foreground/80 space-y-3">
@@ -426,7 +424,7 @@ export function SosExpert() {
 
         <div className="mt-12 space-y-10">
           {s.aiEngines.engines.map((e) => (
-            <div className="border-l-4 border-border pl-10">
+            <div className="border-l-4 border-primary pl-10">
               <h4 className="font-display text-2.5rem text-foreground">{e.name}</h4>
               <p className="mt-3 text-muted-foreground font-medium">{e.purpose}</p>
               <div className="mt-4 grid gap-4 md:grid-cols-2 text-sm">
@@ -453,13 +451,10 @@ export function SosExpert() {
           {s.interoperability.flows.map((f, i) => (
             <div
               key={i}
-              className={cn(
-                "rounded-xl border p-8 hover:scale-up transition-transform duration-300",
-                i % 2 === 0 ? "bg-card/30" : "bg-card/20"
-              )}
+              className="panel p-8 hover:scale-up transition-transform duration-300"
             >
               <div className="flex items-start gap-6">
-                <div className="rounded-full bg-card px-4 py-2.5 text-sm font-medium text-foreground">
+                <div className="rounded-full bg-surface-1 px-4 py-2.5 text-sm font-medium text-foreground border border-border">
                   {f.from}
                 </div>
                 <div className="flex-1">

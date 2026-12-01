@@ -37,7 +37,7 @@ function ScientificLoop() {
             cx={point.x}
             cy={point.y}
             r="3"
-            fill="var(--signal)"
+            fill="var(--primary)"
           />
           <text
             x={point.x}
@@ -72,7 +72,7 @@ export function Science() {
 
       {/* Simple method table */}
       <div className="mt-20 space-y-6">
-        <div className="rounded-xl border p-6 md:p-8 bg-card/30">
+        <div className="panel p-6 md:p-8">
           <caption className="mb-6 block text-left font-display text-3rem leading-snug text-foreground md:text-4rem">
             {s.tableTitle}
           </caption>
@@ -87,7 +87,7 @@ export function Science() {
             </div>
             {s.methods.map((method, i) => (
               <div key={method.name} className="contents" role="row">
-                <div className="border border-border p-5 md:p-6 hover:scale-up transition-transform duration-300" role="cell">
+                <div className="border border-border p-5 md:p-6 hover:scale-up transition-transform duration-300 panel" role="cell">
                   <span className="text-xs text-muted-foreground uppercase tracking-wider md:hidden">{s.columns[0]}:</span>
                   <p className="font-display text-2.2rem font-normal leading-snug text-foreground md:text-2.5rem">
                     {method.name}
@@ -109,7 +109,7 @@ export function Science() {
 
       <div className="mt-12 max-w-[72ch] space-y-6 leading-relaxed text-foreground">
         {s.closing.map((paragraph, i) => (
-          <p key={paragraph} className="border border-border p-6">{paragraph}</p>
+          <p key={paragraph} className="panel p-6">{paragraph}</p>
         ))}
       </div>
       <p className="mt-8 text-sm text-muted-foreground">{s.note}</p>
@@ -131,7 +131,7 @@ export function Ethics() {
         </div>
         <div className="space-y-4">
           {e.items.map((item, i) => (
-            <div key={item.title} className="rounded-xl border p-8 hover:scale-up transition-transform duration-300">
+            <div key={item.title} className="panel p-8 hover:scale-up transition-transform duration-300">
               <dt className="font-display text-2.5rem font-semibold leading-snug text-foreground">
                 {item.title}
               </dt>
@@ -160,7 +160,7 @@ export function Sovereignty() {
         {s.items.map((item, i) => (
           <div
             key={item.title}
-            className="rounded-xl border p-8 hover:scale-up transition-transform duration-300"
+            className="panel p-8 hover:scale-up transition-transform duration-300"
           >
             <dt className="font-display text-2.5rem text-foreground md:text-3rem">{item.title}</dt>
             <dd className="mt-6 max-w-[62ch] leading-relaxed text-muted-foreground">{item.text}</dd>
