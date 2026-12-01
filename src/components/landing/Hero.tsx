@@ -18,9 +18,9 @@ export function Hero() {
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Button asChild variant="primary" size="xl">
-              <a href="#contact">{t.hero.primary}</a>
+              <a href="#contact" className="shimmer">{t.hero.primary}</a>
             </Button>
-            <Button asChild variant="quiet" size="xl">
+            <Button asChild variant="quiet" size="xl" className="hover:scale-up transition-transform duration-300">
               <a href="#video">{t.hero.secondary}</a>
             </Button>
           </div>

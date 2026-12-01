@@ -344,7 +344,7 @@ export function Ecosystem() {
           <div
             key={uni.name}
             className={cn(
-              "rounded-lg border p-6",
+              "rounded-lg border p-6 hover:scale-up transition-transform duration-300",
               i % 2 === 0 ? "bg-card/50" : "bg-card/30"
             )}
           >
@@ -387,7 +387,7 @@ export function SosExpert() {
 
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {s.badges.map((b) => (
-            <div className="rounded-lg border p-5 bg-card/30">
+            <div className="rounded-lg border p-5 bg-card/30 hover:scale-up transition-transform duration-300">
               <h4 className="font-display text-xl text-foreground">{b.grade}</h4>
               <p className="mt-1 text-muted-foreground font-medium">{b.level}</p>
               <p className="mt-2 text-sm text-muted-foreground">{b.description}</p>
@@ -406,7 +406,7 @@ export function SosExpert() {
 
         <div className="mt-8 grid gap-6 md:grid-cols-2">
           {s.portals.items.map((p) => (
-            <div className="rounded-lg border p-5">
+            <div className="rounded-lg border p-5 hover:scale-up transition-transform duration-300">
               <h4 className="font-display text-xl text-foreground">{p.name}</h4>
               <p className="mt-2 text-muted-foreground">{p.benefit}</p>
               <ul className="mt-3 list-disc list-inside text-sm text-muted-foreground/80 space-y-1">
@@ -454,7 +454,7 @@ export function SosExpert() {
             <div
               key={i}
               className={cn(
-                "rounded-lg border p-5",
+                "rounded-lg border p-5 hover:scale-up transition-transform duration-300",
                 i % 2 === 0 ? "bg-card/30" : "bg-card/20"
               )}
             >

@@ -23,6 +23,7 @@ import {
   Science,
   Sovereignty,
 } from "@/components/landing/GovernanceSections";
+import { DecorativeDots, GeometricOrbs } from "@/components/landing/decorative";
 
 const TITLE = "OXTONIA AI Model Factory — Where Minds Create Value";
 const DESCRIPTION =
@@ -56,10 +57,14 @@ function Index() {
 
   return (
     <LangContext.Provider value={value}>
-      <div className="relative overflow-x-clip">
+      <div className="relative isolate overflow-x-clip">
+        {/* Background decorative elements */}
+        <DecorativeDots className="hidden sm:block" />
+        <GeometricOrbs className="hidden md:block" />
+
         <TraceLine />
         <Navbar />
-        <main className="relative">
+        <main className="relative isolate">
           <Hero />
           <Problem />
           <Concept />

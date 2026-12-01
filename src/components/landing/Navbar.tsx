@@ -124,7 +124,7 @@ export function Navbar() {
               </li>
             ))}
           </ul>
-          <Button asChild variant="primary" size="xl" className="mt-6 w-full">
+          <Button asChild variant="primary" size="xl" className="mt-6 w-full pulse-subtle">
             <a href="#contact" onClick={() => setOpen(false)}>
               {t.nav.cta}
             </a>
