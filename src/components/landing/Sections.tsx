@@ -1,5 +1,5 @@
 import { useId, useState } from "react";
-import { ECOSYSTEM, VIDEO_EMBED_URL, useLang } from "@/lib/i18n";
+import { VIDEO_EMBED_URL, useLang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import { LAB_GLYPHS } from "./LabGlyphs";
 import { Heading, Section } from "./Trace";
@@ -336,21 +336,140 @@ export function Ecosystem() {
   const { t } = useLang();
   return (
     <Section id="ecosystem" label={t.ecosystem.label}>
-      <div className="grid gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-24">
-        <div>
-          <Heading>{t.ecosystem.title}</Heading>
-          <p className="mt-6 max-w-[60ch] text-lg text-muted-foreground">{t.ecosystem.text}</p>
-        </div>
-        <ul className="border-t border-border lg:mt-4">
-          {ECOSYSTEM.map((name, i) => (
-            <li key={name} className="border-b border-border py-3.5 text-foreground">
-              {name}
-              {i === 0 && (
-                <span className="ml-2 text-muted-foreground">({t.ecosystem.current})</span>
-              )}
-            </li>
+      <Heading>{t.ecosystem.title}</Heading>
+      <p className="mt-8 max-w-[60ch] text-lg text-muted-foreground">{t.ecosystem.text}</p>
+
+      <div className="mt-16 grid gap-8">
+        {t.ecosystem.universities.map((uni, i) => (
+          <div
+            key={uni.name}
+            className={cn(
+              "rounded-lg border p-6",
+              i % 2 === 0 ? "bg-card/50" : "bg-card/30"
+            )}
+          >
+            <h3 className="font-display text-2xl text-foreground md:text-3xl">{uni.name}</h3>
+            <p className="mt-2 text-lg text-muted-foreground font-medium">{uni.benefit}</p>
+            <ul className="mt-4 grid gap-2 md:grid-cols-2">
+              <li className="flex items-start gap-2">
+                <span className="text-foreground">•</span>
+                <span className="text-muted-foreground">{uni.key1}</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-foreground">•</span>
+                <span className="text-muted-foreground">{uni.key2}</span>
+              </li>
+            </ul>
+          </div>
+        ))}
+      </div>
+    </Section>
+  );
+}
+
+/* SOS EXPERT - Badges, Portals, AI Engines */
+export function SosExpert() {
+  const { t } = useLang();
+  const s = t.sosExpert;
+  return (
+    <Section id="sos-expert" label={s.label}>
+      <Heading>{s.title}</Heading>
+      <p className="mt-6 max-w-[60ch] text-lg text-muted-foreground">{s.subtitle}</p>
+
+      <div className="mt-12 max-w-[60ch] space-y-6 text-muted-foreground">
+        <p>{s.intro}</p>
+      </div>
+
+      {/* Badges Section */}
+      <div className="mt-16">
+        <h3 className="font-display text-3xl text-foreground md:text-4xl">{s.badgeTitle}</h3>
+        <p className="mt-4 max-w-[60ch] text-lg text-muted-foreground">{s.badgeIntro}</p>
+
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {s.badges.map((b) => (
+            <div className="rounded-lg border p-5 bg-card/30">
+              <h4 className="font-display text-xl text-foreground">{b.grade}</h4>
+              <p className="mt-1 text-muted-foreground font-medium">{b.level}</p>
+              <p className="mt-2 text-sm text-muted-foreground">{b.description}</p>
+              <p className="mt-2 text-xs text-muted-foreground/70">
+                Finitions: {b.finitions}
+              </p>
+            </div>
           ))}
-        </ul>
+        </div>
+      </div>
+
+      {/* Portals Section */}
+      <div className="mt-20">
+        <h3 className="font-display text-3xl text-foreground md:text-4xl">{s.portals.title}</h3>
+        <p className="mt-4 max-w-[60ch] text-lg text-muted-foreground">{s.portals.intro}</p>
+
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
+          {s.portals.items.map((p) => (
+            <div className="rounded-lg border p-5">
+              <h4 className="font-display text-xl text-foreground">{p.name}</h4>
+              <p className="mt-2 text-muted-foreground">{p.benefit}</p>
+              <ul className="mt-3 list-disc list-inside text-sm text-muted-foreground/80 space-y-1">
+                {p.features.map((f, i) => (
+                  <li key={i}>{f}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* AI Engines Section */}
+      <div className="mt-20">
+        <h3 className="font-display text-3xl text-foreground md:text-4xl">{s.aiEngines.title}</h3>
+        <p className="mt-4 max-w-[60ch] text-lg text-muted-foreground">{s.aiEngines.intro}</p>
+
+        <div className="mt-8 space-y-6">
+          {s.aiEngines.engines.map((e) => (
+            <div className="border-l-4 border-border pl-6">
+              <h4 className="font-display text-2xl text-foreground">{e.name}</h4>
+              <p className="mt-1 text-muted-foreground font-medium">{e.purpose}</p>
+              <div className="mt-2 grid gap-2 md:grid-cols-2 text-sm">
+                <div>
+                  <span className="text-muted-foreground font-medium">{s.aiEngines.methodLabel}:</span>
+                  <p className="text-muted-foreground">{e.method}</p>
+                </div>
+                <div>
+                  <span className="text-muted-foreground font-medium">{s.aiEngines.outputLabel}:</span>
+                  <p className="text-muted-foreground">{e.output}</p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Interoperability Section */}
+      <div className="mt-20">
+        <h3 className="font-display text-3xl text-foreground md:text-4xl">{s.interoperability.title}</h3>
+        <p className="mt-4 max-w-[60ch] text-lg text-muted-foreground">{s.interoperability.intro}</p>
+
+        <div className="mt-8 space-y-4">
+          {s.interoperability.flows.map((f, i) => (
+            <div
+              key={i}
+              className={cn(
+                "rounded-lg border p-5",
+                i % 2 === 0 ? "bg-card/30" : "bg-card/20"
+              )}
+            >
+              <div className="flex items-start gap-4">
+                <div className="rounded-full bg-card p-2 text-sm font-medium text-foreground">
+                  {f.from}
+                </div>
+                <div className="flex-1">
+                  <p className="text-muted-foreground">{f.to}</p>
+                  <p className="mt-1 text-sm text-muted-foreground/70">{f.description}</p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </Section>
   );

@@ -10,6 +10,7 @@ import {
   Labs,
   Modes,
   Problem,
+  SosExpert,
   Traceability,
   Video,
 } from "@/components/landing/Sections";
@@ -25,7 +26,7 @@ import {
 
 const TITLE = "OXTONIA AI Model Factory — Where Minds Create Value";
 const DESCRIPTION =
-  "Concevoir, expérimenter et documenter vos modèles d’IA dans un environnement unique, avec des résultats traçables et reproductibles. Six Labs, un socle commun.";
+  "Concevoir, expérimenter et documenter vos modèles d'IA dans un environnement unique, avec des résultats traçables et reproductibles. Six Labs, SOS EXPERT pour la reconnaissance des compétences, et un écosystème de huit plateformes complémentaires.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -64,13 +65,14 @@ function Index() {
           <Concept />
           <Labs />
           <Science />
-          <Video />
-          <Modes />
-          <Traceability />
           <Ethics />
           <Sovereignty />
-          <Audience />
           <Ecosystem />
+          <SosExpert />
+          <Modes />
+          <Video />
+          <Traceability />
+          <Audience />
           <Contact />
           <div className={COLUMN}>
             <MaturityNote />

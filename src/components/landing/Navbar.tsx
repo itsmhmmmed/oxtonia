@@ -13,6 +13,7 @@ const LINKS = [
   "ethique",
   "souverainete",
   "ecosystem",
+  "sos-expert",
   "contact",
 ] as const;
 

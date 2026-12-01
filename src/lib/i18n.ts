@@ -127,18 +127,19 @@ const fr = {
     science: "Science",
     ethique: "Éthique",
     souverainete: "Souveraineté",
-    audience: "Pour qui",
     ecosystem: "Écosystème",
+    "sos-expert": "SOS EXPERT",
     contact: "Contact",
     cta: "Demander un accès",
   },
   hero: {
-    label: "AI Model Factory, plateforme en développement",
+    label: "OXTONIA - L’où les connaissances rencontrent les talents et deviennent des réalisations",
     title: "L’intelligence artificielle ne manque pas d’algorithmes. Elle manque de clarté.",
     subtitle:
       "OXTONIA AI Model Factory réunit en un seul environnement la conception, l’expérimentation et la documentation de vos modèles d’IA. Chaque résultat reste traçable et reproductible.",
     primary: "Demander un accès",
     secondary: "Regarder le film de 60 secondes",
+    manifesto: "Faire circuler l’intelligence. Donner de la valeur aux talents.",
   },
   problem: {
     label: "Le constat",
@@ -232,6 +233,109 @@ const fr = {
       },
     ],
   },
+  sosExpert: {
+    label: "SOS EXPERT",
+    title: "Reconnaître les compétences, constituer des équipes, mobiliser l'expertise",
+    subtitle: "Une fédération ouverte aux talents IA, DATA, automatisation",
+    intro: "SOS EXPERT est une plateforme de reconnaissance des compétences, de constitution d'équipes et de mobilisation de l'expertise à la demande. Chaque compétence est évaluée, métrée et certifiée selon un système de grades et de finitions.",
+    badgeLabel: "Badge G1-G9",
+    badgeTitle: "Des badges méritocratiques de G1 à G9",
+    badgeIntro: "Chaque expertise est reconnue par un grade qui progresse avec l'expérience, la production et les validations. Les finitions Mat, Satin ou LaQUO témoignent de la qualité de l'acquisition.",
+    badges: [
+      {
+        grade: "G1-G3",
+        level: "Découverte",
+        description: "Compétences fondamentales, maîtrise des bases",
+        finitions: "Satin",
+      },
+      {
+        grade: "G4-G6",
+        level: "Expertise",
+        description: "Compétences avancées, capacité à former et guider",
+        finitions: "Mat",
+      },
+      {
+        grade: "G7-G9",
+        level: "Master",
+        description: "Compétences de pointe, leadership et innovation",
+        finitions: "LaQUO",
+      },
+    ],
+    portals: {
+      title: "Portails dédiés aux métiers",
+      intro: "Chaque portail propose une interface adaptée aux besoins spécifiques de chaque communauté de pratique.",
+      items: [
+        {
+          name: "AI Lab Portal",
+          benefit: "Accéder aux modèles, méthodes et résultats des Labs d'AI Model Factory",
+          features: ["Interface de recherche par méthode", "Accès aux résultats qualifiés", "Documentation reproductible"],
+        },
+        {
+          name: "Data Science Portal",
+          benefit: "Explorer les jeux de données, outils d'analyse et pipelines de transformation",
+          features: ["Catalogue de données FAIR", "Outils d'exploration et de nettoyage", "Pipelines reproductibles"],
+        },
+        {
+          name: "Automation Portal",
+          benefit: "Découvrir, configurer et piloter les workflows d'automatisation",
+          features: ["Catalogue de processus automatisables", "Moteurs d'exécution Edge", "Surveillance en temps réel"],
+        },
+        {
+          name: "Research Portal",
+          benefit: "Organiser projets, publications, collaborations scientifiques",
+          features: ["Gestion de projets de recherche", "Bibliographie et publications", "Outils de collaboration"],
+        },
+      ],
+    },
+    aiEngines: {
+      title: "Moteurs IA pour l'évaluation et l'intégration",
+      intro: "Des moteurs spécialisés transforment les compétences, données et résultats en valeur actionnable.",
+      methodLabel: "Méthode",
+      outputLabel: "Sortie",
+      engines: [
+        {
+          name: "Expertise Matching Engine",
+          purpose: "Faire le lien entre besoins, compétences et projets",
+          method: "Analyse des profils, matching sémantique, recommandation d'équipes",
+          output: "Liste d'experts pertinents, évaluation des compétences",
+        },
+        {
+          name: "Team Composition Engine",
+          purpose: "Constituer des équipes optimales selon les objectifs et contraintes",
+          method: "AHP, TOPSIS, optimisation sous contraintes",
+          output: "Équipes recomposées, plan de ressources",
+        },
+        {
+          name: "Certification Engine",
+          purpose: "Évaluer, valider et certifier les compétences",
+          method: "Tests, exercices, validation par pairs, audit de production",
+          output: "Badge attribué, niveau Gx, finition qualité",
+        },
+        {
+          name: "AI Solutions Recommender",
+          purpose: "Recommander les solutions IA adaptées aux besoins",
+          method: "Analyse de besoin, matching avec catalogue, estimation d'impact",
+          output: "Solutions proposées, plan d'intégration",
+        },
+      ],
+    },
+    interoperability: {
+      title: "Interopérabilité avec AI Model Factory",
+      intro: "Les résultats des Labs nourrissent SOS EXPERT, les besoins de SOS EXPERT alimentent les nouvelles questions de recherche.",
+      flows: [
+        {
+          from: "AI Model Factory",
+          to: "SOS EXPERT",
+          description: "Les modèles qualifiés sont intégrés comme moteurs d'évaluation",
+        },
+        {
+          from: "SOS EXPERT",
+          to: "AI Model Factory",
+          description: "Les besoins terrain deviennent des questions de recherche",
+        },
+      ],
+    },
+  },
   video: {
     label: "Vidéo",
     title: "Découvrez OXTONIA en 60 secondes",
@@ -309,10 +413,68 @@ const fr = {
     ],
   },
   ecosystem: {
-    label: "Écosystème",
-    title: "La composante scientifique de l’écosystème OXTONIA",
-    text: "AI Model Factory fait partie d’un ensemble de plateformes complémentaires, consacrées à la recherche, à la formation et à l’usage responsable de l’IA.",
+    label: "L’écosystème OXTONIA",
+    title: "Huit univers complémentaires pour l’innovation en IA",
+    text: "OXTONIA fédère les connaissances, les compétences, les technologies et les initiatives au sein d’un même écosystème de création de valeur. Le monde ne manque ni d’idées, ni de chercheurs, ni d’experts, ni d’outils. Ce qui manque souvent, ce sont les passerelles : entre une découverte et son application, entre une compétence et le projet qui en a besoin, entre une ambition entrepreneuriale et les ressources pour la réaliser.",
     current: "cette plateforme",
+    universities: [
+      {
+        name: "AI Model Factory",
+        benefit: "Explorer, créer, comparer et rendre reproductibles les méthodes et modèles d’IA",
+        key1: "Expérimentation scientifique rigoureuse",
+        key2: "Six Labs spécialisés avec traçabilité",
+        link: "Voir les six Labs"
+      },
+      {
+        name: "SOS EXPERT / AI Experts Federation",
+        benefit: "Reconnaître les compétences, constituer des équipes et mobiliser l’expertise à la demande",
+        key1: "Badge méritocratique G1-G9 avec finitions Mat/Satin/LaQUO",
+        key2: "Fédération ouverte aux talents IA, DATA, automatisation",
+        link: "Découvrir SOS EXPERT"
+      },
+      {
+        name: "AI Solutions Marketplace",
+        benefit: "Mettre à disposition des solutions IA en service ou à intégrer",
+        key1: "Catalogue de solutions qualifiées pour usage concret",
+        key2: "Intégration assistée par des experts SOS EXPERT",
+        link: "Explorer les solutions"
+      },
+      {
+        name: "Scientific Research Platform",
+        benefit: "Organiser les projets, publications, collaborations et productions scientifiques",
+        key1: "Espaces dédiés aux projets, laboratoires, équipes",
+        key2: "Valorisation des publications et contributions",
+        link: "Rejoindre la recherche"
+      },
+      {
+        name: "AI Education & Training",
+        benefit: "Former, accompagner, transmettre les savoirs et développer les compétences",
+        key1: "Parcours guidés et ateliers pratiques",
+        key2: "Formations par des experts du terrain",
+        link: "Proposer une formation"
+      },
+      {
+        name: "Green Edge Tiny Engine",
+        benefit: "Porter l’intelligence sur les systèmes Edge et environnements contraints",
+        key1: "TinyML sur équipements très contraints",
+        key2: "Exécution locale selon les cas d’usage",
+        link: "Découvrir l’Edge AI"
+      },
+      {
+        name: "Smart-UP",
+        benefit: "Accompagner les idées, projets et initiatives entrepreneuriales",
+        key1: "Formalisation de besoins et modèles économiques",
+        key2: "Mobilisation d’experts, mentors, partenaires",
+        link: "Structurer son projet"
+      },
+      {
+        name: "AST - Agents de Survie Technologique",
+        benefit: "Accompagner l’adoption des technologies dans les activités",
+        key1: "Capaciter les personnes à apprivoiser les nouvelles technologies",
+        key2: "Faciliter la continuité des pratiques professionnelles",
+        link: "Devenir un Agent Technologique"
+      }
+    ],
   },
   cta: {
     label: "Accès anticipé",
@@ -481,18 +643,19 @@ const en: Dict = {
     science: "Science",
     ethique: "Ethics",
     souverainete: "Sovereignty",
-    audience: "Who it’s for",
     ecosystem: "Ecosystem",
+    "sos-expert": "SOS EXPERT",
     contact: "Contact",
     cta: "Request access",
   },
   hero: {
-    label: "AI Model Factory, platform in development",
+    label: "OXTONIA - Where knowledge meets talent and becomes achievement",
     title: "Artificial intelligence has no shortage of algorithms. It lacks clarity.",
     subtitle:
-      "OXTONIA AI Model Factory brings designing, testing and documenting your AI models into one environment. Every result stays traceable and reproducible.",
+      "OXTONIA AI Model Factory brings designing, testing and documenting your AI models into one environment. Every result stays traceable and reproducible. Six specialized Labs, a common engine, and an ecosystem of eight complementary platforms.",
     primary: "Request access",
     secondary: "Watch the 60-second film",
+    manifesto: "Circulate intelligence. Give value to talent.",
   },
   problem: {
     label: "The challenge",
@@ -590,6 +753,109 @@ const en: Dict = {
     placeholder: "The presentation film will be added soon.",
     playLabel: "OXTONIA presentation film",
   },
+  sosExpert: {
+    label: "SOS EXPERT",
+    title: "Recognize skills, form teams, mobilize expertise",
+    subtitle: "An open federation for IA, DATA, automation talents",
+    intro: "SOS EXPERT is a platform for skill recognition, team formation and on-demand expertise mobilization. Each skill is evaluated, measured and certified according to a badge and finish system.",
+    badgeLabel: "Badge G1-G9",
+    badgeTitle: "Meritocratic badges from G1 to G9",
+    badgeIntro: "Each expertise is recognized by a grade that progresses with experience, production and validation. Mat, Satin or LaQUO finishes testify to the quality of acquisition.",
+    badges: [
+      {
+        grade: "G1-G3",
+        level: "Discovery",
+        description: "Foundational skills, mastery of basics",
+        finitions: "Satin",
+      },
+      {
+        grade: "G4-G6",
+        level: "Expertise",
+        description: "Advanced skills, ability to train and guide",
+        finitions: "Mat",
+      },
+      {
+        grade: "G7-G9",
+        level: "Master",
+        description: "Advanced skills, leadership and innovation",
+        finitions: "LaQUO",
+      },
+    ],
+    portals: {
+      title: "Dedicated skill portals",
+      intro: "Each portal offers an interface adapted to the specific needs of each professional community.",
+      items: [
+        {
+          name: "AI Lab Portal",
+          benefit: "Access models, methods and results from AI Model Factory Labs",
+          features: ["Interface for searching by method", "Access to qualified results", "Reproducible documentation"],
+        },
+        {
+          name: "Data Science Portal",
+          benefit: "Explore datasets, analysis tools and transformation pipelines",
+          features: ["FAIR dataset catalog", "Exploration and cleaning tools", "Reproducible pipelines"],
+        },
+        {
+          name: "Automation Portal",
+          benefit: "Discover, configure and operate automation workflows",
+          features: ["Catalog of automatable processes", "Edge execution engines", "Real-time monitoring"],
+        },
+        {
+          name: "Research Portal",
+          benefit: "Organize projects, publications, scientific collaborations",
+          features: ["Research project management", "Bibliography and publications", "Collaboration tools"],
+        },
+      ],
+    },
+    aiEngines: {
+      title: "AI Engines for evaluation and integration",
+      intro: "Specialized engines transform skills, data and results into actionable value.",
+      methodLabel: "Method",
+      outputLabel: "Output",
+      engines: [
+        {
+          name: "Expertise Matching Engine",
+          purpose: "Link needs, skills and projects",
+          method: "Profile analysis, semantic matching, team recommendation",
+          output: "List of relevant experts, skill assessment",
+        },
+        {
+          name: "Team Composition Engine",
+          purpose: "Form optimal teams according to objectives and constraints",
+          method: "AHP, TOPSIS, constrained optimization",
+          output: "Recomposed teams, resource plans",
+        },
+        {
+          name: "Certification Engine",
+          purpose: "Evaluate, validate and certify skills",
+          method: "Tests, exercises, peer validation, production audit",
+          output: "Awarded badge, Gx level, quality finish",
+        },
+        {
+          name: "AI Solutions Recommender",
+          purpose: "Recommend AI solutions appropriate to needs",
+          method: "Need analysis, catalog matching, impact estimation",
+          output: "Proposed solutions, integration plans",
+        },
+      ],
+    },
+    interoperability: {
+      title: "Interoperability with AI Model Factory",
+      intro: "Lab results feed SOS EXPERT, SOS EXPERT needs feed new research questions.",
+      flows: [
+        {
+          from: "AI Model Factory",
+          to: "SOS EXPERT",
+          description: "Qualified models are integrated as evaluation engines",
+        },
+        {
+          from: "SOS EXPERT",
+          to: "AI Model Factory",
+          description: "Field needs become research questions",
+        },
+      ],
+    },
+  },
   modes: {
     label: "Three ways to work",
     title: "Choose your level. Your assumptions stay visible at every step.",
@@ -652,10 +918,68 @@ const en: Dict = {
     ],
   },
   ecosystem: {
-    label: "Ecosystem",
-    title: "The scientific component of the OXTONIA ecosystem",
-    text: "AI Model Factory is part of a set of complementary platforms dedicated to research, training and the responsible use of AI.",
+    label: "The OXTONIA Ecosystem",
+    title: "Eight complementary universes for AI innovation",
+    text: "OXTONIA brings together knowledge, skills, technologies and initiatives within a shared ecosystem for creating value. The world doesn't lack ideas, researchers, experts, or tools. What often lacks are bridges: between discovery and application, between a skill and the project that needs it, between entrepreneurial ambition and the resources to realize it.",
     current: "this platform",
+    universities: [
+      {
+        name: "AI Model Factory",
+        benefit: "Explore, create, compare and make AI methods and models reproducible",
+        key1: "Rigorous scientific experimentation",
+        key2: "Six specialized Labs with traceability",
+        link: "See the six Labs"
+      },
+      {
+        name: "SOS EXPERT / AI Experts Federation",
+        benefit: "Recognize skills, form teams and mobilize expertise on demand",
+        key1: "Meritocratic badges G1-G9 with Mat/Satin/LaQUO finishes",
+        key2: "Open federation for IA, DATA, automation talents",
+        link: "Discover SOS EXPERT"
+      },
+      {
+        name: "AI Solutions Marketplace",
+        benefit: "Provide AI solutions for use or integration",
+        key1: "Catalog of qualified solutions for practical use",
+        key2: "Integration assisted by SOS EXPERT experts",
+        link: "Explore the solutions"
+      },
+      {
+        name: "Scientific Research Platform",
+        benefit: "Organize projects, publications, collaborations and scientific productions",
+        key1: "Spaces dedicated to projects, labs, teams",
+        key2: "Valorization of publications and contributions",
+        link: "Join the research"
+      },
+      {
+        name: "AI Education & Training",
+        benefit: "Train, support, transmit knowledge and develop skills",
+        key1: "Guided paths and hands-on workshops",
+        key2: "Training by field experts",
+        link: "Propose a training"
+      },
+      {
+        name: "Green Edge Tiny Engine",
+        benefit: "Bring intelligence to Edge systems and constrained environments",
+        key1: "TinyML on highly constrained devices",
+        key2: "Local execution according to use cases",
+        link: "Discover Edge AI"
+      },
+      {
+        name: "Smart-UP",
+        benefit: "Support ideas, projects and entrepreneurial initiatives",
+        key1: "Formalizing needs and business models",
+        key2: "Mobilizing experts, mentors, partners",
+        link: "Structure your project"
+      },
+      {
+        name: "AST - Tech Survival Agents",
+        benefit: "Support technology adoption in activities",
+        key1: "Train people to tame new technologies",
+        key2: "Enable continuity of professional practices",
+        link: "Become a Tech Agent"
+      }
+    ],
   },
   cta: {
     label: "Early access",
