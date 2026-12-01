@@ -33,39 +33,24 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="section-space-xl relative overflow-hidden">
-      <div className="absolute inset-0 noise-overlay" aria-hidden />
-      <div
-        className="absolute top-1/4 right-1/5 w-[40rem] h-[40rem] rounded-full bg-electric-blue/5 blur-3xl float"
-        aria-hidden
-      />
-      <div
-        className="absolute bottom-1/4 left-1/5 w-[30rem] h-[30rem] rounded-full bg-vivid-pink/5 blur-3xl float"
-        style={{ animationDelay: '-4s' }}
-        aria-hidden
-      />
-      <div className={`${COLUMN} relative z-10`}>
-        <div className="fade-in-up stagger-1">
-          <TraceMark label={c.label} filled />
-        </div>
+    <section id="contact" className="section-space-xl">
+      <div className={`${COLUMN}`}>
+        <TraceMark label={c.label} filled />
         <div className="mt-8 grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-24">
-          <div className="fade-in-up stagger-2">
+          <div>
             <Heading>{c.title}</Heading>
             <p className="mt-6 max-w-[52ch] text-lg text-muted-foreground md:text-xl">{c.subtitle}</p>
           </div>
 
-          <div className="lg:pt-3 fade-in-up stagger-3">
+          <div className="lg:pt-3">
             {sent ? (
-              <div
-                role="status"
-                className="card-glow p-8 md:p-10 border-t border-trace/30"
-              >
-                <h3 className="font-display text-3xl text-foreground text-gradient-primary">{c.successTitle}</h3>
+              <div role="status" className="rounded-xl border p-8 md:p-10 border-t-trace/30 bg-card/30">
+                <h3 className="font-display text-3xl text-foreground">{c.successTitle}</h3>
                 <p className="mt-4 text-muted-foreground">{c.successText}</p>
                 <Button
                   variant="quiet"
                   size="xl"
-                  className="mt-6 card-glow border-trace/30 hover:card-glow-hover hover:border-trace/60"
+                  className="mt-6 border border-border hover:border-foreground hover:bg-accent/10"
                   onClick={() => {
                     setValues(EMPTY);
                     setSent(false);
@@ -75,7 +60,7 @@ export function Contact() {
                 </Button>
               </div>
             ) : (
-              <form noValidate onSubmit={onSubmit} className="card-glow p-8 md:p-10 space-y-6">
+              <form noValidate onSubmit={onSubmit} className="rounded-xl border p-8 md:p-10 space-y-6 bg-card/30">
                 <div className="grid gap-6 sm:grid-cols-2">
                   <Field id="name" label={c.name} error={errors.name && c.errors.name}>
                     <input
@@ -142,7 +127,7 @@ export function Contact() {
                     onChange={update("message")}
                   />
                 </Field>
-                <Button type="submit" variant="primary" size="xl" className="w-full sm:w-auto card-glow border-trace/30 hover:border-trace/60">
+                <Button type="submit" variant="primary" size="xl" className="w-full sm:w-auto hover:scale-up transition-transform duration-300">
                   {c.submit}
                 </Button>
               </form>
@@ -167,7 +152,7 @@ function Field({
 }) {
   return (
     <div className="space-y-2">
-      <label htmlFor={id} className="text-sm font-medium text-foreground text-gradient-electric">
+      <label htmlFor={id} className="text-sm font-medium text-foreground">
         {label}
       </label>
       {children}
