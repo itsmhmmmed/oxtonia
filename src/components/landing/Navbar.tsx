@@ -64,17 +64,17 @@ export function Navbar() {
         scrolled || open ? "border-border" : "border-transparent",
       )}
     >
-      <nav className={cn(COLUMN, "flex h-16 items-center justify-between gap-6")}>
+      <nav className={cn(COLUMN, "flex h-16 items-center justify-between gap-10")}>
         <a href="#top" aria-label="OXTONIA" onClick={() => setOpen(false)}>
           <Logo />
         </a>
 
-        <ul className="hidden items-center gap-5 xl:flex">
+        <ul className="hidden items-center gap-10 xl:flex">
           {LINKS.map((id) => (
             <li key={id}>
               <a
                 href={`#${id}`}
-                className="whitespace-nowrap text-sm text-muted-foreground transition-colors hover:text-foreground"
+                className="whitespace-nowrap text-sm font-medium text-muted-foreground transition-colors duration-200 hover:text-foreground"
               >
                 {t.nav[id]}
               </a>
@@ -82,19 +82,19 @@ export function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-5">
           <LangToggle />
           <Button
             asChild
             variant="primary"
             size="sm"
-            className="hidden h-9 px-4 text-sm sm:inline-flex"
+            className="hidden h-10 px-6 text-sm font-medium sm:inline-flex"
           >
             <a href="#contact">{t.nav.cta}</a>
           </Button>
           <button
             type="button"
-            className="cursor-pointer rounded-sm p-2 text-foreground xl:hidden"
+            className="cursor-pointer rounded-md p-2 text-foreground transition-colors duration-200 hover:bg-accent/20 xl:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-label={open ? t.meta.closeMenu : t.meta.menu}
@@ -108,7 +108,7 @@ export function Navbar() {
         <div
           className={cn(
             COLUMN,
-            "max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border pt-2 pb-6 xl:hidden",
+            "max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border pt-4 pb-8 xl:hidden",
           )}
         >
           <ul className="flex flex-col">
@@ -117,14 +117,14 @@ export function Navbar() {
                 <a
                   href={`#${id}`}
                   onClick={() => setOpen(false)}
-                  className="block border-b border-border py-3.5 font-display text-xl text-foreground"
+                  className="block border-b border-border py-5 font-medium text-base text-foreground transition-colors duration-200 hover:bg-accent/10"
                 >
                   {t.nav[id]}
                 </a>
               </li>
             ))}
           </ul>
-          <Button asChild variant="primary" size="xl" className="mt-6 w-full pulse-subtle">
+          <Button asChild variant="primary" size="xl" className="mt-8 w-full">
             <a href="#contact" onClick={() => setOpen(false)}>
               {t.nav.cta}
             </a>
