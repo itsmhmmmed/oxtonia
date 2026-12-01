@@ -1,5 +1,6 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { ChevronDown } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { useLang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import {
@@ -38,27 +39,28 @@ export function Contact() {
         <div className="mt-8 grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-24">
           <div>
             <Heading>{c.title}</Heading>
-            <p className="mt-6 max-w-[52ch] text-lg text-ink-muted md:text-xl">{c.subtitle}</p>
+            <p className="mt-6 max-w-[52ch] text-lg text-muted-foreground md:text-xl">{c.subtitle}</p>
           </div>
 
           <div className="lg:pt-3">
             {sent ? (
-              <div role="status" className="panel p-8 md:p-10 border-t-2 border-primary">
-                <h3 className="font-display text-3xl text-ink">{c.successTitle}</h3>
-                <p className="mt-4 text-ink-muted">{c.successText}</p>
-                <button
-                  type="button"
-                  className="btn-secondary mt-6 hover:scale-up transition-transform duration-300"
+              <div role="status" className="rounded-xl border p-8 md:p-10 border-t-trace/30 bg-card/30">
+                <h3 className="font-display text-3xl text-foreground">{c.successTitle}</h3>
+                <p className="mt-4 text-muted-foreground">{c.successText}</p>
+                <Button
+                  variant="quiet"
+                  size="xl"
+                  className="mt-6 border border-border hover:border-foreground hover:bg-accent/10"
                   onClick={() => {
                     setValues(EMPTY);
                     setSent(false);
                   }}
                 >
                   {c.again}
-                </button>
+                </Button>
               </div>
             ) : (
-              <form noValidate onSubmit={onSubmit} className="panel p-8 md:p-10 space-y-6">
+              <form noValidate onSubmit={onSubmit} className="rounded-xl border p-8 md:p-10 space-y-6 bg-card/30">
                 <div className="grid gap-6 sm:grid-cols-2">
                   <Field id="name" label={c.name} error={errors.name && c.errors.name}>
                     <input
@@ -103,14 +105,14 @@ export function Contact() {
                         {c.profilePh}
                       </option>
                       {PROFILES.map((p) => (
-                        <option key={p} value={p} className="bg-surface-1 text-ink">
+                        <option key={p} value={p} className="bg-background text-foreground">
                           {c.profiles[p]}
                         </option>
                       ))}
                     </select>
                     <ChevronDown
                       aria-hidden
-                      className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-ink-muted"
+                      className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-muted-foreground"
                     />
                   </div>
                 </Field>
@@ -125,9 +127,9 @@ export function Contact() {
                     onChange={update("message")}
                   />
                 </Field>
-                <button type="submit" className="btn-primary w-full sm:w-auto hover:scale-up transition-transform duration-300">
+                <Button type="submit" variant="primary" size="xl" className="w-full sm:w-auto hover:scale-up transition-transform duration-300">
                   {c.submit}
-                </button>
+                </Button>
               </form>
             )}
           </div>
@@ -150,7 +152,7 @@ function Field({
 }) {
   return (
     <div className="space-y-2">
-      <label htmlFor={id} className="text-sm font-medium text-ink">
+      <label htmlFor={id} className="text-sm font-medium text-foreground">
         {label}
       </label>
       {children}

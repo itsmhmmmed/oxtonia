@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { useLang, type Lang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import { Logo } from "./Logo";
@@ -22,7 +23,7 @@ function LangToggle() {
     <div
       role="group"
       aria-label={t.meta.langToggle}
-      className="flex rounded-sm border border-hairline p-0.5 text-xs font-medium bg-surface-1"
+      className="flex rounded-sm border border-border p-0.5 text-xs font-medium"
     >
       {(["fr", "en"] as Lang[]).map((l) => (
         <button
@@ -33,8 +34,8 @@ function LangToggle() {
           className={cn(
             "cursor-pointer rounded-sm px-2.5 py-1 transition-colors",
             lang === l
-              ? "bg-primary text-primary-foreground"
-              : "text-ink-muted hover:text-ink hover:bg-surface-2",
+              ? "bg-secondary text-foreground"
+              : "text-muted-foreground hover:text-foreground",
           )}
         >
           {l.toUpperCase()}
@@ -59,8 +60,8 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 border-b bg-background/80 backdrop-blur-sm transition-colors duration-300",
-        scrolled || open ? "border-hairline" : "border-transparent",
+        "fixed inset-x-0 top-0 z-50 border-b bg-background transition-colors duration-300",
+        scrolled || open ? "border-border" : "border-transparent",
       )}
     >
       <nav className={cn(COLUMN, "flex h-16 items-center justify-between gap-10")}>
@@ -73,7 +74,7 @@ export function Navbar() {
             <li key={id}>
               <a
                 href={`#${id}`}
-                className="whitespace-nowrap text-sm font-medium text-ink-muted transition-colors duration-150 hover:text-ink nav-link"
+                className="whitespace-nowrap text-sm font-medium text-muted-foreground transition-colors duration-200 hover:text-foreground"
               >
                 {t.nav[id]}
               </a>
@@ -83,15 +84,17 @@ export function Navbar() {
 
         <div className="flex items-center gap-5">
           <LangToggle />
-          <a
-            href="#contact"
-            className="hidden h-10 px-4 text-sm font-medium rounded-md btn-primary sm:inline-flex"
+          <Button
+            asChild
+            variant="primary"
+            size="sm"
+            className="hidden h-10 px-6 text-sm font-medium sm:inline-flex"
           >
-            {t.nav.cta}
-          </a>
+            <a href="#contact">{t.nav.cta}</a>
+          </Button>
           <button
             type="button"
-            className="cursor-pointer rounded-md p-2 text-ink transition-colors duration-150 hover:bg-surface-2 xl:hidden"
+            className="cursor-pointer rounded-md p-2 text-foreground transition-colors duration-200 hover:bg-accent/20 xl:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-label={open ? t.meta.closeMenu : t.meta.menu}
@@ -105,7 +108,7 @@ export function Navbar() {
         <div
           className={cn(
             COLUMN,
-            "max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-hairline pt-4 pb-8 xl:hidden",
+            "max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border pt-4 pb-8 xl:hidden",
           )}
         >
           <ul className="flex flex-col">
@@ -114,20 +117,18 @@ export function Navbar() {
                 <a
                   href={`#${id}`}
                   onClick={() => setOpen(false)}
-                  className="block border-b border-hairline py-5 font-medium text-base text-ink transition-colors duration-150 hover:bg-surface-2"
+                  className="block border-b border-border py-5 font-medium text-base text-foreground transition-colors duration-200 hover:bg-accent/10"
                 >
                   {t.nav[id]}
                 </a>
               </li>
             ))}
           </ul>
-          <a
-            href="#contact"
-            onClick={() => setOpen(false)}
-            className="mt-8 w-full btn-primary text-center block"
-          >
-            {t.nav.cta}
-          </a>
+          <Button asChild variant="primary" size="xl" className="mt-8 w-full">
+            <a href="#contact" onClick={() => setOpen(false)}>
+              {t.nav.cta}
+            </a>
+          </Button>
         </div>
       )}
     </header>

@@ -21,7 +21,7 @@ export function DecorativeDots({ className }: { className?: string }) {
       >
         <defs>
           <pattern id="dot-pattern" x="20%" y="20%" width="80" height="80" patternUnits="userSpaceOnUse">
-            <circle cx="40" cy="40" r="1.5" fill="rgba(94, 106, 210, 0.08)" />
+            <circle cx="40" cy="40" r="1.5" fill="rgba(242, 163, 58, 0.08)" />
           </pattern>
         </defs>
         <rect width="100%" height="100%" fill="url(#dot-pattern)" />
@@ -46,7 +46,7 @@ export function GeometricOrbs({ className }: { className?: string }) {
       >
         <path
           d="M200 0C253 0 300 47 300 100C300 153 253 200 200 200C147 200 100 153 100 100C100 47 147 0 200 0Z"
-          stroke="rgba(94, 106, 210, 0.3)"
+          stroke="rgba(242, 163, 90, 0.3)"
           strokeWidth="1.5"
           />
       </svg>
@@ -57,12 +57,12 @@ export function GeometricOrbs({ className }: { className?: string }) {
       >
         <path
           d="M200 0C253 0 300 47 300 100C300 153 253 200 200 200C147 200 100 153 100 100C100 47 147 0 200 0Z"
-          stroke="rgba(94, 106, 210, 0.3)"
+          stroke="rgba(242, 163, 90, 0.3)"
           strokeWidth="1"
         />
         <path
           d="M150 50C180 50 200 70 200 100C200 130 180 150 150 150C120 150 100 130 100 100C100 70 120 50 150 50Z"
-          stroke="rgba(94, 106, 210, 0.3)"
+          stroke="rgba(242, 163, 90, 0.3)"
           strokeWidth="1"
         />
       </svg>
@@ -87,8 +87,8 @@ export function AccentLines({ className }: { className?: string }) {
         <line x1="1" y1="0" x2="1" y2="100" stroke="url(#gradient)" strokeWidth="0.5" />
         <defs>
           <linearGradient id="gradient" x1="0" y1="0" x2="0" y2="1">
-            <stop stopColor="rgba(94, 106, 210, 0.5)" />
-            <stop offset="1" stopColor="rgba(94, 106, 210, 0)" />
+            <stop stopColor="rgba(242, 163, 58, 0.5)" />
+            <stop offset="1" stopColor="rgba(242, 163, 58, 0)" />
           </linearGradient>
         </defs>
       </svg>
