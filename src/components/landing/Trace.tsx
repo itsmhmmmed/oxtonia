@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 /**
  * Page column shared by every section. The trace line sits in its left padding:
- * at 1.5rem from the column edge; content starts at 4rem.
+ * at 1.5rem (md: 2.5rem) from the column edge; content starts at 3rem (md: 6rem).
  * Max content width 1120px.
  */
 export const COLUMN = "relative mx-auto w-full max-w-[1120px] pl-6 pr-4 md:pl-16 md:pr-4";
@@ -19,10 +19,9 @@ export function TraceLine() {
   );
 }
 
-/** A node on the trace line, placed at the start of a section, with its plain label. */
 export function TraceMark({ label, filled }: { label: string; filled?: boolean }) {
   return (
-    <div className="relative flex items-center">
+    <div className="relative flex items-start gap-3">
       <span
         aria-hidden
         className={cn(
@@ -39,33 +38,27 @@ export function Section({
   id,
   label,
   children,
-  className,
 }: {
   id?: string;
   label: string;
   children: ReactNode;
-  className?: string;
 }) {
   return (
-    <section
-      id={id}
-      aria-label={id ? undefined : label}
-      className={cn("py-24 md:py-36", className)}
-    >
-      <div className={COLUMN}>
+    <section id={id} className="section-space">
+      <TraceLine />
+      <div className={cn(COLUMN, "relative")}>
+        {children}
         <TraceMark label={label} />
-        <div className="mt-8">{children}</div>
       </div>
     </section>
   );
 }
 
-export function Heading({ children, className }: { children: ReactNode; className?: string }) {
+export function Heading({ children }: { children: ReactNode }) {
   return (
     <h2
       className={cn(
-        "max-w-4xl text-[2.25rem] leading-[1.05] text-foreground md:text-[3.4rem]",
-        className,
+        "font-display text-48px leading-none tracking-[-0.02em] md:text-48px md:leading-none",
       )}
     >
       {children}

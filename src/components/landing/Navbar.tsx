@@ -22,7 +22,7 @@ function LangToggle() {
     <div
       role="group"
       aria-label={t.meta.langToggle}
-      className="flex rounded-sm border border-border p-0.5 text-xs font-medium bg-surface-1"
+      className="flex rounded-sm border border-hairline p-0.5 text-xs font-medium bg-surface-1"
     >
       {(["fr", "en"] as Lang[]).map((l) => (
         <button
@@ -34,7 +34,7 @@ function LangToggle() {
             "cursor-pointer rounded-sm px-2.5 py-1 transition-colors",
             lang === l
               ? "bg-primary text-primary-foreground"
-              : "text-muted-foreground hover:text-foreground hover:bg-surface-2",
+              : "text-ink-muted hover:text-ink hover:bg-surface-2",
           )}
         >
           {l.toUpperCase()}
@@ -46,10 +46,23 @@ function LangToggle() {
 
 export function Navbar() {
   const { t } = useLang();
+  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 16);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/80 backdrop-blur-sm">
+    <header
+      className={cn(
+        "fixed inset-x-0 top-0 z-50 border-b bg-background/80 backdrop-blur-sm transition-colors duration-300",
+        scrolled || open ? "border-hairline" : "border-transparent",
+      )}
+    >
       <nav className={cn(COLUMN, "flex h-16 items-center justify-between gap-10")}>
         <a href="#top" aria-label="OXTONIA" onClick={() => setOpen(false)}>
           <Logo />
@@ -60,7 +73,7 @@ export function Navbar() {
             <li key={id}>
               <a
                 href={`#${id}`}
-                className="whitespace-nowrap text-sm font-medium text-muted-foreground transition-colors duration-150 hover:text-foreground nav-link"
+                className="whitespace-nowrap text-sm font-medium text-ink-muted transition-colors duration-150 hover:text-ink nav-link"
               >
                 {t.nav[id]}
               </a>
@@ -78,7 +91,7 @@ export function Navbar() {
           </a>
           <button
             type="button"
-            className="cursor-pointer rounded-md p-2 text-foreground transition-colors duration-150 hover:bg-surface-2 xl:hidden"
+            className="cursor-pointer rounded-md p-2 text-ink transition-colors duration-150 hover:bg-surface-2 xl:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-label={open ? t.meta.closeMenu : t.meta.menu}
@@ -92,7 +105,7 @@ export function Navbar() {
         <div
           className={cn(
             COLUMN,
-            "max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border pt-4 pb-8 xl:hidden"
+            "max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-hairline pt-4 pb-8 xl:hidden",
           )}
         >
           <ul className="flex flex-col">
@@ -101,7 +114,7 @@ export function Navbar() {
                 <a
                   href={`#${id}`}
                   onClick={() => setOpen(false)}
-                  className="block border-b border-border py-5 font-medium text-base text-foreground transition-colors duration-150 hover:bg-surface-2"
+                  className="block border-b border-hairline py-5 font-medium text-base text-ink transition-colors duration-150 hover:bg-surface-2"
                 >
                   {t.nav[id]}
                 </a>

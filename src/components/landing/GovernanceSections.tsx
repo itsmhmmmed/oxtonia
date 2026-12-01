@@ -37,7 +37,7 @@ function ScientificLoop() {
             cx={point.x}
             cy={point.y}
             r="3"
-            fill="var(--primary)"
+            fill="var(--signal)"
           />
           <text
             x={point.x}
@@ -58,10 +58,10 @@ export function Science() {
   const s = t.science;
   return (
     <Section id="science" label={s.label}>
-      <div className="grid gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-32">
+      <div className="panel grid gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-32">
         <div>
           <Heading>{s.title}</Heading>
-          <p className="mt-10 max-w-[68ch] text-lg leading-relaxed text-muted-foreground md:text-xl">
+          <p className="mt-10 max-w-[68ch] text-lg leading-relaxed text-ink-muted md:text-xl">
             {s.intro}
           </p>
         </div>
@@ -72,34 +72,34 @@ export function Science() {
 
       {/* Simple method table */}
       <div className="mt-20 space-y-6">
-        <div className="panel p-6 md:p-8">
-          <caption className="mb-6 block text-left font-display text-3rem leading-snug text-foreground md:text-4rem">
+        <div className="rounded-xl border p-6 md:p-8 bg-surface-1/30">
+          <caption className="mb-6 block text-left font-display text-3rem leading-snug text-ink md:text-4rem">
             {s.tableTitle}
           </caption>
           <div className="grid gap-4 md:grid-cols-3" role="table">
             {/* Header */}
-            <div className="col-span-3 hidden md:grid md:grid-cols-3 gap-4 pb-4 border-b border-border">
+            <div className="col-span-3 hidden md:grid md:grid-cols-3 gap-4 pb-4 border-b border-hairline">
               {s.columns.map((column, index) => (
-                <div key={column} className="font-semibold text-sm text-foreground uppercase tracking-wider" role="columnheader">
+                <div key={column} className="font-semibold text-sm text-ink uppercase tracking-wider" role="columnheader">
                   {column}
                 </div>
               ))}
             </div>
             {s.methods.map((method, i) => (
               <div key={method.name} className="contents" role="row">
-                <div className="border border-border p-5 md:p-6 hover:scale-up transition-transform duration-300 panel" role="cell">
-                  <span className="text-xs text-muted-foreground uppercase tracking-wider md:hidden">{s.columns[0]}:</span>
-                  <p className="font-display text-2.2rem font-normal leading-snug text-foreground md:text-2.5rem">
+                <div className="border border-hairline p-5 md:p-6 hover:scale-up transition-transform duration-300" role="cell">
+                  <span className="text-xs text-ink-muted uppercase tracking-wider md:hidden">{s.columns[0]}:</span>
+                  <p className="font-display text-2.2rem font-normal leading-snug text-ink md:text-2.5rem">
                     {method.name}
                   </p>
                 </div>
-                <div className="border border-border p-5 md:p-6" role="cell">
-                  <span className="text-xs text-muted-foreground uppercase tracking-wider md:hidden">{s.columns[1]}:</span>
-                  <p className="text-foreground leading-relaxed">{method.capability}</p>
+                <div className="border border-hairline p-5 md:p-6" role="cell">
+                  <span className="text-xs text-ink-muted uppercase tracking-wider md:hidden">{s.columns[1]}:</span>
+                  <p className="text-ink leading-relaxed">{method.capability}</p>
                 </div>
-                <div className="border border-border p-5 md:p-6" role="cell">
-                  <span className="text-xs text-muted-foreground uppercase tracking-wider md:hidden">{s.columns[2]}:</span>
-                  <p className="text-muted-foreground leading-relaxed">{method.limit}</p>
+                <div className="border border-hairline p-5 md:p-6" role="cell">
+                  <span className="text-xs text-ink-muted uppercase tracking-wider md:hidden">{s.columns[2]}:</span>
+                  <p className="text-ink-muted leading-relaxed">{method.limit}</p>
                 </div>
               </div>
             ))}
@@ -107,12 +107,12 @@ export function Science() {
         </div>
       </div>
 
-      <div className="mt-12 max-w-[72ch] space-y-6 leading-relaxed text-foreground">
+      <div className="mt-12 max-w-[72ch] space-y-6 leading-relaxed text-ink">
         {s.closing.map((paragraph, i) => (
-          <p key={paragraph} className="panel p-6">{paragraph}</p>
+          <p key={paragraph} className="border border-hairline p-6 text-ink">{paragraph}</p>
         ))}
       </div>
-      <p className="mt-8 text-sm text-muted-foreground">{s.note}</p>
+      <p className="mt-8 text-sm text-ink-muted">{s.note}</p>
     </Section>
   );
 }
@@ -122,25 +122,25 @@ export function Ethics() {
   const e = t.ethics;
   return (
     <Section id="ethique" label={e.label}>
-      <div className="grid items-start gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-28">
+      <div className="panel grid items-start gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-28">
         <div className="lg:sticky lg:top-24">
           <Heading>{e.title}</Heading>
-          <p className="mt-10 max-w-[68ch] text-lg leading-relaxed text-muted-foreground md:text-xl">
+          <p className="mt-10 max-w-[68ch] text-lg leading-relaxed text-ink-muted md:text-xl">
             {e.intro}
           </p>
         </div>
         <div className="space-y-4">
           {e.items.map((item, i) => (
-            <div key={item.title} className="panel p-8 hover:scale-up transition-transform duration-300">
-              <dt className="font-display text-2.5rem font-semibold leading-snug text-foreground">
+            <div key={item.title} className="panel rounded-xl border p-8 hover:scale-up transition-transform duration-300">
+              <dt className="font-display text-2.5rem font-semibold leading-snug text-ink">
                 {item.title}
               </dt>
-              <dd className="mt-5 max-w-[68ch] leading-relaxed text-muted-foreground">{item.text}</dd>
+              <dd className="mt-5 max-w-[68ch] leading-relaxed text-ink-muted">{item.text}</dd>
             </div>
           ))}
         </div>
       </div>
-      <p className="mt-20 max-w-4xl font-display text-3rem leading-snug text-foreground md:text-4rem">
+      <p className="mt-20 max-w-4xl font-display text-3rem leading-snug text-ink md:text-4rem">
         {e.closing}
       </p>
     </Section>
@@ -154,20 +154,20 @@ export function Sovereignty() {
     <Section id="souverainete" label={s.label}>
       <div>
         <Heading>{s.title}</Heading>
-        <p className="mt-10 max-w-[72ch] text-lg leading-relaxed text-muted-foreground md:text-xl">{s.intro}</p>
+        <p className="mt-10 max-w-[72ch] text-lg leading-relaxed text-ink-muted md:text-xl">{s.intro}</p>
       </div>
       <dl className="mt-16 grid gap-8 md:grid-cols-3">
         {s.items.map((item, i) => (
           <div
             key={item.title}
-            className="panel p-8 hover:scale-up transition-transform duration-300"
+            className="panel rounded-xl border p-8 hover:scale-up transition-transform duration-300"
           >
-            <dt className="font-display text-2.5rem text-foreground md:text-3rem">{item.title}</dt>
-            <dd className="mt-6 max-w-[62ch] leading-relaxed text-muted-foreground">{item.text}</dd>
+            <dt className="font-display text-2.5rem text-ink md:text-3rem">{item.title}</dt>
+            <dd className="mt-6 max-w-[62ch] leading-relaxed text-ink-muted">{item.text}</dd>
           </div>
         ))}
       </dl>
-      <p className="mt-20 max-w-4xl font-display text-3rem leading-snug text-foreground md:text-4rem">
+      <p className="mt-20 max-w-4xl font-display text-3rem leading-snug text-ink md:text-4rem">
         {s.closing}
       </p>
     </Section>
@@ -177,7 +177,7 @@ export function Sovereignty() {
 export function MaturityNote() {
   const { t } = useLang();
   return (
-    <p className="pb-12 text-base leading-relaxed text-muted-foreground text-center">
+    <p className="pb-12 text-base leading-relaxed text-ink-muted text-center">
       {t.footer.vision}
     </p>
   );

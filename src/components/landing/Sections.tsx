@@ -12,9 +12,9 @@ export function Problem() {
       <Heading>{t.problem.title}</Heading>
       <div className="mt-24 max-w-3xl space-y-20">
         {t.problem.items.map((item) => (
-          <div key={item.title} className="panel p-8">
-            <h3 className="text-2.2rem leading-tight text-foreground md:text-2.5rem">{item.title}</h3>
-            <p className="mt-5 max-w-[60ch] text-lg leading-relaxed text-muted-foreground">{item.text}</p>
+          <div key={item.title}>
+            <h3 className="text-2.2rem leading-tight text-ink md:text-2.5rem">{item.title}</h3>
+            <p className="mt-5 max-w-[60ch] text-lg leading-relaxed text-ink-muted">{item.text}</p>
           </div>
         ))}
       </div>
@@ -28,18 +28,18 @@ export function Concept() {
   const c = t.concept;
   return (
     <Section id="concept" label={c.label}>
-      <div className="grid gap-28 lg:grid-cols-[1.15fr_0.85fr] lg:gap-32">
+      <div className="panel grid gap-28 lg:grid-cols-[1.15fr_0.85fr] lg:gap-32">
         <div>
           <Heading>{c.title}</Heading>
-          <p className="mt-12 max-w-[58ch] font-display text-xl leading-relaxed text-foreground md:text-2.5rem">
+          <p className="mt-12 max-w-[58ch] font-display text-xl leading-relaxed text-ink md:text-2.5rem">
             {c.quote}
           </p>
-          <p className="mt-14 text-sm text-muted-foreground">{c.paradigmsLabel}</p>
-          <ul className="mt-6 flex flex-wrap border-l border-border">
+          <p className="mt-14 text-sm text-ink-muted">{c.paradigmsLabel}</p>
+          <ul className="mt-6 flex flex-wrap border-l border-hairline">
             {c.paradigms.map((p) => (
               <li
                 key={p}
-                className="border-r border-border px-6 py-3 font-display text-lg text-foreground"
+                className="border-r border-hairline px-6 py-3 font-display text-lg text-ink"
               >
                 {p}
               </li>
@@ -48,13 +48,13 @@ export function Concept() {
         </div>
 
         <div className="lg:pt-36">
-          <h3 className="text-2.2rem text-foreground md:text-2.8rem">{c.engineTitle}</h3>
-          <p className="mt-5 max-w-[52ch] text-muted-foreground">{c.engineText}</p>
-          <dl className="mt-12 space-y-6">
+          <h3 className="text-2.2rem text-ink md:text-2.8rem">{c.engineTitle}</h3>
+          <p className="mt-5 max-w-[52ch] text-ink-muted">{c.engineText}</p>
+          <dl className="mt-12 border-t border-hairline">
             {c.engineFeatures.map((f) => (
-              <div key={f.title} className="panel p-6">
-                <dt className="font-medium text-foreground">{f.title}</dt>
-                <dd className="mt-3 text-muted-foreground max-w-[52ch]">{f.text}</dd>
+              <div key={f.title} className="border-b border-hairline py-7">
+                <dt className="font-medium text-ink">{f.title}</dt>
+                <dd className="mt-3 text-ink-muted max-w-[52ch]">{f.text}</dd>
               </div>
             ))}
           </dl>
@@ -72,15 +72,15 @@ export function Labs() {
   return (
     <Section id="labs" label={t.labs.label}>
       <Heading>{t.labs.title}</Heading>
-      <p className="mt-10 max-w-[60ch] text-lg text-muted-foreground">{t.labs.subtitle}</p>
+      <p className="mt-10 max-w-[60ch] text-lg text-ink-muted">{t.labs.subtitle}</p>
 
-      <ul className="mt-24 border-t border-border">
+      <ul className="mt-24 border-t border-hairline">
         {t.labs.items.map((lab, i) => {
           const Glyph = LAB_GLYPHS[i];
           const isOpen = open === i;
           const panelId = `${baseId}-lab-${i}`;
           return (
-            <li key={lab.name} className={`border-b border-border ${isOpen ? "bg-surface-1 border-primary" : ""} transition-all duration-200`}>
+            <li key={lab.name} className="border-b border-hairline">
               <h3 className="font-sans">
                 <button
                   type="button"
@@ -94,15 +94,15 @@ export function Labs() {
                       className={cn(
                         "h-9 w-9 transition-colors md:h-10 md:w-10",
                         isOpen
-                          ? "text-primary"
-                          : "text-muted-foreground group-hover:text-foreground",
+                          ? "text-ink"
+                          : "text-ink-muted group-hover:text-ink",
                       )}
                     />
                   )}
-                  <span className="font-display text-2.2rem leading-snug text-foreground md:text-2.5rem">
+                  <span className="font-display text-2.2rem leading-snug text-ink md:text-2.5rem">
                     {lab.name}
                   </span>
-                  <span className="col-start-2 row-start-2 text-muted-foreground md:col-start-3 md:row-start-1">
+                  <span className="col-start-2 row-start-2 text-ink-muted md:col-start-3 md:row-start-1">
                     {lab.question}
                   </span>
                   <span
@@ -112,8 +112,8 @@ export function Labs() {
                       isOpen && "rotate-45",
                     )}
                   >
-                    <span className="absolute top-1/2 left-0 h-px w-3 bg-muted-foreground" />
-                    <span className="absolute top-0 left-1/2 h-3 w-px bg-muted-foreground" />
+                    <span className="absolute top-1/2 left-0 h-px w-3 bg-ink-muted" />
+                    <span className="absolute top-0 left-1/2 h-3 w-px bg-ink-muted" />
                   </span>
                 </button>
               </h3>
@@ -130,19 +130,19 @@ export function Labs() {
                 <div className="overflow-hidden">
                   <div className="pb-12 pt-5 pl-[4rem] md:pl-[5rem]">
                     <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
-                      <p className="max-w-[62ch] text-lg leading-relaxed text-foreground">{lab.intro}</p>
+                      <p className="max-w-[62ch] text-lg leading-relaxed text-ink">{lab.intro}</p>
                       <div>
-                        <h4 className="font-display text-xl text-foreground">{t.labs.exploreTitle}</h4>
-                        <ul className="mt-6 border-t border-border">
+                        <h4 className="font-display text-xl text-ink">{t.labs.exploreTitle}</h4>
+                        <ul className="mt-6 border-t border-hairline">
                           {lab.explore.map((item) => (
-                            <li key={item} className="border-b border-border py-5 text-base text-muted-foreground">{item}</li>
+                            <li key={item} className="border-b border-hairline py-5 text-base text-ink-muted">{item}</li>
                           ))}
                         </ul>
                       </div>
                     </div>
-                    <div className="mt-12 border-t border-border pt-7">
-                      <h4 className="font-sans font-semibold text-foreground">{t.labs.cautionTitle}</h4>
-                      <p className="mt-4 max-w-[62ch] leading-relaxed text-muted-foreground">{lab.caution}</p>
+                    <div className="mt-12 border-t border-hairline pt-7">
+                      <h4 className="font-sans font-semibold text-ink">{t.labs.cautionTitle}</h4>
+                      <p className="mt-4 max-w-[62ch] leading-relaxed text-ink-muted">{lab.caution}</p>
                     </div>
                   </div>
                 </div>
@@ -151,7 +151,7 @@ export function Labs() {
           );
         })}
       </ul>
-      <p className="mt-10 text-sm leading-relaxed text-muted-foreground">{t.labs.note}</p>
+      <p className="mt-10 text-sm leading-relaxed text-ink-muted">{t.labs.note}</p>
     </Section>
   );
 }
@@ -162,7 +162,7 @@ export function Video() {
   return (
     <Section id="video" label={t.video.label}>
       <Heading>{t.video.title}</Heading>
-      <div className="mt-16 aspect-video max-w-5xl overflow-hidden rounded-xl border border-border panel">
+      <div className="mt-16 aspect-video max-w-5xl overflow-hidden rounded-xl border border-hairline">
         {VIDEO_EMBED_URL ? (
           <iframe
             src={VIDEO_EMBED_URL}
@@ -173,7 +173,7 @@ export function Video() {
           />
         ) : (
           <div className="flex h-full w-full items-end p-8 md:p-12">
-            <p className="text-muted-foreground">{t.video.placeholder}</p>
+            <p className="text-ink-muted">{t.video.placeholder}</p>
           </div>
         )}
       </div>
@@ -192,7 +192,7 @@ export function Modes() {
       <div
         role="tablist"
         aria-label={t.modes.tabsLabel}
-        className="mt-16 flex gap-12 border-b border-border"
+        className="mt-16 flex gap-12 border-b border-hairline"
       >
         {t.modes.items.map((m, i) => (
           <button
@@ -204,10 +204,10 @@ export function Modes() {
             aria-controls="mode-panel"
             onClick={() => setActive(i)}
             className={cn(
-              "-mb-px cursor-pointer border-b-2 py-3 text-base font-medium transition-colors duration-200",
+              "-mb-px cursor-pointer border-b py-3 text-base font-medium transition-colors duration-200",
               active === i
-                ? "border-primary text-foreground"
-                : "border-transparent text-muted-foreground hover:text-foreground",
+                ? "border-ink text-ink"
+                : "border-transparent text-ink-muted hover:text-ink",
             )}
           >
             {m.name}
@@ -221,12 +221,12 @@ export function Modes() {
           aria-labelledby={`mode-tab-${active}`}
           className="grid gap-14 pt-14 md:grid-cols-[1fr_1fr] md:gap-28"
         >
-          <p className="max-w-[34ch] font-display text-2.5rem leading-snug text-foreground md:text-3rem">
+          <p className="max-w-[34ch] font-display text-2.5rem leading-snug text-ink md:text-3rem">
             {mode.lead}
           </p>
-          <ul className="border-t border-border space-y-4">
+          <ul className="border-t border-hairline">
             {mode.points.map((p) => (
-              <li key={p} className="border-b border-border py-6 text-foreground">
+              <li key={p} className="border-b border-hairline py-6 text-ink">
                 {p}
               </li>
             ))}
@@ -258,35 +258,34 @@ export function Traceability() {
               {!last && (
                 <span
                   aria-hidden
-                  className="absolute top-[1.8rem] -bottom-3 left-2.5 w-px -translate-x-1/2 bg-muted-foreground/60 md:hidden"
+                  className="absolute top-[1.8rem] -bottom-3 left-2.5 w-px -translate-x-1/2 bg-ink-muted/60 md:hidden"
                 />
               )}
               <div className="flex items-center md:w-full">
                 <span
                   aria-hidden
                   className={cn(
-                    "mt-3.5 h-3.5 w-3.5 shrink-0 rounded-full border-2 border-primary md:mt-0",
-                    last && "bg-primary",
-                    !last && "bg-background",
+                    "mt-3.5 h-3.5 w-3.5 shrink-0 rounded-full border border-ink md:mt-0",
+                    last && "bg-ink",
                   )}
                 />
                 {!last && (
-                  <span aria-hidden className="hidden h-px flex-1 bg-muted-foreground/60 md:block" />
+                  <span aria-hidden className="hidden h-px flex-1 bg-ink-muted/60 md:block" />
                 )}
               </div>
-              <span className="pr-10 font-display text-2.5rem text-foreground md:text-3rem">{step}</span>
+              <span className="pr-10 font-display text-2.5rem text-ink md:text-3rem">{step}</span>
             </li>
           );
         })}
       </ol>
 
       <div className="mt-28 max-w-4xl">
-        <p className="text-base text-muted-foreground leading-relaxed">{t.trace.fairIntro}</p>
-        <dl className="mt-8 grid grid-cols-2 border-t border-border md:grid-cols-4">
+        <p className="text-base text-ink-muted leading-relaxed">{t.trace.fairIntro}</p>
+        <dl className="mt-8 grid grid-cols-2 border-t border-hairline md:grid-cols-4">
           {t.trace.fair.map((f) => (
-            <div key={f.letter} className="border-b border-border py-7 pr-6 md:border-b-0">
-              <dt className="font-display text-4.5rem text-foreground">{f.letter}</dt>
-              <dd className="mt-2.5 text-sm text-muted-foreground">{f.word}</dd>
+            <div key={f.letter} className="border-b border-hairline py-7 pr-6 md:border-b-0">
+              <dt className="font-display text-4.5rem text-ink">{f.letter}</dt>
+              <dd className="mt-2.5 text-sm text-ink-muted">{f.word}</dd>
             </div>
           ))}
         </dl>
@@ -303,9 +302,9 @@ export function Audience() {
       <Heading>{t.audience.title}</Heading>
       <dl className="mt-20 grid max-w-5xl gap-x-24 md:grid-cols-2">
         {t.audience.items.map((a) => (
-          <div key={a.name} className="panel p-6">
-            <dt className="font-display text-2.5rem text-foreground md:text-3rem">{a.name}</dt>
-            <dd className="mt-4 max-w-[50ch] text-base text-muted-foreground">{a.text}</dd>
+          <div key={a.name} className="border-t border-hairline py-10">
+            <dt className="font-display text-2.5rem text-ink md:text-3rem">{a.name}</dt>
+            <dd className="mt-4 max-w-[50ch] text-base text-ink-muted">{a.text}</dd>
           </div>
         ))}
       </dl>
@@ -322,7 +321,7 @@ export function Principles() {
         {t.principles.items.map((p) => (
           <li
             key={p}
-            className="font-display text-3.5rem leading-[1.12] tracking-[-0.02em] text-foreground md:text-5.5rem"
+            className="font-display text-3.5rem leading-[1.12] tracking-[-0.02em] text-ink md:text-5.5rem"
           >
             {p}
           </li>
@@ -338,24 +337,27 @@ export function Ecosystem() {
   return (
     <Section id="ecosystem" label={t.ecosystem.label}>
       <Heading>{t.ecosystem.title}</Heading>
-      <p className="mt-10 max-w-[62ch] text-lg text-muted-foreground">{t.ecosystem.text}</p>
+      <p className="mt-10 max-w-[62ch] text-lg text-ink-muted">{t.ecosystem.text}</p>
 
       <div className="mt-24 grid gap-10">
         {t.ecosystem.universities.map((uni, i) => (
           <div
             key={uni.name}
-            className="panel p-10 hover:scale-up transition-transform duration-300"
+            className={cn(
+              "panel rounded-xl border p-10 hover:scale-up transition-transform duration-300",
+              i % 2 === 0 ? "bg-surface-1/40" : "bg-surface-1/25"
+            )}
           >
-            <h3 className="font-display text-2.5rem text-foreground md:text-3rem">{uni.name}</h3>
-            <p className="mt-4 text-base text-muted-foreground font-medium">{uni.benefit}</p>
+            <h3 className="font-display text-2.5rem text-ink md:text-3rem">{uni.name}</h3>
+            <p className="mt-4 text-base text-ink-muted font-medium">{uni.benefit}</p>
             <ul className="mt-6 grid gap-4 md:grid-cols-2">
               <li className="flex items-start gap-3">
-                <span className="text-foreground">•</span>
-                <span className="text-muted-foreground">{uni.key1}</span>
+                <span className="text-ink">•</span>
+                <span className="text-ink-muted">{uni.key1}</span>
               </li>
               <li className="flex items-start gap-3">
-                <span className="text-foreground">•</span>
-                <span className="text-muted-foreground">{uni.key2}</span>
+                <span className="text-ink">•</span>
+                <span className="text-ink-muted">{uni.key2}</span>
               </li>
             </ul>
           </div>
@@ -372,24 +374,24 @@ export function SosExpert() {
   return (
     <Section id="sos-expert" label={s.label}>
       <Heading>{s.title}</Heading>
-      <p className="mt-8 max-w-[62ch] text-lg text-muted-foreground">{s.subtitle}</p>
+      <p className="mt-8 max-w-[62ch] text-lg text-ink-muted">{s.subtitle}</p>
 
-      <div className="mt-16 max-w-[62ch] space-y-10 text-muted-foreground">
+      <div className="mt-16 max-w-[62ch] space-y-10 text-ink-muted">
         <p>{s.intro}</p>
       </div>
 
       {/* Badges Section */}
       <div className="mt-24">
-        <h3 className="font-display text-3.5rem text-foreground md:text-4.5rem">{s.badgeTitle}</h3>
-        <p className="mt-6 max-w-[62ch] text-lg text-muted-foreground">{s.badgeIntro}</p>
+        <h3 className="font-display text-3.5rem text-ink md:text-4.5rem">{s.badgeTitle}</h3>
+        <p className="mt-6 max-w-[62ch] text-lg text-ink-muted">{s.badgeIntro}</p>
 
         <div className="mt-12 grid gap-8 md:grid-cols-3">
           {s.badges.map((b) => (
-            <div className="panel p-8 hover:scale-up transition-transform duration-300">
-              <h4 className="font-display text-2rem text-foreground">{b.grade}</h4>
-              <p className="mt-3 text-muted-foreground font-medium">{b.level}</p>
-              <p className="mt-4 text-sm text-muted-foreground">{b.description}</p>
-              <p className="mt-4 text-xs text-muted-foreground/70">
+            <div className="panel rounded-xl border p-8 hover:scale-up transition-transform duration-300">
+              <h4 className="font-display text-2rem text-ink">{b.grade}</h4>
+              <p className="mt-3 text-ink-muted font-medium">{b.level}</p>
+              <p className="mt-4 text-sm text-ink-muted">{b.description}</p>
+              <p className="mt-4 text-xs text-ink-muted/70">
                 Finitions: {b.finitions}
               </p>
             </div>
@@ -399,15 +401,15 @@ export function SosExpert() {
 
       {/* Portals Section */}
       <div className="mt-28">
-        <h3 className="font-display text-3.5rem text-foreground md:text-4.5rem">{s.portals.title}</h3>
-        <p className="mt-6 max-w-[62ch] text-lg text-muted-foreground">{s.portals.intro}</p>
+        <h3 className="font-display text-3.5rem text-ink md:text-4.5rem">{s.portals.title}</h3>
+        <p className="mt-6 max-w-[62ch] text-lg text-ink-muted">{s.portals.intro}</p>
 
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           {s.portals.items.map((p) => (
-            <div className="panel p-8 hover:scale-up transition-transform duration-300">
-              <h4 className="font-display text-2rem text-foreground">{p.name}</h4>
-              <p className="mt-3 text-muted-foreground">{p.benefit}</p>
-              <ul className="mt-5 list-disc list-inside text-sm text-muted-foreground/80 space-y-3">
+            <div className="panel rounded-xl border p-8 hover:scale-up transition-transform duration-300">
+              <h4 className="font-display text-2rem text-ink">{p.name}</h4>
+              <p className="mt-3 text-ink-muted">{p.benefit}</p>
+              <ul className="mt-5 list-disc list-inside text-sm text-ink-muted/80 space-y-3">
                 {p.features.map((f, i) => (
                   <li key={i}>{f}</li>
                 ))}
@@ -419,22 +421,22 @@ export function SosExpert() {
 
       {/* AI Engines Section */}
       <div className="mt-28">
-        <h3 className="font-display text-3.5rem text-foreground md:text-4.5rem">{s.aiEngines.title}</h3>
-        <p className="mt-6 max-w-[62ch] text-lg text-muted-foreground">{s.aiEngines.intro}</p>
+        <h3 className="font-display text-3.5rem text-ink md:text-4.5rem">{s.aiEngines.title}</h3>
+        <p className="mt-6 max-w-[62ch] text-lg text-ink-muted">{s.aiEngines.intro}</p>
 
         <div className="mt-12 space-y-10">
           {s.aiEngines.engines.map((e) => (
-            <div className="border-l-4 border-primary pl-10">
-              <h4 className="font-display text-2.5rem text-foreground">{e.name}</h4>
-              <p className="mt-3 text-muted-foreground font-medium">{e.purpose}</p>
+            <div className="border-l-4 border-hairline pl-10">
+              <h4 className="font-display text-2.5rem text-ink">{e.name}</h4>
+              <p className="mt-3 text-ink-muted font-medium">{e.purpose}</p>
               <div className="mt-4 grid gap-4 md:grid-cols-2 text-sm">
                 <div className="space-y-1">
-                  <span className="text-muted-foreground font-medium">{s.aiEngines.methodLabel}:</span>
-                  <p className="text-muted-foreground leading-tight">{e.method}</p>
+                  <span className="text-ink-muted font-medium">{s.aiEngines.methodLabel}:</span>
+                  <p className="text-ink-muted leading-tight">{e.method}</p>
                 </div>
                 <div className="space-y-1">
-                  <span className="text-muted-foreground font-medium">{s.aiEngines.outputLabel}:</span>
-                  <p className="text-muted-foreground leading-tight">{e.output}</p>
+                  <span className="text-ink-muted font-medium">{s.aiEngines.outputLabel}:</span>
+                  <p className="text-ink-muted leading-tight">{e.output}</p>
                 </div>
               </div>
             </div>
@@ -444,22 +446,25 @@ export function SosExpert() {
 
       {/* Interoperability Section */}
       <div className="mt-28">
-        <h3 className="font-display text-3.5rem text-foreground md:text-4.5rem">{s.interoperability.title}</h3>
-        <p className="mt-6 max-w-[62ch] text-lg text-muted-foreground">{s.interoperability.intro}</p>
+        <h3 className="font-display text-3.5rem text-ink md:text-4.5rem">{s.interoperability.title}</h3>
+        <p className="mt-6 max-w-[62ch] text-lg text-ink-muted">{s.interoperability.intro}</p>
 
         <div className="mt-12 space-y-6">
           {s.interoperability.flows.map((f, i) => (
             <div
               key={i}
-              className="panel p-8 hover:scale-up transition-transform duration-300"
+              className={cn(
+                "panel rounded-xl border p-8 hover:scale-up transition-transform duration-300",
+                i % 2 === 0 ? "bg-surface-1/30" : "bg-surface-1/20"
+              )}
             >
               <div className="flex items-start gap-6">
-                <div className="rounded-full bg-surface-1 px-4 py-2.5 text-sm font-medium text-foreground border border-border">
+                <div className="rounded-full bg-card px-4 py-2.5 text-sm font-medium text-ink">
                   {f.from}
                 </div>
                 <div className="flex-1">
-                  <p className="text-base text-muted-foreground">{f.to}</p>
-                  <p className="mt-3 text-sm text-muted-foreground/70">{f.description}</p>
+                  <p className="text-base text-ink-muted">{f.to}</p>
+                  <p className="mt-3 text-sm text-ink-muted/70">{f.description}</p>
                 </div>
               </div>
             </div>

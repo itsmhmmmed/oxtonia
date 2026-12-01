@@ -8,10 +8,10 @@ export function Footer() {
     <footer className="border-t border-hairline">
       <div className={`${COLUMN} py-14`}>
         <Logo />
-        <p className="mt-4 font-display text-2xl text-foreground md:text-3xl">{t.footer.tagline}</p>
+        <p className="mt-4 font-display text-2xl text-ink md:text-3xl">{t.footer.tagline}</p>
         <a
           href={`mailto:${CONTACT_EMAIL}`}
-          className="mt-4 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground text-link"
+          className="mt-4 inline-flex items-center gap-2 text-sm text-ink-muted hover:text-ink text-link"
         >
           {CONTACT_EMAIL}
         </a>

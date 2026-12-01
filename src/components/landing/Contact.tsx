@@ -38,14 +38,14 @@ export function Contact() {
         <div className="mt-8 grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-24">
           <div>
             <Heading>{c.title}</Heading>
-            <p className="mt-6 max-w-[52ch] text-lg text-muted-foreground md:text-xl">{c.subtitle}</p>
+            <p className="mt-6 max-w-[52ch] text-lg text-ink-muted md:text-xl">{c.subtitle}</p>
           </div>
 
           <div className="lg:pt-3">
             {sent ? (
               <div role="status" className="panel p-8 md:p-10 border-t-2 border-primary">
-                <h3 className="font-display text-3xl text-foreground">{c.successTitle}</h3>
-                <p className="mt-4 text-muted-foreground">{c.successText}</p>
+                <h3 className="font-display text-3xl text-ink">{c.successTitle}</h3>
+                <p className="mt-4 text-ink-muted">{c.successText}</p>
                 <button
                   type="button"
                   className="btn-secondary mt-6 hover:scale-up transition-transform duration-300"
@@ -103,14 +103,14 @@ export function Contact() {
                         {c.profilePh}
                       </option>
                       {PROFILES.map((p) => (
-                        <option key={p} value={p} className="bg-surface-1 text-foreground">
+                        <option key={p} value={p} className="bg-surface-1 text-ink">
                           {c.profiles[p]}
                         </option>
                       ))}
                     </select>
                     <ChevronDown
                       aria-hidden
-                      className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+                      className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-ink-muted"
                     />
                   </div>
                 </Field>
@@ -150,7 +150,7 @@ function Field({
 }) {
   return (
     <div className="space-y-2">
-      <label htmlFor={id} className="text-sm font-medium text-foreground">
+      <label htmlFor={id} className="text-sm font-medium text-ink">
         {label}
       </label>
       {children}
