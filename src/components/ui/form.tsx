@@ -103,8 +103,19 @@ FormLabel.displayName = "FormLabel";
 const FormControl = React.forwardRef<
   React.ElementRef<typeof Slot>,
   React.ComponentPropsWithoutRef<typeof Slot>
->(({ ...props }, ref) => {
+>(({ children, ...props }, ref) => {
   const { error, formItemId, formDescriptionId, formMessageId } = useFormField();
+
+  // During HMR with TanStack Router v1, Slot may receive children in an inconsistent state.
+  // Guard against this by checking if children is a valid single element before using Slot.
+  const hasValidChild = children !== undefined &&
+                        children !== null &&
+                        React.Children.count(children) === 1 &&
+                        React.isValidElement(children);
+
+  if (!hasValidChild) {
+    return null;
+  }
 
   return (
     <Slot
@@ -113,7 +124,9 @@ const FormControl = React.forwardRef<
       aria-describedby={!error ? `${formDescriptionId}` : `${formDescriptionId} ${formMessageId}`}
       aria-invalid={!!error}
       {...props}
-    />
+    >
+      {children}
+    </Slot>
   );
 });
 FormControl.displayName = "FormControl";

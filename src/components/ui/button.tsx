@@ -41,10 +41,32 @@ export interface ButtonProps
 }
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant, size, asChild = false, ...props }, ref) => {
-    const Comp = asChild ? Slot : "button";
+  ({ className, variant, size, asChild = false, children, ...props }, ref) => {
+    // During HMR with TanStack Router v1, Slot may receive children in an inconsistent state.
+    // Guard against this by checking if children is a valid single element before using Slot.
+    // This prevents "Slot.Slot failed to slot onto its children" errors during HMR transitions.
+    const hasValidChild = children !== undefined &&
+                          children !== null &&
+                          React.Children.count(children) === 1 &&
+                          React.isValidElement(children);
+
+    if (!asChild || !hasValidChild) {
+      return (
+        <button
+          className={cn(buttonVariants({ variant, size, className }))}
+          ref={ref}
+          {...props}
+        >
+          {children}
+        </button>
+      );
+    }
+
+    const Comp = Slot;
     return (
-      <Comp className={cn(buttonVariants({ variant, size, className }))} ref={ref} {...props} />
+      <Comp className={cn(buttonVariants({ variant, size, className }))} ref={ref} {...props}>
+        {children}
+      </Comp>
     );
   },
 );

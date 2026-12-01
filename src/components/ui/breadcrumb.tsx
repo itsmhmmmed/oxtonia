@@ -39,14 +39,31 @@ const BreadcrumbLink = React.forwardRef<
     asChild?: boolean;
   }
 >(({ asChild, className, ...props }, ref) => {
-  const Comp = asChild ? Slot : "a";
+  // Guard against HMR race conditions with TanStack Router v1
+  const hasValidChild = props.children !== undefined &&
+                        props.children !== null &&
+                        React.Children.count(props.children) === 1 &&
+                        React.isValidElement(props.children);
 
+  if (!asChild || !hasValidChild) {
+    return (
+      <a
+        ref={ref}
+        className={cn("transition-colors hover:text-foreground", className)}
+        {...props}
+      />
+    );
+  }
+
+  const Comp = Slot;
   return (
     <Comp
       ref={ref}
       className={cn("transition-colors hover:text-foreground", className)}
       {...props}
-    />
+    >
+      {props.children}
+    </Comp>
   );
 });
 BreadcrumbLink.displayName = "BreadcrumbLink";
