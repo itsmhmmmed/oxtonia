@@ -108,7 +108,7 @@ export function Labs() {
                   <span
                     aria-hidden
                     className={cn(
-                      "relative col-start-3 row-start-1 mt-2 h-3 w-3 justify-self-end transition-transform duration-300 md:col-start-4 md:mt-0",
+                      "relative col-start-3 row-start-1 mt-2 h-3 w-3 justify-self-end transition-transform duration-200 motion-reduce:transition-none md:col-start-4 md:mt-0",
                       isOpen && "rotate-45",
                     )}
                   >
@@ -123,13 +123,27 @@ export function Labs() {
                 aria-label={lab.name}
                 aria-hidden={!isOpen}
                 className={cn(
-                  "grid transition-[grid-template-rows] duration-300 ease-out",
+                  "grid transition-[grid-template-rows] duration-200 ease-out motion-reduce:transition-none",
                   isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]",
                 )}
               >
                 <div className="overflow-hidden">
-                  <div className="pb-7 pl-[3.25rem] md:pl-[calc(2.25rem+19rem+4rem)]">
-                    <p className="max-w-[60ch] leading-relaxed text-foreground">{lab.text}</p>
+                  <div className="pb-8 pt-3 pl-[3.25rem] md:pl-[4.25rem]">
+                    <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
+                      <p className="max-w-[60ch] leading-relaxed text-foreground">{lab.intro}</p>
+                      <div>
+                        <h4 className="font-display text-xl text-foreground">{t.labs.exploreTitle}</h4>
+                        <ul className="mt-4 border-t border-border">
+                          {lab.explore.map((item) => (
+                            <li key={item} className="border-b border-border py-3 leading-relaxed text-muted-foreground">{item}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+                    <div className="mt-8 border-t border-border pt-5">
+                      <h4 className="font-sans font-semibold text-foreground">{t.labs.cautionTitle}</h4>
+                      <p className="mt-2 max-w-[60ch] leading-relaxed text-muted-foreground">{lab.caution}</p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -137,6 +151,7 @@ export function Labs() {
           );
         })}
       </ul>
+      <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{t.labs.note}</p>
     </Section>
   );
 }
