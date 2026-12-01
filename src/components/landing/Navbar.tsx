@@ -6,7 +6,15 @@ import { cn } from "@/lib/utils";
 import { Logo } from "./Logo";
 import { COLUMN } from "./Trace";
 
-const LINKS = ["concept", "labs", "audience", "ecosystem", "contact"] as const;
+const LINKS = [
+  "concept",
+  "labs",
+  "science",
+  "ethique",
+  "souverainete",
+  "ecosystem",
+  "contact",
+] as const;
 
 function LangToggle() {
   const { lang, setLang, t } = useLang();
@@ -60,12 +68,12 @@ export function Navbar() {
           <Logo />
         </a>
 
-        <ul className="hidden items-center gap-8 lg:flex">
+        <ul className="hidden items-center gap-5 xl:flex">
           {LINKS.map((id) => (
             <li key={id}>
               <a
                 href={`#${id}`}
-                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                className="whitespace-nowrap text-sm text-muted-foreground transition-colors hover:text-foreground"
               >
                 {t.nav[id]}
               </a>
@@ -85,7 +93,7 @@ export function Navbar() {
           </Button>
           <button
             type="button"
-            className="cursor-pointer rounded-sm p-2 text-foreground lg:hidden"
+            className="cursor-pointer rounded-sm p-2 text-foreground xl:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-label={open ? t.meta.closeMenu : t.meta.menu}
@@ -96,7 +104,12 @@ export function Navbar() {
       </nav>
 
       {open && (
-        <div className={cn(COLUMN, "border-t border-border pt-2 pb-6 lg:hidden")}>
+        <div
+          className={cn(
+            COLUMN,
+            "max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border pt-2 pb-6 xl:hidden",
+          )}
+        >
           <ul className="flex flex-col">
             {LINKS.map((id) => (
               <li key={id}>

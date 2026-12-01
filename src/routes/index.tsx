@@ -9,14 +9,19 @@ import {
   Ecosystem,
   Labs,
   Modes,
-  Principles,
   Problem,
   Traceability,
   Video,
 } from "@/components/landing/Sections";
 import { Contact } from "@/components/landing/Contact";
 import { Footer } from "@/components/landing/Footer";
-import { TraceLine } from "@/components/landing/Trace";
+import { COLUMN, TraceLine } from "@/components/landing/Trace";
+import {
+  Ethics,
+  MaturityNote,
+  Science,
+  Sovereignty,
+} from "@/components/landing/GovernanceSections";
 
 const TITLE = "OXTONIA AI Model Factory — Where Minds Create Value";
 const DESCRIPTION =
@@ -58,13 +63,18 @@ function Index() {
           <Problem />
           <Concept />
           <Labs />
+          <Science />
           <Video />
           <Modes />
           <Traceability />
+          <Ethics />
+          <Sovereignty />
           <Audience />
-          <Principles />
           <Ecosystem />
           <Contact />
+          <div className={COLUMN}>
+            <MaturityNote />
+          </div>
         </main>
         <Footer />
       </div>

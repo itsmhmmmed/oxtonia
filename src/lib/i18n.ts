@@ -3,6 +3,116 @@ import { createContext, useContext } from "react";
 export type Lang = "fr" | "en";
 
 const fr = {
+  science: {
+    label: "Le cœur scientifique de l'écosystème",
+    title:
+      "Aucune méthode n'entre dans l'écosystème sans avoir été testée, comparée et documentée.",
+    intro:
+      "AI Model Factory est le laboratoire où les méthodes sont conçues, testées et qualifiées. Elles peuvent ensuite alimenter les autres volets, par exemple les moteurs de SOS EXPERT, après adaptation et validation. En retour, les besoins du terrain font naître de nouvelles questions de recherche.",
+    loopLabel: "De la recherche à l'usage réel, puis retour aux besoins du terrain",
+    loop: ["Besoin du terrain", "Expérimentation", "Qualification", "Moteur intégré", "Usage réel"],
+    tableTitle: "Ce que chaque méthode apporte, et sa limite connue",
+    columns: ["Méthode", "Ce qu'elle permet", "Limite à tester"],
+    methods: [
+      {
+        name: "Classement multicritère (AHP / TOPSIS)",
+        capability: "Classer des profils et comparer des scénarios sur des critères transparents.",
+        limit: "Une excellente note individuelle n'assure pas l'efficacité collective.",
+      },
+      {
+        name: "Réseaux de neurones sur graphes (GNN)",
+        capability:
+          "Représenter les relations entre experts, compétences et projets, et apprendre les complémentarités.",
+        limit: "Les données historiques peuvent être rares ou biaisées.",
+      },
+      {
+        name: "Réseaux de neurones bayésiens (BNN)",
+        capability: "Estimer l'incertitude sous hypothèses explicites.",
+        limit: "Une probabilité calibrée n'est pas une garantie de performance.",
+      },
+      {
+        name: "Réseaux de Petri",
+        capability: "Représenter activités, dépendances, ressources et disponibilités.",
+        limit: "Le modèle doit être valide au regard des workflows réels.",
+      },
+      {
+        name: "Optimisation sous contraintes",
+        capability: "Générer et comparer des configurations d'équipes admissibles.",
+        limit: "L'optimalité dépend du modèle et du solveur.",
+      },
+      {
+        name: "Négociation et équilibre de Nash",
+        capability: "Comparer des accords possibles sous des préférences explicites.",
+        limit:
+          "Une solution de Nash n'est pas automatiquement une négociation juste ou juridiquement admissible.",
+      },
+    ],
+    closing: [
+      "Chaque méthode est rattachée à ses publications, jeux de données, implémentations, hypothèses, métriques et limites.",
+      "L'existence d'une publication ne prouve pas à elle seule qu'une méthode est transférable en production. Elle doit d'abord être qualifiée et comparée à des références.",
+    ],
+    note: "Méthodes envisagées dans la vision de l'écosystème à maturité.",
+  },
+  ethics: {
+    label: "Éthique",
+    title: "L'IA propose. Les personnes décident.",
+    intro:
+      "Les systèmes intelligents peuvent proposer, analyser et prioriser. Les décisions qui engagent les personnes, leur réputation, leurs droits, une certification ou des obligations contractuelles restent encadrées par des règles explicites, une supervision adaptée et des possibilités de recours.",
+    items: [
+      {
+        title: "Des critères compréhensibles",
+        text: "Chaque membre peut comprendre les critères généraux d'admissibilité, de classement et d'attribution des badges. Les biais et la robustesse des méthodes de recommandation sont évalués.",
+      },
+      {
+        title: "Le droit de contester",
+        text: "Une décision défavorable ou une correction de profil peut être contestée.",
+      },
+      {
+        title: "Des signaux, pas des sanctions automatiques",
+        text: "La détection de fraude, de plagiat ou de manipulation produit des indices et des dossiers d'analyse. Un indice de similarité n'est pas une violation : il faut examiner le contexte, les sources et les droits.",
+      },
+      {
+        title: "Des listes d'exclusion encadrées",
+        text: "Critères explicites, preuve, durée, périmètre, autorisations de consultation et voies de contestation. Aucune accusation non établie n'est diffusée publiquement.",
+      },
+      {
+        title: "Pas de tri à partir de la santé",
+        text: "Les aspects de santé, de risque de burn-out ou de prédictions comportementales ne servent pas à exclure automatiquement des personnes.",
+      },
+      {
+        title: "Le consentement avant l'accord",
+        text: "Aucun accord issu d'une négociation assistée n'est imposé sans le consentement des parties.",
+      },
+      {
+        title: "L'IA assiste, elle ne remplace pas",
+        text: "Les actions sensibles sont validées par un humain. Les agents IA peuvent assister les professionnels d'accompagnement, sans se substituer à eux.",
+      },
+    ],
+    closing:
+      "Chaque contribution garde sa paternité. Les autorisations de partage et les contextes d'évaluation sont respectés.",
+  },
+  sovereignty: {
+    label: "Souveraineté",
+    title: "Garder la maîtrise de ses données, de ses contributions et de la technologie.",
+    intro:
+      "Une plateforme de confiance ne demande pas d'abandonner le contrôle. OXTONIA est pensé pour que les personnes et les organisations décident de ce qui est partagé, avec qui, et dans quelles conditions.",
+    items: [
+      {
+        title: "Les données",
+        text: "Les données personnelles restent dans des systèmes contrôlés. Seules les données nécessaires sont collectées, et les informations ne sont partagées qu’avec les autorisations requises. Les registres distribués ne deviennent jamais des dépôts de documents personnels.",
+      },
+      {
+        title: "Les contributions",
+        text: "La paternité des travaux et leurs conditions de diffusion sont préservées. Empreintes cryptographiques, horodatage et tatouage numérique renforcent la preuve, sans remplacer les contrats ni l'établissement juridique de la propriété intellectuelle. Attestations, données et compétences sont conçues pour rester portables lorsque des normes adaptées sont retenues.",
+      },
+      {
+        title: "La technologie",
+        text: "Une architecture modulaire, avec des interfaces vérifiables. Une IA frugale qui peut s'exécuter localement sur des systèmes Edge selon les cas d'usage. Un service adapté aux langues, aux fuseaux horaires et aux réglementations de chaque pays.",
+      },
+    ],
+    closing:
+      "Les talents locaux, la diaspora et les experts internationaux y sont visibles et reconnus sur les mêmes bases : leurs preuves.",
+  },
   meta: {
     sphereLabel:
       "Des fragments épars se rassemblent en une sphère de nœuds reliés, image des méthodes d’IA réunies",
@@ -14,6 +124,9 @@ const fr = {
   nav: {
     concept: "Concept",
     labs: "Labs",
+    science: "Science",
+    ethique: "Éthique",
+    souverainete: "Souveraineté",
     audience: "Pour qui",
     ecosystem: "Écosystème",
     contact: "Contact",
@@ -218,12 +331,127 @@ const fr = {
     tagline: "Where Minds Create Value",
     rights: "© 2026 OXTONIA",
     status: "Version provisoire, novembre 2026",
+    vision: "Vision de l’écosystème à maturité. Certains services sont en préparation.",
   },
 };
 
 export type Dict = typeof fr;
 
 const en: Dict = {
+  science: {
+    label: "The scientific heart of the ecosystem",
+    title: "No method enters the ecosystem without being tested, compared and documented.",
+    intro:
+      "AI Model Factory is the laboratory where methods are designed, tested and qualified. They can then feed other parts of the ecosystem, such as the SOS EXPERT engines, after adaptation and validation. In return, needs from the field give rise to new research questions.",
+    loopLabel: "From research to real-world use, then back to needs from the field",
+    loop: [
+      "Needs from the field",
+      "Experimentation",
+      "Qualification",
+      "Integrated engine",
+      "Real-world use",
+    ],
+    tableTitle: "What each method offers, and its known limitation",
+    columns: ["Method", "What it enables", "Limitation to test"],
+    methods: [
+      {
+        name: "Multi-criteria ranking (AHP / TOPSIS)",
+        capability: "Rank profiles and compare scenarios using transparent criteria.",
+        limit: "An excellent individual score does not ensure collective effectiveness.",
+      },
+      {
+        name: "Graph neural networks (GNN)",
+        capability:
+          "Represent relationships between experts, skills and projects, and learn complementarities.",
+        limit: "Historical data may be scarce or biased.",
+      },
+      {
+        name: "Bayesian neural networks (BNN)",
+        capability: "Estimate uncertainty under explicit assumptions.",
+        limit: "A calibrated probability is not a guarantee of performance.",
+      },
+      {
+        name: "Petri nets",
+        capability: "Represent activities, dependencies, resources and availability.",
+        limit: "The model must be valid against real workflows.",
+      },
+      {
+        name: "Constrained optimization",
+        capability: "Generate and compare feasible team configurations.",
+        limit: "Optimality depends on the model and the solver.",
+      },
+      {
+        name: "Negotiation and Nash equilibrium",
+        capability: "Compare possible agreements under explicit preferences.",
+        limit: "A Nash solution is not automatically a fair or legally admissible negotiation.",
+      },
+    ],
+    closing: [
+      "Each method is linked to its publications, datasets, implementations, assumptions, metrics and limitations.",
+      "The existence of a publication alone does not prove that a method can be transferred to production. It must first be qualified and compared against baselines.",
+    ],
+    note: "Methods envisaged in the vision of the mature ecosystem.",
+  },
+  ethics: {
+    label: "Ethics",
+    title: "AI proposes. People decide.",
+    intro:
+      "Intelligent systems can propose, analyse and prioritise. Decisions that affect people, their reputation, their rights, a certification or contractual obligations remain governed by explicit rules, appropriate oversight and opportunities for appeal.",
+    items: [
+      {
+        title: "Understandable criteria",
+        text: "Every member can understand the general criteria for eligibility, ranking and badge allocation. Bias and the robustness of recommendation methods are evaluated.",
+      },
+      {
+        title: "The right to challenge",
+        text: "An unfavourable decision or a profile correction can be challenged.",
+      },
+      {
+        title: "Signals, not automatic sanctions",
+        text: "Fraud, plagiarism or manipulation detection produces indicators and analysis files. A similarity score is not a violation: context, sources and rights must be examined.",
+      },
+      {
+        title: "Exclusion lists with safeguards",
+        text: "Explicit criteria, evidence, duration, scope, viewing permissions and avenues for challenge. No unsubstantiated accusation is made public.",
+      },
+      {
+        title: "No screening based on health",
+        text: "Health factors, burnout risk or behavioural predictions are not used to automatically exclude people.",
+      },
+      {
+        title: "Consent before agreement",
+        text: "No agreement resulting from assisted negotiation is imposed without the consent of the parties.",
+      },
+      {
+        title: "AI assists, it does not replace",
+        text: "Sensitive actions are validated by a human. AI agents can assist support professionals without taking their place.",
+      },
+    ],
+    closing:
+      "Every contribution retains its authorship. Sharing permissions and evaluation contexts are respected.",
+  },
+  sovereignty: {
+    label: "Sovereignty",
+    title: "Keep control of your data, your contributions and the technology.",
+    intro:
+      "A trusted platform does not ask you to give up control. OXTONIA is designed so that people and organisations decide what is shared, with whom, and under what conditions.",
+    items: [
+      {
+        title: "Data",
+        text: "Personal data stays in controlled systems. Only necessary data is collected, and information is shared only with the required permissions. Distributed ledgers never become repositories for personal documents.",
+      },
+      {
+        title: "Contributions",
+        text: "Authorship of work and its distribution conditions are preserved. Cryptographic fingerprints, timestamps and digital watermarking strengthen evidence without replacing contracts or the legal establishment of intellectual property. Credentials, data and skills are designed to remain portable when suitable standards are adopted.",
+      },
+      {
+        title: "Technology",
+        text: "A modular architecture with verifiable interfaces. Frugal AI that can run locally on Edge systems depending on the use case. A service adapted to the languages, time zones and regulations of each country.",
+      },
+    ],
+    closing:
+      "Local talent, the diaspora and international experts are visible and recognised on the same basis: their evidence.",
+  },
   meta: {
     sphereLabel:
       "Scattered fragments come together into a sphere of connected nodes, an image of AI methods brought together",
@@ -235,6 +463,9 @@ const en: Dict = {
   nav: {
     concept: "Concept",
     labs: "Labs",
+    science: "Science",
+    ethique: "Ethics",
+    souverainete: "Sovereignty",
     audience: "Who it’s for",
     ecosystem: "Ecosystem",
     contact: "Contact",
@@ -428,6 +659,7 @@ const en: Dict = {
     tagline: "Where Minds Create Value",
     rights: "© 2026 OXTONIA",
     status: "Provisional version, November 2026",
+    vision: "Vision of the mature ecosystem. Some services are in preparation.",
   },
 };
 

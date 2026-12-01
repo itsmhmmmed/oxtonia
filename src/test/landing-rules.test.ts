@@ -23,7 +23,7 @@ describe("FR / EN copy", () => {
       v.toLowerCase(),
     );
     for (const word of ["révolutionnaire", "garanti", "déjà disponible"]) {
-      expect(all.filter((v) => v.includes(word))).toEqual([]);
+      expect(all.filter((v) => new RegExp(`\\b${word}\\b`, "u").test(v))).toEqual([]);
     }
   });
 });

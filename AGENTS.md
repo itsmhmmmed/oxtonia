@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,11 +28,14 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
 
 ## Project rules
+
 - All visible copy lives in `src/lib/i18n.ts` as a FR dictionary with an EN dictionary typed against it; components read text via `useLang()` so both languages stay in sync.
 - The landing page is one long scrolling page at `/` with in-page anchor sections, as the brief explicitly requested.
 - Landing sections live in `src/components/landing/`; colors come from CSS tokens, never hardcoded.
 - Every section uses `COLUMN` and `Section`/`TraceMark` from `src/components/landing/Trace.tsx`, so section nodes stay aligned on the page-wide trace line.
 - The only automatic animation is the hero sphere (CSS transitions keyed on `data-state`); other motion must be triggered by the user.
+- Scientific and governance sections live in `GovernanceSections.tsx`, with a static SVG research loop and a semantic method table that stacks on mobile, to keep long-form scientific content accessible and separate from interactive Labs.
