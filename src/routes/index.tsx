@@ -7,14 +7,16 @@ import {
   Concept,
   Ecosystem,
   Modes,
+  Principles,
   Problem,
   Traceability,
+  UserStories,
   Video,
 } from "@/components/landing/Sections";
 
-const TITLE = "OXTONIA AI Model Factory — Où l'esprit crée de la valeur";
+const TITLE = "OXTONIA — Where Minds Create Value";
 const DESCRIPTION =
-  "Découvrez nos 8 plateformes complémentaires pour concevoir, expérimenter et documenter vos modèles d'IA. Six Labs spécialisés, SOS EXPERT pour la reconnaissance des compétences, et un écosystème interconnecté.";
+  "OXTONIA fédère les connaissances, les compétences, les technologies et les initiatives au sein d’un écosystème de huit univers complémentaires.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -41,10 +43,12 @@ function Index() {
       <Problem />
       <Concept />
       <Ecosystem />
+      <UserStories />
       <Modes />
       <Video />
       <Traceability />
       <Audience />
+      <Principles />
       <Contact />
     </PageShell>
   );

@@ -67,7 +67,7 @@ const fr = {
     note: "Méthodes envisagées dans la vision de l'écosystème à maturité.",
   },
   ethics: {
-    label: "Éthique",
+    label: "Éthique et confiance",
     title: "L'IA propose. Les personnes décident.",
     intro:
       "Les systèmes intelligents peuvent proposer, analyser et prioriser. Les décisions qui engagent les personnes, leur réputation, leurs droits, une certification ou des obligations contractuelles restent encadrées par des règles explicites, une supervision adaptée et des possibilités de recours.",
@@ -105,7 +105,7 @@ const fr = {
       "Chaque contribution garde sa paternité. Les autorisations de partage et les contextes d'évaluation sont respectés.",
   },
   sovereignty: {
-    label: "Souveraineté",
+    label: "Souveraineté et protection",
     title: "Garder la maîtrise de ses données, de ses contributions et de la technologie.",
     intro:
       "Une plateforme de confiance ne demande pas d'abandonner le contrôle. OXTONIA est pensé pour que les personnes et les organisations décident de ce qui est partagé, avec qui, et dans quelles conditions.",
@@ -133,18 +133,18 @@ const fr = {
     menu: "Ouvrir le menu",
     closeMenu: "Fermer le menu",
     expand: "Afficher la description",
-    homeTitle: "OXTONIA AI Model Factory — Où l'esprit crée de la valeur",
+    homeTitle: "OXTONIA — Where Minds Create Value",
     homeDescription:
-      "Découvrez nos 8 plateformes complémentaires pour concevoir, expérimenter et documenter vos modèles d'IA. Six Labs spécialisés, SOS EXPERT pour la reconnaissance des compétences, et un écosystème interconnecté.",
+      "OXTONIA fédère les connaissances, les compétences, les technologies et les initiatives au sein d’un écosystème de huit univers complémentaires.",
   },
   nav: {
     home: "Accueil",
-    aiModelFactory: "Model Factory",
+    aiModelFactory: "AI Model Factory",
     sosExpert: "SOS EXPERT",
     marketplace: "Marketplace",
-    research: "Recherche",
-    education: "Éducation",
-    edge: "Edge",
+    research: "Research",
+    education: "Education",
+    edge: "Green Edge",
     smartUp: "Smart-UP",
     ast: "AST",
     contact: "Contact",
@@ -153,330 +153,361 @@ const fr = {
     label: "OXTONIA — Là où les connaissances rencontrent les talents et deviennent des réalisations",
     title: "L’intelligence artificielle ne manque pas d’algorithmes. Elle manque de clarté.",
     subtitle:
-      "OXTONIA AI Model Factory réunit en un seul environnement la conception, l’expérimentation et la documentation de vos modèles d’IA. Chaque résultat reste traçable et reproductible.",
-    primary: "Demander un accès",
-    secondary: "Regarder le film de 60 secondes",
+      "Un écosystème de huit univers pour explorer l’IA, reconnaître les compétences, diffuser des solutions, accélérer la recherche et accompagner la transformation.",
+    primary: "Découvrir l’écosystème",
+    secondary: "Regarder le film",
     manifesto: "Faire circuler l’intelligence. Donner de la valeur aux talents.",
   },
   problem: {
     label: "Le constat",
-    title: "Trois questions que toute démarche d’IA finit par poser",
+    title: "Trois difficultés scientifiques et pratiques visées",
     items: [
       {
-        title: "Quelle méthode choisir ?",
-        text: "Les outils sont dispersés : chaque famille de méthodes vit dans son propre écosystème.",
+        title: "Accès inégal aux outils d’IA",
+        text: "L’accès aux méthodes demeure inégal selon les compétences en programmation, les ressources computationnelles, les disciplines et les environnements institutionnels.",
       },
       {
-        title: "D’où viennent vos données ?",
-        text: "L’accès aux ressources et à leur documentation reste souvent réservé aux experts.",
+        title: "Fragmentation des expérimentations",
+        text: "Données, scripts, paramètres, modèles, graphiques et conclusions sont souvent répartis entre plusieurs logiciels sans liens de provenance clairement préservés.",
       },
       {
-        title: "Vos résultats sont-ils reproductibles ?",
-        text: "Sans historique des données et des paramètres, personne ne peut reproduire un résultat.",
+        title: "Valorisation responsable des contributions",
+        text: "Le passage d’un article ou d’un prototype vers une ressource exploitable implique de documenter les droits, les limites et les conditions de qualification.",
       },
     ],
   },
   concept: {
     label: "Le concept",
-    title: "Une usine à modèles, multi-paradigme par nature",
+    title: "La science de l’IA, du premier jeu de données à la méthode reproductible",
     quote:
-      "L’IA ne se résume pas aux réseaux de neurones. Selon le problème, vous devez prédire, raisonner, décider sous contrainte ou optimiser. Chaque approche garde sa place.",
-    paradigmsLabel: "Quatre façons de résoudre un problème",
-    paradigms: ["Prédire", "Raisonner", "Décider", "Optimiser"],
+      "L’IA ne se résume pas aux réseaux de neurones. Selon le problème, vous devez prévoir, inférer, décider sous contrainte ou optimiser. Chaque approche garde sa place.",
+    paradigmsLabel: "Quatre raisonnements méthodologiques distincts",
+    paradigms: ["Prévoir", "Inférer", "Décider", "Optimiser"],
     engineTitle: "Common Intelligence Engine",
-    engineText: "Le socle commun relie tous les Labs et suit chaque projet d’un Lab à l’autre.",
+    engineText:
+      "Cadre de mutualisation des capacités et interfaces scientifiques utiles aux différents Labs, sans remplacer les méthodes spécialisées.",
     engineFeatures: [
       {
-        title: "Identification des ressources",
-        text: "Il référence clairement les données, les modèles et leurs auteurs.",
+        title: "Identification et provenance",
+        text: "Relie les expériences aux données, méthodes, configurations, résultats et auteurs (FAIR et W3C PROV-O).",
       },
-      { title: "Historique des projets", text: "Il conserve chaque étape et chaque version." },
       {
-        title: "Documentation",
-        text: "Il rend explicites les hypothèses et les choix de méthode.",
+        title: "Continuité des travaux",
+        text: "Conserve les versions, les paramètres et le contexte d’un Lab à l’autre tout en préservant les droits d’accès.",
+      },
+      {
+        title: "Documentation explicite",
+        text: "Distingue les observations, les métriques et les interprétations sans masquer les hypothèses ni les limites.",
       },
     ],
   },
   labs: {
-    label: "Les six Labs",
+    label: "Les six Scientific AI Labs",
     title: "Chaque famille de méthodes a son laboratoire",
     subtitle:
-      "Six environnements spécialisés, reliés par le même socle. Ouvrez un Lab pour lire ce qu’il fait.",
+      "Six environnements scientifiques complémentaires reliés par le Common Intelligence Engine. Ils ne constituent pas un parcours obligatoire, mais des domaines de compétences spécialisés.",
     exploreTitle: "Ce que l'on peut explorer",
-    cautionTitle: "À garder en tête",
-    note: "Périmètre scientifique des Labs, tel que décrit dans la monographie (version provisoire de novembre 2026).",
+    cautionTitle: "Précautions d’interprétation",
+    note: "Périmètre scientifique des Labs décrit dans la monographie OXTONIA AI Model Factory (Pr. Abdellah Azmani, version provisoire, novembre 2026).",
     items: [
       {
         name: "Data Lab",
-        question: "Mes données sont-elles prêtes à l’emploi ?",
+        question: "Compréhension, préparation, transformation et génération contrôlée de données",
         intro:
-          "Une donnée n'est pas qu'un fichier. Le Data Lab aide à comprendre d'où elle vient, ce qu'elle décrit et ce que l'on peut raisonnablement en faire, avant de lancer le moindre modèle. Il couvre l'examen des données existantes comme la génération contrôlée de jeux de données synthétiques.",
+          "Consacré à la compréhension, à la préparation, à la documentation et à la génération contrôlée de ressources de données, incluant l'examen de jeux existants et la génération guidée par spécifications.",
         explore: [
-          "Tableaux, séries temporelles, images, textes et mesures de capteurs",
-          "Exploration et diagnostic : types, distributions, valeurs manquantes, doublons, valeurs atypiques",
-          "Nettoyage et transformations, avec conservation de la ressource originale et de chaque version préparée",
-          "Valeurs manquantes : suppression, imputation et hypothèses associées",
-          "Déséquilibre des classes et rééchantillonnage, sans fuite entre entraînement et évaluation",
-          "Provenance et documentation des jeux de données, selon les principes FAIR",
+          "Tableaux, séries temporelles, images, textes, mesures de capteurs et matrices décisionnelles",
+          "Exploration et diagnostic : dimensions, types, distributions, valeurs manquantes, doublons, valeurs atypiques",
+          "Nettoyage et transformations avec conservation des données originales et des versions préparées",
+          "Valeurs manquantes (suppression, imputation) et déséquilibre de classes (ex. SMOTE) sans fuite d'information",
+          "Génération de données synthétiques guidée par spécifications et contraintes",
+          "Provenance et gouvernance des jeux de données (principes FAIR, Datasheets for Datasets)",
         ],
         caution:
-          "Une valeur extrême peut être une erreur de saisie, ou l'observation la plus importante du jeu. Rien ne doit être supprimé automatiquement. Et la documentation d'un jeu de données ne supprime pas les droits qui lui sont associés : confidentialité, restrictions contractuelles, protection des données personnelles.",
+          "Une valeur extrême peut être une erreur de saisie ou l'observation la plus importante du jeu. Les données synthétiques ne sont pas automatiquement anonymes, et la documentation d'un jeu ne supprime ni la confidentialité ni les droits associés.",
       },
       {
         name: "Learning & Neuronal Lab",
-        question: "Quel modèle apprend le mieux de mes données ?",
+        question: "Méthodes d'apprentissage statistique, neuronal et par renforcement",
         intro:
-          "L'apprentissage automatique construit des modèles à partir d'exemples. Ce Lab va des modèles statistiques classiques aux architectures profondes, pour comparer les méthodes dans des conditions compatibles avec leurs hypothèses. Entraîner un modèle n'est qu'une étape : l'évaluation, l'interprétation et la reproductibilité comptent autant.",
+          "Consacré aux méthodes d'apprentissage automatique, des modèles statistiques classiques aux architectures profondes, en comparant les approches dans des conditions compatibles avec leurs hypothèses.",
         explore: [
-          "Apprentissage supervisé : classification et régression (modèles linéaires, arbres, forêts aléatoires, machines à vecteurs de support)",
-          "Apprentissage non supervisé : regroupement et réduction de dimension",
-          "Réseaux de neurones et apprentissage profond : convolutionnels, Transformers, architectures résiduelles",
+          "Apprentissage supervisé : classification et régression (modèles linéaires, arbres, forêts aléatoires, SVM)",
+          "Apprentissage non supervisé : clustering, réduction de dimension, détection d'anomalies",
+          "Réseaux de neurones et apprentissage profond : architectures convolutionnelles, Transformers, réseaux résiduels",
           "Apprentissage de représentations et usage documenté de modèles préentraînés",
-          "Apprentissage par renforcement",
+          "Apprentissage par renforcement : politiques de décision et évaluation des retours",
+          "Explicabilité, analyse d'erreurs et documentation des limites (Model Cards)",
         ],
         caution:
-          "Un score d'entraînement n'estime pas la capacité à généraliser, et une architecture plus sophistiquée ne garantit pas de meilleurs résultats. Un regroupement numérique ne correspond pas automatiquement à une catégorie scientifique réelle.",
+          "Le score d'entraînement n'estime pas la capacité de généralisation, et la sophistication architecturale ne garantit pas de meilleurs résultats. Un regroupement numérique ne correspond pas automatiquement à une catégorie scientifique réelle, et la corrélation n'est pas la causalité.",
       },
       {
         name: "Intelligent Reasoning Lab",
-        question: "Comment décider quand les règles et l’incertitude comptent ?",
+        question: "Raisonnement symbolique, probabiliste, logique floue, décision et optimisation",
         intro:
-          "Toute l'IA ne passe pas par un jeu de données d'entraînement. Ce Lab rassemble les approches qui représentent explicitement les connaissances, gèrent l'incertitude et aident à décider, en gardant bien distincts leurs formalismes.",
+          "Rassemble les approches qui représentent explicitement les connaissances, modélisent l'incertitude, soutiennent la décision multicritère et optimisent sous contraintes, en préservant la distinction entre leurs formalismes.",
         explore: [
-          "Représentation des connaissances : logique, ontologies, systèmes à règles",
-          "Réseaux bayésiens pour estimer des situations incertaines",
-          "Ensembles flous et inférence linguistique (« élevé », « faible », « proche »)",
-          "Aide multicritère à la décision : AHP, TOPSIS, PROMETHEE, ELECTRE",
-          "Analyse de sensibilité et de robustesse des classements",
-          "Optimisation sous contraintes : planification, allocation de ressources, ordonnancement",
+          "Représentation des connaissances : logique propositionnelle et des prédicats, ontologies, systèmes à règles",
+          "Raisonnement symbolique : chaînage avant, chaînage arrière et vérification de cohérence",
+          "Réseaux bayésiens et modèles graphiques probabilistes",
+          "Ensembles flous et inférence linguistique, ainsi que les articulations probabilistes–floues",
+          "Aide multicritère à la décision : AHP, TOPSIS, PROMETHEE, ELECTRE et analyse de sensibilité",
+          "Optimisation convexe, combinatoire, sous contraintes et multiobjectif (ex. NSGA-II)",
         ],
         caution:
-          "Une règle n'est pas valide parce qu'elle existe. Un arc dans un réseau bayésien ne prouve pas une causalité, un degré d'appartenance floue n'est pas une probabilité, et un coefficient TOPSIS n'est pas une probabilité de réussite.",
+          "La présence d'une règle n'est pas une preuve de sa validité. Un arc dans un réseau bayésien ne démontre pas une causalité, un degré d'appartenance floue n'est pas une probabilité, et un coefficient TOPSIS ne représente pas une probabilité de réussite.",
       },
       {
         name: "NLP & LLM Lab",
-        question: "Comment faire travailler un modèle de langage sur mes textes ?",
+        question: "Traitement automatique des langues, modèles génératifs et assistants",
         intro:
-          "Le langage ne se résume pas aux grands modèles génératifs. Ce Lab permet d'expérimenter et d'évaluer des méthodes classiques, statistiques et neuronales selon la langue, le domaine et l'usage, et d'étudier les systèmes conversationnels.",
+          "Consacré aux approches linguistiques classiques, statistiques et neuronales, ainsi qu'à l'étude des modèles génératifs, du RAG et des systèmes conversationnels selon les langues et les usages.",
         explore: [
-          "Méthodes classiques : tokenisation, analyse morphologique, lemmatisation, règles, n-grammes",
-          "Représentations contextualisées et modèles d'encodage pour la compréhension et la classification",
-          "Modèles génératifs et leurs limites",
-          "Adaptation des modèles : instructions, exemples en contexte, ajustement, ressources externes",
-          "Multilinguisme, dont le français et l'arabe",
+          "Méthodes linguistiques classiques : tokenisation, analyse morphologique, lemmatisation, règles, n-grammes",
+          "Représentations contextualisées et modèles d'encodage (ex. BERT) pour la compréhension et la classification",
+          "Modèles génératifs, adaptation par instructions ou exemples en contexte, et spécialisation",
+          "Multilinguisme (XLM-R, AraBERT) et prise en compte de langues et dialectes divers",
+          "Recherche documentaire et génération augmentée par récupération (RAG) avec traçabilité des sources",
+          "Assistants conversationnels et systèmes agentiques encadrés par des droits d'accès explicites",
         ],
         caution:
-          "Un texte plausible n'est pas un texte exact. Une bonne performance en anglais ne garantit pas la même qualité en français ou en arabe, et un modèle spécialisé n'est pas automatiquement plus fiable qu'un modèle généraliste. Une méthode classique peut suffire quand la transparence des règles est prioritaire.",
+          "Un texte plausible n'est pas un texte exact et les modèles génératifs peuvent produire des hallucinations. Une bonne performance en anglais n'assure pas la même qualité en français ou en arabe, et une réponse linguistique ne remplace jamais un calcul scientifique vérifié.",
       },
       {
         name: "Hybrid AI Lab",
-        question: "Faut-il combiner plusieurs approches ?",
+        question: "Articulation scientifique d'approches apprenantes, symboliques et décisionnelles",
         intro:
-          "Les paradigmes de l'IA se complètent : les réseaux apprennent des représentations, les règles portent des connaissances explicites, les modèles probabilistes traitent l'incertitude, l'optimisation cherche sous contraintes. Ce Lab examine quand leur articulation répond mieux à un problème qu'une méthode seule, et pas seulement comment les empiler.",
+          "Étudie les architectures combinant plusieurs paradigmes lorsque leur articulation répond à un problème mieux qu'une méthode isolée, tout en évaluant la contribution de chaque composant.",
         explore: [
-          "Hybridation séquentielle, parallèle, hiérarchique ou intégrée",
-          "Approches neuro-symboliques",
-          "Approches probabilistes-floues",
-          "Exemple de chaîne : détecter un événement à partir de données, l'interpréter par des règles, puis chercher une action qui respecte des contraintes métier",
+          "Architectures séquentielles, parallèles, hiérarchiques ou intégrées",
+          "Approches neuro-symboliques reliant apprentissage et règles explicites",
+          "Approches probabilistes–floues (ex. réseaux bayésiens et logique floue)",
+          "Couplages apprentissage–optimisation et apprentissage–décision multicritère",
+          "Études d'ablation et comparaison par rapport à des architectures plus simples",
         ],
         caution:
-          "Mettre plusieurs algorithmes dans le même catalogue ne fait pas une architecture hybride. L'hybridation n'est pas une garantie d'amélioration : elle se justifie, se compare et s'analyse. Une prédiction transmise à un moteur de raisonnement reste une estimation, pas un fait vérifié.",
+          "Juxtaposer plusieurs algorithmes dans un catalogue ne constitue pas une architecture hybride, et l'hybridation n'assure pas une amélioration automatique. Une prédiction transmise à un moteur de raisonnement demeure une estimation, pas un fait vérifié.",
       },
       {
         name: "Deployment & Frugal AI Lab",
-        question: "Mon modèle peut-il tourner sur un petit appareil ?",
+        question: "Adaptation, évaluation de sobriété et conditions d'exploitation",
         intro:
-          "Une méthode excellente en laboratoire ne fonctionne pas forcément sur le terrain : mémoire, latence, énergie, communication, sécurité et maintenance changent la donne. Ce Lab étudie comment adapter et évaluer les modèles pour différents environnements, par la mesure plutôt que par des qualificatifs comme « léger » ou « vert ».",
+          "Étudie les conditions permettant d'adapter et d'évaluer des modèles et méthodes pour différents environnements (stations de travail, serveurs, Cloud, Edge et TinyML) par des mesures documentées.",
         explore: [
-          "Exécution sur stations de travail, serveurs, Cloud ou équipements Edge",
-          "TinyML et équipements très contraints",
-          "Architectures neuronales efficientes",
-          "Compression : élagage, quantification, distillation",
-          "Comparaison avant et après adaptation, sur le matériel cible",
-          "Mesure conjointe de l'exactitude, de la latence et de l'énergie",
+          "Portabilité du modèle scientifique vers un composant logiciel exploitable",
+          "Architectures neuronales efficientes et compression (élagage, quantification, distillation)",
+          "TinyML et équipements très contraints (ex. évaluation selon exactitude, latence et énergie)",
+          "Adaptation des méthodes non neuronales (règles, probabilités, optimisation) sous contraintes de calcul",
+          "Mesure conjointe de la qualité de service, de l'énergie et de la sécurité / maintenance (MLOps)",
         ],
         caution:
-          "La frugalité n'est pas une réduction automatique de l'impact environnemental. Un modèle exportable n'est pas un composant qualifié pour l'exploitation tant qu'il n'a pas été validé sur le matériel cible.",
+          "La sobriété doit être établie par des mesures plutôt que par des qualificatifs non vérifiés comme « léger » ou « vert ». Un artefact exportable n'est pas un composant qualifié pour l'exploitation tant qu'il n'a pas été validé sur le matériel cible.",
       },
     ],
   },
   video: {
-    label: "Vidéo",
-    title: "Découvrez OXTONIA en 60 secondes",
-    placeholder: "Le film de présentation sera ajouté prochainement.",
-    playLabel: "Film de présentation d’OXTONIA",
+    label: "Scénarios vidéo",
+    title: "OXTONIA en mouvement",
+    placeholder:
+      "Les films de présentation (format court 30 secondes et manifeste 75–90 secondes) sont en préparation.",
+    playLabel: "Présentation d’OXTONIA",
   },
   sosExpert: {
     label: "SOS EXPERT",
-    title: "Reconnaître les compétences, constituer des équipes, mobiliser l'expertise",
-    subtitle: "Une fédération ouverte aux talents IA, DATA, automatisation",
+    title: "Une plateforme généraliste de reconnaissance, de mobilisation et de valorisation des expertises",
+    subtitle:
+      "SOS EXPERT désigne la plateforme généraliste, ouverte aux expertises scientifiques, technologiques, industrielles, professionnelles et sectorielles. Sa communauté spécialisée IA, DATA et automatisation porte l’appellation provisoire AI Federation / AIFedExpert.",
     intro:
-      "SOS EXPERT est une plateforme de reconnaissance des compétences, de constitution d'équipes et de mobilisation de l'expertise à la demande. Chaque compétence est évaluée, mesurée et certifiée selon un système de grades et de finitions.",
-    badgeLabel: "Badge G1-G9",
-    badgeTitle: "Des badges méritocratiques de G1 à G9",
+      "De la compétence déclarée à la compétence démontrée ; du profil isolé à l’équipe complémentaire ; de la mission ponctuelle à une trajectoire professionnelle reconnue.",
+    badgeLabel: "Fédération méritocratique",
+    badgeTitle: "Badges, finitions, grades et échelons",
     badgeIntro:
-      "Chaque expertise est reconnue par un grade qui progresse avec l'expérience, la production et les validations. Les finitions Mat, Satin ou LaQUO témoignent de la qualité de l'acquisition.",
-    finitionsLabel: "Finitions",
-    badges: [
+      "La structure retenue repose sur 9 grades (G1 à G9) comportant chacun 3 échelons (1, 2, 3), soit 27 positions générales possibles. Chaque badge possède trois finitions distinctes — Mat, Satiné et Laqué — qui rendent visible la progression sans confondre les disciplines. Le nombre de badges ne détermine pas mécaniquement le grade.",
+    finitionsLabel: "Interprétation de travail",
+    finishes: [
       {
-        grade: "G1-G3",
-        level: "Découverte",
-        description: "Compétences fondamentales, maîtrise des bases",
-        finitions: "Satin",
+        grade: "Finition Mat",
+        level: "Premier niveau d’exigence",
+        description: "Compétence démontrée selon un premier niveau d’exigence du badge.",
+        finitions: "Éléments de formation, tests, réalisations contrôlées",
       },
       {
-        grade: "G4-G6",
-        level: "Expertise",
-        description: "Compétences avancées, capacité à former et guider",
-        finitions: "Mat",
+        grade: "Finition Satiné",
+        level: "Maîtrise confirmée",
+        description: "Maîtrise confirmée sur des situations réelles ou des travaux plus complexes.",
+        finitions: "Missions validées, autonomie, contributions évaluées",
       },
       {
-        grade: "G7-G9",
-        level: "Master",
-        description: "Compétences de pointe, leadership et innovation",
-        finitions: "LaQUO",
+        grade: "Finition Laqué",
+        level: "Maîtrise supérieure",
+        description: "Maîtrise supérieure ou contribution de référence, selon le référentiel du badge.",
+        finitions: "Résultats exigeants, preuves multiples, évaluations expertes",
       },
     ],
+    taxonomyTitle: "Taxonomie des badges et statuts de preuve",
+    taxonomyNote:
+      "L’ancienne grille évoquant « neuf badges » et les groupes G1–G3, G4–G6 et G7–G9 correspond à une présentation historique. Chaque élément du dossier de compétences conserve un statut distinct : Déclaré, Documenté, Vérifié, Évalué ou Certifié / attesté.",
+    taxonomyFamilies: [
+      "Compétences disciplinaires (IA, données, cybersécurité, mécanique, gestion, droit, formation, maintenance…)",
+      "Compétences transversales (pilotage, qualité, innovation, communication, éthique, mentorat, revue scientifique)",
+      "Réalisations (projets achevés, produits créés, publications, code, prototypes, contributions réutilisées)",
+      "Rôles et habilitations (reviewer qualifié, chef d’équipe, jury, formateur accrédité, responsable de mission)",
+      "Engagement communautaire (contribution scientifique, transfert de savoir, participation à un défi ou une formation)",
+    ],
     portals: {
-      title: "Portails dédiés aux métiers",
+      title: "Les quatre portails de SOS EXPERT",
       intro:
-        "Chaque portail propose une interface adaptée aux besoins spécifiques de chaque communauté de pratique.",
+        "Une plateforme intégrée, avec des interfaces dédiées aux responsabilités de chacun dans la vision à maturité.",
       items: [
         {
-          name: "AI Lab Portal",
-          benefit: "Accéder aux modèles, méthodes et résultats des Labs d'AI Model Factory",
+          name: "Portail public",
+          benefit: "Découvrir la fédération, ses domaines d’expertise et ses travaux accessibles.",
           features: [
-            "Interface de recherche par méthode",
-            "Accès aux résultats qualifiés",
-            "Documentation reproductible",
+            "Présentation de la fédération, annuaire public et recherche",
+            "Réalisations accessibles, publications, événements et FAQ",
+            "Missions ouvertes, communautés et règles de confiance",
           ],
         },
         {
-          name: "Data Science Portal",
-          benefit: "Explorer les jeux de données, outils d'analyse et pipelines de transformation",
+          name: "Espace expert",
+          benefit: "Gérer son dossier de preuves, sa progression, ses missions et son parcours.",
           features: [
-            "Catalogue de données FAIR",
-            "Outils d'exploration et de nettoyage",
-            "Pipelines reproductibles",
+            "Portfolio, preuves, badges, finitions, grades (G1–G9) et échelons (1–3)",
+            "Career Intelligence, agendas privés, offres, candidatures et missions",
+            "Équipes, mentorat, publications, rencontres, contrats et alertes",
           ],
         },
         {
-          name: "Automation Portal",
-          benefit: "Découvrir, configurer et piloter les workflows d'automatisation",
+          name: "Espace donneur d’ordre",
+          benefit: "Formaliser un besoin sous contraintes et mobiliser les compétences fiables.",
           features: [
-            "Catalogue de processus automatisables",
-            "Moteurs d'exécution Edge",
-            "Surveillance en temps réel",
+            "Expression du besoin, exigences impératives et publication d’offres",
+            "Sourcing, classement AHP/TOPSIS et comparaison argumentée",
+            "Team Builder, négociation, rendez-vous, contrats, projets et réclamations",
           ],
         },
         {
-          name: "Research Portal",
-          benefit: "Organiser projets, publications, collaborations scientifiques",
+          name: "Administration / supervision",
+          benefit: "Garantir l’intégrité des référentiels, des preuves et des procédures.",
           features: [
-            "Gestion de projets de recherche",
-            "Bibliographie et publications",
-            "Outils de collaboration",
+            "Taxonomies configurables, règles, sécurité et identités",
+            "Preuves, évaluations par les pairs, recours, litiges et fraude",
+            "Qualité des données, agents IA, traçabilité et paramètres de services",
           ],
         },
       ],
     },
     aiEngines: {
-      title: "Moteurs IA pour l'évaluation et l'intégration",
+      title: "Moteurs intelligents, recherche et équipe",
       intro:
-        "Des moteurs spécialisés transforment les compétences, données et résultats en valeur actionnable.",
-      methodLabel: "Méthode",
-      outputLabel: "Sortie",
+        "Une combinaison de règles métier, de méthodes scientifiques documentées et d’assistance générative, sous contrôle humain.",
+      methodLabel: "Finalité dans SOS EXPERT",
+      outputLabel: "Garde-fou",
       engines: [
         {
-          name: "Expertise Matching Engine",
-          purpose: "Faire le lien entre besoins, compétences et projets",
-          method: "Analyse des profils, matching sémantique, recommandation d'équipes",
-          output: "Liste d'experts pertinents, évaluation des compétences",
+          name: "Sourcing & Classement multicritère (AHP / TOPSIS)",
+          purpose: "Filtrage des profils admissibles puis classement argumenté selon les critères pondérés.",
+          method:
+            "Admissibilité automatique selon les contraintes impératives ; recherche de profils proches avec écarts explicites si aucun candidat exact n’est trouvé.",
+          output:
+            "Exposer hypothèses, sensibilité et divergences sans assouplir silencieusement les critères obligatoires.",
         },
         {
-          name: "Team Composition Engine",
-          purpose: "Constituer des équipes optimales selon les objectifs et contraintes",
-          method: "AHP, TOPSIS, optimisation sous contraintes",
-          output: "Équipes recomposées, plan de ressources",
+          name: "Team Builder (GNN / BNN / Réseaux de Petri / Optimisation)",
+          purpose: "Constituer et comparer des équipes complémentaires sous contraintes de compétences, coût, délai, disponibilité et risque.",
+          method:
+            "GNN pour les complémentarités, BNN pour l’incertitude, Réseaux de Petri pour les workflows et optimisation sous contraintes pour les configurations admissibles.",
+          output:
+            "Une excellente note individuelle n’assure pas l’efficacité collective ; les arbitrages restent validés par le donneur d’ordre et le chef d’équipe.",
         },
         {
-          name: "Certification Engine",
-          purpose: "Évaluer, valider et certifier les compétences",
-          method: "Tests, exercices, validation par pairs, audit de production",
-          output: "Badge attribué, niveau Gx, finition qualité",
+          name: "Négociation classique & Équilibre de Nash",
+          purpose: "Assister la recherche d’accords possibles sous préférences et contraintes explicites.",
+          method:
+            "Workflow de négociation structuré complété par l’analyse de scénarios d’équilibre lorsque les fonctions d’utilité sont documentées.",
+          output:
+            "Aucun accord n’est imposé sans le consentement des parties ; une solution de Nash n’est pas automatiquement juste ou juridiquement admissible.",
         },
         {
-          name: "AI Solutions Recommender",
-          purpose: "Recommander les solutions IA adaptées aux besoins",
-          method: "Analyse de besoin, matching avec catalogue, estimation d'impact",
-          output: "Solutions proposées, plan d'intégration",
+          name: "Career Intelligence & Skills Foresight",
+          purpose: "Piloter la trajectoire professionnelle de l’expert et anticiper les besoins en compétences des employeurs.",
+          method:
+            "Veille multi-source autorisée, analyse d’écarts de compétences, et anticipation des charges et scénarios RH (formation, mobilité, recrutement, mission).",
+          output:
+            "L’assistant conseille sans automatisation interdite sur des sites externes et sans tri automatisé à partir de la santé.",
+        },
+        {
+          name: "LLM, agents, RAG & e-Réputation / Anti-plagiat",
+          purpose: "Aide aux dossiers, recherche sémantique, détection d’anomalies et instruction des différends.",
+          method:
+            "Indexation sémantique respectant les permissions, revue triangulaire par les pairs et production de dossiers d’analyse.",
+          output:
+            "Signaux d’analyse et non sanctions automatiques ; validation humaine requise pour toute décision engageant les personnes.",
         },
       ],
     },
     interoperability: {
-      title: "Interopérabilité avec AI Model Factory",
+      title: "Interopérabilité et patrimoine MEAN",
       intro:
-        "Les résultats des Labs nourrissent SOS EXPERT, les besoins de SOS EXPERT alimentent les nouvelles questions de recherche.",
+        "SOS EXPERT distingue trois statuts : CIBLE (à maturité), EXISTANT DÉCLARÉ (socle générique MEAN Stack signalé comme conçu mais non audité dans le dossier) et OUVERT (points à arbitrer).",
       flows: [
         {
-          from: "AI Model Factory",
-          to: "SOS EXPERT",
-          description: "Les modèles qualifiés sont intégrés comme moteurs d'évaluation",
+          from: "Preuve → Reconnaissance → Mobilisation → Mission",
+          to: "Boucle interopérable OXTONIA",
+          description:
+            "Chaque réalisation vérifiée enrichit les badges et grades, permettant de mobiliser experts et équipes dont les résultats nourrissent de nouvelles preuves sous contrôle et recours.",
         },
         {
-          from: "SOS EXPERT",
-          to: "AI Model Factory",
-          description: "Les besoins terrain deviennent des questions de recherche",
+          from: "AI Model Factory ↔ SOS EXPERT",
+          to: "Transfert scientifique et besoins du terrain",
+          description:
+            "Les méthodes qualifiées dans AI Model Factory peuvent alimenter les moteurs de SOS EXPERT après validation ; les besoins du terrain créent de nouvelles questions de recherche.",
         },
       ],
     },
   },
   modes: {
-    label: "Trois façons de travailler",
-    title: "Choisissez votre niveau. Vos hypothèses restent visibles à chaque étape.",
-    tabsLabel: "Modes de travail",
+    label: "Trois modalités d’accès",
+    title: "La même exigence scientifique, trois façons de travailler.",
+    tabsLabel: "Modalités d’interaction",
     items: [
       {
         name: "NoCode",
-        lead: "Composez une expérience visuellement, étape par étape.",
+        lead: "Expérimenter avec des parcours guidés, sans écrire directement de code.",
         points: [
-          "Parcours guidés par l'IA",
-          "Interface glisser-déposer intuitive",
-          "Hypothèses visibles dans le plan de travail",
-          "Validation automatique des résultats",
-          "Export en documentation interactive",
+          "Faciliter la découverte et la configuration guidée des méthodes",
+          "Préserver la visibilité sur les hypothèses et les paramètres qui influencent les résultats",
+          "Comprendre les familles scientifiques sans les confondre",
         ],
       },
       {
         name: "LowCode",
-        lead: "Ajustez les étapes clés avec des blocs paramétrables.",
+        lead: "Personnaliser les workflows et ajuster les paramètres clés.",
         points: [
-          "Configuration par blocs modulaires",
-          "Scripts personnalisés pour la logique métier",
-          "Comparaison des méthodes dans un tableau de bord",
-          "Suivi des performances et métriques",
-          "Intégration facile avec les API existantes",
+          "Combiner interfaces assistées et interventions ciblées dans le code",
+          "Comparer plusieurs approches dans des conditions expérimentales cohérentes",
+          "Conserver la continuité du projet et la traçabilité des transformations",
         ],
       },
       {
         name: "Code",
-        lead: "Accédez à tout le pipeline et étendez-le librement.",
+        lead: "Intervenir directement sur les programmes et les étendre selon les droits.",
         points: [
-          "Contrôle total sur chaque paramètre",
-          "Extension via SDK et modules Python",
-          "Export documenté, versionné et reproductible",
-          "Intégration CI/CD pour le déploiement",
-          "Débogage avancé avec logs détaillés",
+          "Accéder aux implémentations et aux paramètres complets lorsque les licences le permettent",
+          "Conserver programmes, dépendances et conditions de calcul pour l'examen scientifique",
+          "Produire des livrables documentés et réutilisables sans imposer un chemin unique",
         ],
       },
     ],
   },
   trace: {
-    label: "Traçabilité",
-    title: "Chaque donnée, chaque paramètre, chaque résultat reste traçable et reproductible.",
+    label: "Traçabilité et reproductibilité",
+    title: "Chaque donnée, chaque paramètre, chaque résultat reste relié à son origine.",
     steps: ["Donnée", "Modèle", "Résultat"],
     verified: "Reproductible",
-    fairIntro: "Les projets suivent les principes FAIR.",
+    fairIntro:
+      "La structuration des ressources s’appuie sur les principes FAIR et le modèle de provenance W3C PROV-O.",
     fair: [
       { letter: "F", word: "Faciles à trouver" },
       { letter: "A", word: "Accessibles" },
@@ -485,776 +516,490 @@ const fr = {
     ],
   },
   audience: {
-    label: "Pour qui",
-    title: "Une plateforme pour chaque façon de faire de la science",
+    label: "Pour celles et ceux qui créent",
+    title: "Un même écosystème, plusieurs raisons d’y entrer",
     items: [
       {
-        name: "Étudiants",
-        text: "Comprenez les méthodes en les manipulant, hypothèses comprises.",
+        name: "Chercheurs, doctorants, enseignants",
+        text: "Expérimenter, collaborer, publier, partager et valoriser des contributions scientifiques.",
       },
       {
-        name: "Chercheurs",
-        text: "Comparez des approches et partagez des résultats reproductibles.",
+        name: "Ingénieurs et experts",
+        text: "Démontrer leurs compétences, rejoindre des projets, transmettre et développer leur réputation professionnelle.",
       },
       {
-        name: "Ingénieurs",
-        text: "Prototypez, évaluez et déployez des modèles adaptés au terrain.",
+        name: "Entreprises et administrations",
+        text: "Accéder à des solutions, identifier des talents et constituer des équipes adaptées aux objectifs.",
       },
-      { name: "Organisations", text: "Explorez des solutions d’IA documentées et maîtrisées." },
+      {
+        name: "Étudiants, retraités, diaspora et innovateurs",
+        text: "Apprendre, transmettre les savoir-faire, structurer des initiatives et réunir des compétences complémentaires.",
+      },
     ],
   },
   principles: {
-    label: "Nos principes",
+    label: "Les quatre piliers",
     items: [
-      "L’humain reste responsable.",
-      "Frugalité.",
-      "Respect de la propriété intellectuelle et reconnaissance des auteurs.",
+      "La preuve plutôt que la seule déclaration.",
+      "La qualité plutôt que la quantité de fonctionnalités.",
+      "La coopération plutôt que la juxtaposition de plateformes.",
+      "La reconnaissance des contributions plutôt que l’effacement du travail humain.",
     ],
   },
   ecosystem: {
     label: "L’écosystème OXTONIA",
-    title: "Huit univers complémentaires pour l’innovation en IA",
-    text: "OXTONIA fédère les connaissances, les compétences, les technologies et les initiatives au sein d’un même écosystème de création de valeur. Le monde ne manque ni d’idées, ni de chercheurs, ni d’experts, ni d’outils. Ce qui manque souvent, ce sont les passerelles : entre une découverte et son application, entre une compétence et le projet qui en a besoin, entre une ambition entrepreneuriale et les ressources pour la réaliser.",
+    title: "Huit univers. Un même mouvement.",
+    text: "OXTONIA fédère les connaissances, les compétences, les technologies et les initiatives au sein d’un même écosystème de création de valeur. Ce qui manque souvent, ce sont les passerelles : entre une découverte et son application, entre une compétence et le projet qui en a besoin, entre une ambition entrepreneuriale et les ressources pour la réaliser.",
     current: "cette plateforme",
     universities: [
       {
         name: "AI Model Factory",
-        benefit: "Explorer, créer, comparer et rendre reproductibles les méthodes et modèles d’IA",
-        key1: "Expérimentation scientifique rigoureuse",
-        key2: "Six Labs spécialisés avec traçabilité",
-        link: "Voir les six Labs",
+        benefit: "Explorer, créer, comparer et rendre reproductibles les méthodes et modèles d’IA.",
+        key1: "Six Scientific AI Labs spécialisés",
+        key2: "NoCode, LowCode & Code traçables",
+        link: "Explorer AI Model Factory",
       },
       {
         name: "SOS EXPERT / AI Experts Federation",
         benefit:
-          "Reconnaître les compétences, constituer des équipes et mobiliser l’expertise à la demande",
-        key1: "Badge méritocratique G1-G9 avec finitions Mat/Satin/LaQUO",
-        key2: "Fédération ouverte aux talents IA, DATA, automatisation",
+          "Reconnaître les compétences, constituer des équipes et mobiliser l’expertise à la demande.",
+        key1: "Plateforme généraliste ; branche IA/DATA/automatisation (AIFed provisoire)",
+        key2: "Badges (Mat, Satiné, Laqué), grades G1–G9 et 3 échelons",
         link: "Découvrir SOS EXPERT",
       },
       {
         name: "AI Solutions Marketplace",
-        benefit: "Mettre à disposition des solutions IA en service ou à intégrer",
-        key1: "Catalogue de solutions qualifiées pour usage concret",
-        key2: "Intégration assistée par des experts SOS EXPERT",
-        link: "Explorer les solutions",
+        benefit:
+          "Mettre à disposition des solutions IA en service ou à intégrer aux systèmes des organisations.",
+        key1: "Utilisation en ligne (SaaS)",
+        key2: "Intégration sur mesure via SOS EXPERT",
+        link: "Découvrir le Marketplace",
       },
       {
         name: "Scientific Research Platform",
         benefit:
-          "Organiser les projets, publications, collaborations et productions scientifiques",
-        key1: "Espaces dédiés aux projets, laboratoires, équipes",
+          "Organiser les projets, publications, collaborations et productions scientifiques.",
+        key1: "Espaces projets, laboratoires et équipes",
         key2: "Valorisation des publications et contributions",
-        link: "Rejoindre la recherche",
+        link: "Découvrir Research Platform",
       },
       {
         name: "AI Education & Training",
-        benefit: "Former, accompagner, transmettre les savoirs et développer les compétences",
+        benefit: "Former, accompagner, transmettre les savoirs et développer les compétences.",
         key1: "Parcours guidés et ateliers pratiques",
-        key2: "Formations par des experts du terrain",
-        link: "Proposer une formation",
+        key2: "Mentorat par enseignants et experts de terrain",
+        link: "Découvrir Education & Training",
       },
       {
         name: "Green Edge Tiny Engine",
-        benefit: "Porter l’intelligence sur les systèmes Edge et environnements contraints",
-        key1: "TinyML sur équipements très contraints",
+        benefit:
+          "Porter l’intelligence sur des systèmes Edge et des environnements de calcul contraints.",
+        key1: "Ressources embarquées et contraintes énergétiques",
         key2: "Exécution locale selon les cas d’usage",
-        link: "Découvrir l’Edge AI",
+        link: "Découvrir Green Edge",
       },
       {
         name: "Smart-UP",
-        benefit: "Accompagner les idées, projets et initiatives entrepreneuriales",
-        key1: "Formalisation de besoins et modèles économiques",
-        key2: "Mobilisation d’experts, mentors, partenaires",
-        link: "Structurer son projet",
+        benefit: "Accompagner les idées, les projets et les initiatives entrepreneuriales.",
+        key1: "Proposition de valeur et modèle économique",
+        key2: "Mobilisation d’experts, mentors et partenaires",
+        link: "Découvrir Smart-UP",
       },
       {
-        name: "AST - Agents de Survie Technologique",
-        benefit: "Accompagner l’adoption des technologies dans les activités",
-        key1: "Capaciter les personnes à apprivoiser les nouvelles technologies",
-        key2: "Faciliter la continuité des pratiques professionnelles",
-        link: "Devenir un Agent Technologique",
+        name: "AST — Agents de Survie Technologique",
+        benefit:
+          "Aider les personnes et les organisations à adopter les technologies dans leurs activités.",
+        key1: "Accompagnement humain de la transition",
+        key2: "Sensibilisation, diagnostic et continuité des pratiques",
+        link: "Découvrir AST",
       },
     ],
   },
   pages: {
+    home: {
+      storiesLabel: "Trois histoires, une vision",
+      storiesTitle: "Des parcours qui relient des univers sans les confondre",
+      storiesIntro:
+        "OXTONIA offre plusieurs portes d’entrée. Chaque utilisateur mobilise les services utiles à son propre projet, sans parcours imposé.",
+      stories: [
+        {
+          actor: "Je représente une organisation",
+          title: "Une organisation veut intégrer l’IA",
+          text: "Elle identifie une solution sur AI Solutions Marketplace. Une équipe SOS EXPERT l’aide à évaluer son intégration. AST accompagne les utilisateurs. AI Education & Training apporte les formations nécessaires. Les besoins nouveaux peuvent alimenter AI Model Factory ou une collaboration de recherche.",
+        },
+        {
+          actor: "Je suis chercheuse ou chercheur",
+          title: "Une chercheuse souhaite valoriser ses travaux",
+          text: "Elle conduit ses expérimentations dans AI Model Factory, organise ses collaborations avec Scientific Research Platform, présente et documente ses résultats, puis choisit de diffuser une contribution, de former d’autres personnes ou de participer à une mission SOS EXPERT — selon ses droits et préférences.",
+        },
+        {
+          actor: "Je porte un projet",
+          title: "Un porteur de projet cherche à accélérer",
+          text: "Il structure son idée avec Smart-UP, sollicite des retours de la communauté, mobilise des talents via SOS EXPERT, utilise les ressources scientifiques appropriées, organise ses prestations et peut, lorsqu’une solution atteint le niveau requis, choisir sa diffusion commerciale.",
+        },
+      ],
+      valueLabel: "Notre différence",
+      valueTitle: "Une même ambition, quatre formes de valeur",
+      values: [
+        {
+          name: "Scientifique",
+          text: "Méthodes documentées, résultats examinables, collaborations et apprentissage.",
+        },
+        {
+          name: "Humaine",
+          text: "Compétences reconnues, mentorat, mobilisation des talents et transmission.",
+        },
+        {
+          name: "Technologique",
+          text: "Solutions intégrables, parcours assistés, interfaces de coopération et IA utile.",
+        },
+        {
+          name: "Économique et sociétale",
+          text: "Opportunités de missions, entrepreneuriat, création de produits et accompagnement de l’adoption.",
+        },
+      ],
+    },
     aiModelFactory: {
-      metaTitle: "AI Model Factory — Six Labs spécialisés | OXTONIA",
+      metaTitle: "AI Model Factory — Six Scientific AI Labs | OXTONIA",
       metaDescription:
-        "Explorez, créez, comparez et rendez reproductibles les méthodes et modèles d'IA grâce aux six Labs spécialisés d'OXTONIA AI Model Factory.",
-      label: "AI Model Factory",
-      title: "Laboratoire IA — Six Labs spécialisés",
+        "Au cœur du volet scientifique d'OXTONIA : six Scientific AI Labs, le Common Intelligence Engine et trois modalités d'accès (NoCode, LowCode, Code).",
+      label: "Volet 1 · AI Model Factory",
+      title: "La science de l’IA, du premier jeu de données à la méthode reproductible",
       intro:
-        "Une usine à modèles multi-paradigme pour explorer, expérimenter et rendre reproductibles vos recherches en intelligence artificielle. Chaque approche garde sa trace, chaque résultat peut être reproduit.",
-      imageAlt: "Schéma des six Labs spécialisés OXTONIA",
-      connectedLabel: "Passerelles",
-      connectedTitle: "Connecté à l'écosystème OXTONIA",
+        "Au cœur du volet scientifique d’OXTONIA, AI Model Factory réunit six environnements d’expérimentation permettant d’explorer plusieurs paradigmes : apprentissage, raisonnement, langage, méthodes hybrides, optimisation et décision.",
+      imageAlt: "Organisation conceptuelle des six Scientific AI Labs OXTONIA",
+      connectedLabel: "Complémentarités OXTONIA",
+      connectedTitle: "Des passerelles facultatives et respectueuses des droits",
       connectedIntro:
-        "L'AI Model Factory est au cœur des huit plateformes interconnectées. Les modèles qualifiés alimentent SOS EXPERT, la Marketplace, la recherche et l'Edge.",
-      contactTitle: "Prêt à commencer votre exploration ?",
+        "Les ressources issues de la recherche peuvent contribuer à d’autres volets sous réserve de qualification et d’autorisations explicites, sans imposer un parcours unique.",
+      contactTitle: "Échanger autour d’AI Model Factory",
       contactSubtitle:
-        "Demandez un accès aux six Labs spécialisés et au Common Intelligence Engine.",
+        "Demandez un accès anticipé ou partagez un besoin d’expérimentation scientifique.",
     },
     sosExpert: {
-      metaTitle: "SOS EXPERT — Reconnaissance des compétences | OXTONIA",
+      metaTitle: "SOS EXPERT / AI Federation — Reconnaissance des expertises | OXTONIA",
       metaDescription:
-        "SOS EXPERT reconnaît les compétences, constitue des équipes et mobilise l'expertise grâce aux badges méritocratiques G1-G9 (Mat, Satin, LaQUO).",
-      label: "SOS EXPERT",
-      title: "SOS EXPERT — Reconnaissance des compétences",
+        "Plateforme généraliste de reconnaissance, de mobilisation et de valorisation des expertises (badges Mat/Satiné/Laqué, grades G1–G9, 3 échelons).",
+      label: "Volet 2 · SOS EXPERT",
+      title: "SOS EXPERT : la compétence devient une force mobilisable",
       intro:
-        "Un système méritocratique de reconnaissance des compétences, de constitution d'équipes et de mobilisation de l'expertise IA, DATA et automatisation.",
-      imageAlt: "Architecture de la fédération SOS EXPERT",
-      contactTitle: "Rejoignez l'écosystème SOS EXPERT",
+        "Une fédération ouverte aux talents scientifiques, technologiques, industriels et professionnels — avec une branche spécialisée IA, DATA et automatisation (AI Federation / AIFedExpert, nom définitif à arrêter).",
+      imageAlt: "Schéma SOS EXPERT — Preuve, Reconnaissance, Mobilisation, Mission",
+      statusesLabel: "Règle de lecture · V0.1",
+      statusesTitle: "Trois statuts à ne pas confondre",
+      statuses: [
+        {
+          code: "CIBLE",
+          text: "Expérience et capacités recherchées à maturité dans les quatre portails et vingt domaines fonctionnels D01–D20.",
+        },
+        {
+          code: "EXISTANT DÉCLARÉ",
+          text: "Socle générique MEAN Stack et modèles IA signalés comme conçus ou partiellement intégrés par le porteur du projet, à auditer module par module.",
+        },
+        {
+          code: "OUVERT",
+          text: "Options de méthode, nom définitif de la branche IA, seuils de progression, gouvernance et interopérabilité à arbitrer.",
+        },
+      ],
+      contactTitle: "Rejoindre ou mobiliser SOS EXPERT",
       contactSubtitle:
-        "Faites reconnaître vos compétences ou mobilisez une équipe qualifiée pour vos projets.",
+        "Manifestez votre intérêt en tant qu’expert, chercheur, organisation ou partenaire.",
     },
     marketplace: {
-      metaTitle: "AI Solutions Marketplace — Solutions d'IA qualifiées | OXTONIA",
+      metaTitle: "AI Solutions Marketplace — Diffusion des solutions | OXTONIA",
       metaDescription:
-        "Catalogue de solutions d'IA documentées selon les principes FAIR et intégrables avec l'accompagnement des experts SOS EXPERT.",
-      label: "Marketplace",
-      title: "AI Solutions Marketplace",
+        "Des ressources scientifiques aux solutions accessibles aux organisations : utilisation en ligne (SaaS) ou intégration sur mesure accompagnée par SOS EXPERT.",
+      label: "Volet 3 · AI Solutions Marketplace",
+      title: "Des ressources scientifiques aux solutions accessibles aux organisations",
       intro:
-        "Mettez à disposition des solutions d'IA documentées, testables et reproductibles. Un catalogue de solutions qualifiées pour un usage concret, intégrable par des experts SOS EXPERT.",
-      imageAlt: "Catalogue AI Solutions Marketplace OXTONIA",
-      catalog: {
-        label: "Catalogue",
-        title: "Solutions qualifiées",
-        intro:
-          "Chaque solution du catalogue est évaluée, documentée selon les principes FAIR et associée à des badges de compétences validés.",
-        badgeText: "Solution",
-        actionLabel: "Demander une fiche",
-        items: [
-          {
-            title: "Détecteur d'anomalies IA",
-            description: "Module d'analyse comportementale et de détection d'écarts sur flux tabulaires et textuels.",
-            tags: ["ML", "Tabulaire", "NLP"],
-            certified: "Expert IA G5",
-          },
-          {
-            title: "Assistant réglementaire",
-            description: "Agent conversationnel documenté pour l'aide à la conformité et au recours administratif.",
-            tags: ["LLM", "RAG", "Workflow"],
-            certified: "Expert Conformité G4",
-          },
-          {
-            title: "Planificateur logistique",
-            description: "Optimisation sous contraintes de chaînes d'approvisionnement et d'ordonnancement.",
-            tags: ["Optimisation", "Contraintes", "Simulation"],
-            certified: "Expert Logistique G3",
-          },
-        ],
-      },
-      integration: {
-        label: "Intégration",
-        title: "Intégration par les experts",
-        intro:
-          "Chaque solution peut être intégrée dans votre environnement par des experts SOS EXPERT certifiés, afin d'assurer la qualité technique et l'adéquation métier.",
-        steps: [
-          {
-            title: "Audit des besoins",
-            text: "Identifier les besoins fonctionnels et les contraintes techniques.",
-          },
-          {
-            title: "Matching avec le catalogue",
-            text: "Sélectionner la ou les solutions adaptées au contexte.",
-          },
-          {
-            title: "Validation par l'expert",
-            text: "Mobilisation d'un expert certifié pour l'intégration et les tests.",
-          },
-          {
-            title: "Déploiement traçable",
-            text: "Mise en production avec documentation complète et reproductible.",
-          },
-        ],
-        providerTitle: "Pour les fournisseurs",
-        providerText:
-          "Publiez votre solution dans le catalogue OXTONIA et gagnez en visibilité auprès d'une communauté d'experts et d'organisations.",
-        providerCta: "Proposer une solution",
-      },
-      quality: {
-        label: "Qualité",
-        title: "Exigences de qualité et de souveraineté",
-        cards: [
-          {
-            title: "Documentation FAIR",
-            text: "Chaque solution dispose d'une documentation complète, traçable et reproductible.",
-          },
-          {
-            title: "Tests reproductibles",
-            text: "Protocoles d'évaluation et jeux de référence documentant les limites connues.",
-          },
-          {
-            title: "Certification SOS EXPERT",
-            text: "Les intégrateurs sont évalués par un système transparent de badges méritocratiques.",
-          },
-        ],
-        sovereigntyTitle: "Souveraineté numérique",
-        sovereigntyItems: [
-          "Données conservées sous votre contrôle",
-          "Architecture modulaire sans dépendance imposée",
-          "Journalisation et audit complet des exécutions",
-          "Documentation transparente des hypothèses",
-        ],
-      },
-      contactTitle: "Prêt à intégrer ou publier ?",
-      contactSubtitle: "Écrivez-nous pour accéder au catalogue ou soumettre une solution qualifiée.",
+        "La marketplace d’OXTONIA est le lieu de découverte, de diffusion et de valorisation des solutions intelligentes : applications, outils métiers, services et composants qualifiés pour leur usage prévu.",
+      imageAlt: "AI Solutions Marketplace OXTONIA",
+      modesLabel: "Modalités de mise à disposition",
+      modesTitle: "Deux façons d’adopter une solution",
+      modes: [
+        {
+          title: "Utilisation en ligne · SaaS",
+          text: "Accéder à un produit ou service IA dans un environnement géré, selon le modèle de mise à disposition proposé.",
+        },
+        {
+          title: "Intégration sur mesure",
+          text: "Identifier une solution puis mobiliser les experts SOS EXPERT pour son paramétrage, son intégration, sa formation et son accompagnement.",
+        },
+      ],
+      bridgeLabel: "Ce qui relie la recherche au terrain",
+      bridgeTitle: "Une continuité choisie, jamais automatique",
+      bridgeIntro:
+        "AI Model Factory contribue à concevoir et qualifier des méthodes. AI Solutions Marketplace organise la diffusion de solutions destinées à des usages réels. SOS EXPERT mobilise des personnes compétentes lorsque leur déploiement requiert expertise et intervention humaine.",
+      bridgeCards: [
+        {
+          title: "Distinction science / produit",
+          text: "Un composant scientifique peut contribuer à une solution sans être lui-même un produit complet. Une contribution publiée dans une revue ne devient pas automatiquement une offre commercialisable.",
+        },
+        {
+          title: "Vérifications préalables",
+          text: "La transformation d’une méthode ou d’un prototype vers une application exploitable suppose des vérifications de qualité, de sécurité, de droits et de conditions de support.",
+        },
+        {
+          title: "Souveraineté et licences",
+          text: "Le dépôt d’une ressource dans un environnement scientifique ne constitue pas une permission générale de vente : licences, propriété intellectuelle et autorisations restent explicites.",
+        },
+      ],
+      diffQuote:
+        "Notre différence : associer la qualité des ressources intelligentes à la capacité humaine de les adopter et de les faire vivre.",
+      contactTitle: "Échanger autour du Marketplace",
+      contactSubtitle:
+        "Faites-nous part de vos besoins d’intégration ou de diffusion de solutions qualifiées.",
     },
     research: {
-      metaTitle: "Research Platform — Plateforme scientifique | OXTONIA",
+      metaTitle: "Scientific Research Platform — Recherche et publications | OXTONIA",
       metaDescription:
-        "Organisez vos projets, publications et collaborations scientifiques dans un environnement dédié aux chercheurs et aux laboratoires.",
-      label: "Research",
-      title: "Scientific Research Platform",
+        "Structuration de projets, constitution d'équipes de recherche, publications, collaborations académiques et partenariats avec les organisations.",
+      label: "Volet 4 · Scientific Research Platform",
+      title: "Donner aux connaissances un espace pour progresser",
       intro:
-        "Organisez vos projets, publications et collaborations scientifiques dans un environnement dédié aux chercheurs et aux laboratoires.",
-      imageAlt: "Cycle de recherche collaborative OXTONIA",
-      projects: {
-        label: "Projets",
-        title: "Gestion de projets scientifiques",
-        intro:
-          "Chaque projet suit le cycle de vie scientifique : conception, exécution, analyse et publication. Toutes les données et méthodes sont documentées selon les principes FAIR.",
-        items: [
-          {
-            title: "Projet Prédiction épidémiologique",
-            status: "Actif",
-            description: "Modélisation spatio-temporelle pour l'anticipation de dynamiques sanitaires.",
-          },
-          {
-            title: "Analyse de sentiment multilingue",
-            status: "En cours",
-            description: "Évaluation linguistique transversale sur quinze langues documentées.",
-          },
-          {
-            title: "Optimisation carbone-énergie",
-            status: "Planifié",
-            description: "Optimisation multi-objectif pour la réduction de consommation industrielle.",
-          },
-        ],
-        lifecycleTitle: "Cycle de vie du projet",
-        lifecycle: [
-          { stage: "Conception", detail: "Hypothèses explicites et protocole expérimental" },
-          { stage: "Exécution", detail: "Collecte documentée et expérimentation" },
-          { stage: "Analyse", detail: "Résultats comparés, incertitudes et validation" },
-          { stage: "Publication", detail: "Partage des artefacts et reproductibilité" },
-        ],
-      },
-      publications: {
-        label: "Publications",
-        title: "Travaux et prépublications",
-        items: [
-          {
-            title: "Towards Multimodal Language Models",
-            authors: "M. Dupont, A. Martin, et al.",
-            venue: "Atelier multimodalité, 2025",
-            status: "Publié",
-          },
-          {
-            title: "FAIR Data Practices in AI Research",
-            authors: "L. Chen, S. Kumar, et al.",
-            venue: "Atelier pratiques FAIR, 2025",
-            status: "Accepté",
-          },
-          {
-            title: "Reproducible ML Pipelines",
-            authors: "T. Schneider, Équipe OXTONIA",
-            venue: "Cahier technique, 2025",
-            status: "Préprint",
-          },
-          {
-            title: "Constraint-Based Reasoning for LLMs",
-            authors: "P. Dubois, K. Li",
-            venue: "Symposium raisonnement hybride, 2026",
-            status: "En révision",
-          },
-          {
-            title: "Edge vs Cloud: Energy-Accuracy Trade-offs",
-            authors: "S. Rossi, M. Tanaka",
-            venue: "Atelier IA frugale, 2026",
-            status: "Soumis",
-          },
-        ],
-      },
-      collaboration: {
-        label: "Collaboration",
-        title: "Collaborations et partenariats",
-        intro:
-          "OXTONIA favorise les collaborations internationales et interdisciplinaires entre laboratoires, chercheurs indépendants et équipes R&D.",
-        typesLabel: "Types de collaborations",
-        types: [
-          {
-            title: "Équipes de recherche",
-            text: "Groupes inter-universitaires et protocoles partagés",
-          },
-          {
-            title: "Échanges internationaux",
-            text: "Visites scientifiques et co-encadrement entre communautés",
-          },
-          {
-            title: "Académique-industriel",
-            text: "Transfert méthodologique et cas d'usage mesurés",
-          },
-          {
-            title: "Science ouverte",
-            text: "Séminaires, jeux d'évaluation et cahiers reproductibles",
-          },
-        ],
-        ctaTitle: "Devenir collaborateur",
-        ctaText:
-          "Rejoignez notre réseau de recherche ouvert avec une infrastructure traçable et un cadre de citation clair.",
-        ctaButton: "Proposer une collaboration",
-      },
-      contactTitle: "Prêt à collaborer ?",
-      contactSubtitle: "Présentez votre laboratoire ou votre thématique de recherche.",
+        "Cet univers accompagne l’activité scientifique : structuration de projets, constitution d’équipes de recherche, publications et productions intellectuelles, collaborations, événements académiques et partenariats avec les organisations.",
+      imageAlt: "Scientific Research Platform OXTONIA",
+      pillarsLabel: "Capacités envisagées",
+      pillarsTitle: "Accompagner la production scientifique dans le respect des auteurs",
+      pillarsIntro:
+        "Il rapproche chercheurs, institutions et partenaires industriels tout en préservant l’attribution des travaux (taxonomie CRediT), leur provenance (W3C PROV-O) et leurs conditions de diffusion.",
+      pillars: [
+        {
+          title: "Espaces de recherche dédiés",
+          text: "Espaces consacrés aux projets, laboratoires, équipes et productions de recherche.",
+        },
+        {
+          title: "Valorisation des contributions",
+          text: "Valorisation des publications, créations et contributions scientifiques sans confondre attribution et titularité des droits.",
+        },
+        {
+          title: "Collaborations et financements",
+          text: "Organisation de collaborations, évaluations par les pairs, appels à projets et opportunités de financement pertinentes.",
+        },
+      ],
+      caveat:
+        "L’existence d’outils d’assistance documentaire ne remplace pas l’évaluation par les pairs ni les décisions des responsables éditoriaux et scientifiques.",
+      heritageLabel: "Patrimoine scientifique illustré (Annexe C)",
+      heritageTitle: "Exemples de publications attribuables citées dans la monographie",
+      heritageIntro:
+        "Ces quatre travaux associés à l’équipe du Pr. Abdellah Azmani illustrent des orientations méthodologiques étudiées. Leur présence ne signifie pas qu’une implémentation correspondante est intégrée ou commercialisée dans la plateforme.",
+      publications: [
+        {
+          ref: "[16]",
+          title:
+            "Specification-Driven Synthetic Tabular Data Generation for System Validation and Management Decision Support",
+          authors: "Boukhryss, M. S., Lechhab Ouadrassi, N., Azmani, A., & Jebari Hassani, K.",
+          venue: "Journal of System and Management Sciences, 16(1), 37–55 (2026)",
+          scope: "Génération de données tabulaires synthétiques guidée par spécifications et contraintes (Data Lab).",
+        },
+        {
+          ref: "[35]",
+          title:
+            "Symbiotic Combination of a Bayesian Network and Fuzzy Logic to Quantify the QoS in a VANET: Application in Logistic 4.0",
+          authors: "Khalfaoui, H., Azmani, A., Farchane, A., & Safi, S.",
+          venue: "Computers, 12(2), Article 40 (2023)",
+          scope: "Combinaison explicite réseau bayésien et logique floue pour la qualité de service sous incertitude.",
+        },
+        {
+          ref: "[36]",
+          title:
+            "Using a Fuzzy-Bayesian Approach for Predictive Analysis of Delivery Delay Risk",
+          authors: "El Bouhadi, O., Azmani, M., Azmani, A., & Atik el ftouh, M.",
+          venue: "IJACSA, 13(7) (2022)",
+          scope: "Analyse prédictive des risques de retard de livraison et interprétation de scénarios.",
+        },
+        {
+          ref: "[57]",
+          title:
+            "The Using Bayesian Networks and Fuzzy Logic to Predict Warehouse Planning Disruption Risks",
+          authors: "Kerouich, A., Azmani, A., & Azmani, M.",
+          venue: "ITEGAM-JETIA, 11(53), 112–121 (2025)",
+          scope: "Articulation entre facteurs de risque opérationnels et raisonnement probabiliste–flou.",
+        },
+      ],
+      contactTitle: "Proposer une collaboration de recherche",
+      contactSubtitle:
+        "Écrivez-nous pour explorer un partenariat scientifique, une publication ou un projet commun.",
     },
     education: {
-      metaTitle: "AI Education & Training — Formation IA | OXTONIA",
+      metaTitle: "AI Education & Training — Savoirs et compétences | OXTONIA",
       metaDescription:
-        "Parcours guidés, ateliers pratiques et mentorat par des experts du terrain pour maîtriser l'IA de façon rigoureuse.",
-      label: "Éducation",
-      title: "AI Education & Training",
+        "Transformer les savoirs en parcours d'apprentissage et en compétences concrètes : parcours guidés, ateliers, mentorat et passerelles.",
+      label: "Volet 5 · AI Education & Training",
+      title: "Transformer les savoirs en parcours d’apprentissage et en compétences concrètes",
       intro:
-        "Formez, accompagnez et transmettez les savoirs avec des formations conçues par des experts du terrain, des ateliers pratiques et des parcours guidés.",
-      imageAlt: "Parcours de formation AI Education & Training OXTONIA",
-      programs: {
-        label: "Programmes",
-        title: "Programmes de formation",
-        actionLabel: "Demander le programme",
-        badgePrefix: "Badge",
-        items: [
-          {
-            title: "Fondamentaux IA appliquée",
-            level: "Niveau 1-2",
-            duration: "12 semaines",
-            description: "Maîtrise des bases de l'IA avec projets concrets et hypothèses explicites.",
-            badge: "G2",
-          },
-          {
-            title: "Pratique avancée Machine Learning",
-            level: "Niveau 3-4",
-            duration: "8 semaines",
-            description: "Comparaison de modèles, évaluation rigoureuse et reproductibilité.",
-            badge: "G4",
-          },
-          {
-            title: "Ingénierie IA Edge",
-            level: "Niveau 5",
-            duration: "6 semaines",
-            description: "Déploiement sur systèmes contraints, TinyML et mesure énergétique.",
-            badge: "G5",
-          },
-        ],
-        certTitle: "Parcours qualifiants",
-        certText:
-          "Chaque parcours prépare à l'évaluation par les pairs et à l'attribution de badges SOS EXPERT.",
-        certDetails: [
-          { term: "Principes pédagogiques", def: "Apprentissage par problèmes, projets concrets, mentorat" },
-          { term: "Méthodes", def: "Ateliers pratiques, revues de code, validations par pairs" },
-          { term: "Format", def: "En ligne et présentiel, avec suivi personnalisé" },
-        ],
-      },
-      methods: {
-        label: "Méthodes",
-        title: "Approche pédagogique active",
-        intro:
-          "Notre approche repose sur l'apprentissage par la résolution de problèmes. Chaque module combine théorie, ateliers pratiques et révision par les pairs.",
-        workshopsTitle: "Ateliers clés",
-        workshops: [
-          {
-            title: "Exploration des données",
-            duration: "2h",
-            description: "Techniques de diagnostic, documentation FAIR et analyse exploratoire.",
-          },
-          {
-            title: "Modélisation",
-            duration: "3h",
-            description: "Construction d'expériences, validation croisée et comparaison de métriques.",
-          },
-          {
-            title: "Déploiement",
-            duration: "2h30",
-            description: "Packaging, reproductibilité et suivi en exploitation.",
-          },
-          {
-            title: "Éthique & Responsabilité",
-            duration: "1h30",
-            description: "Biais, équité, confidentialité et traçabilité des décisions.",
-          },
-        ],
-        testimonialsTitle: "Retours d'apprenants",
-        testimonials: [
-          {
-            quote:
-              "Les ateliers m'ont permis de comprendre non seulement comment entraîner un modèle, mais comment justifier chaque hypothèse.",
-            author: "Marie — Ingénieure ML",
-          },
-          {
-            quote:
-              "Le module Edge m'a aidé à mesurer précisément la latence et la consommation de mon modèle sur matériel contraint.",
-            author: "Jean — Chercheur en robotique",
-          },
-        ],
-      },
-      experts: {
-        label: "Formateurs",
-        title: "Formateurs référents SOS EXPERT",
-        intro:
-          "Apprenez auprès de praticiens et de chercheurs évalués sur leurs réalisations, ou proposez votre propre parcours.",
-        items: [
-          {
-            name: "Dr. Amélie Martin",
-            specialization: "Apprentissage automatique",
-            certifications: "G3, G5",
-            rating: "4.9 / 5",
-          },
-          {
-            name: "Prof. Karim Ben Ali",
-            specialization: "Optimisation & Recherche opérationnelle",
-            certifications: "G4",
-            rating: "4.8 / 5",
-          },
-          {
-            name: "Sara Kim",
-            specialization: "IA Éthique & Réglementation",
-            certifications: "G5",
-            rating: "5.0 / 5",
-          },
-        ],
-      },
-      contactTitle: "Prêt à commencer votre formation ?",
-      contactSubtitle: "Indiquez le parcours qui vous intéresse ou proposez un atelier.",
+        "Étudiants, enseignants, professionnels et organisations y trouvent des formations, ateliers, ressources, accompagnements et dispositifs de mentorat adaptés à leurs objectifs.",
+      imageAlt: "AI Education & Training OXTONIA",
+      offerLabel: "Dispositifs envisagés",
+      offerTitle: "Quand la recherche rencontre l’enseignement",
+      offerItems: [
+        {
+          title: "Parcours guidés et mise en pratique",
+          text: "Parcours guidés et ateliers de mise en pratique mobilisant les six Scientific AI Labs lorsque leur utilisation est autorisée et adaptée.",
+        },
+        {
+          title: "Formations et mentorat de terrain",
+          text: "Formations et mentorat proposés par des enseignants, des chercheurs et des experts de terrain.",
+        },
+        {
+          title: "Évaluations et attestations encadrées",
+          text: "Évaluations et attestations émises selon des règles et par des établissements ou organismes compétents.",
+        },
+        {
+          title: "Passerelles vers les projets",
+          text: "Passerelles facultatives vers des projets, des réalisations et des communautés d’expertise, sans obligation de parcours unique.",
+        },
+      ],
+      principlesLabel: "Principes pédagogiques (Monographie)",
+      principlesTitle: "Comprendre les hypothèses plutôt que subir l’automatisation",
+      principles: [
+        {
+          title: "Pour les étudiants et apprenants",
+          text: "L’environnement évite de présenter l’exécution automatique d’un algorithme comme la maîtrise d’une démarche scientifique : l’apprentissage exige de comprendre la question posée, les données, les hypothèses et les limites.",
+        },
+        {
+          title: "Pour les enseignants et établissements",
+          text: "Les ressources peuvent soutenir les cours et travaux pratiques (notamment pour comparer prédiction, inférence, décision et optimisation) sans se substituer aux cursus ni aux validations institutionnelles.",
+        },
+      ],
+      quote:
+        "Le savoir ne s’épuise pas en se partageant : quand la recherche rencontre l’enseignement, une découverte devient une ressource ; quand l’expérience rencontre le mentorat, un savoir-faire devient un héritage transmissible.",
+      contactTitle: "Échanger autour d’AI Education & Training",
+      contactSubtitle:
+        "Contactez-nous en tant qu’étudiant, enseignant, établissement ou formateur.",
     },
     edge: {
-      metaTitle: "Green Edge Tiny Engine — IA frugale et Edge | OXTONIA",
+      metaTitle: "Green Edge Tiny Engine — Systèmes Edge et calcul contraint | OXTONIA",
       metaDescription:
-        "Portez l'intelligence sur les systèmes Edge et environnements contraints grâce au TinyML et à l'exécution locale mesurée.",
-      label: "Green Edge",
-      title: "Green Edge Tiny Engine",
+        "Porter l'intelligence sur des systèmes Edge et des environnements de calcul contraints : ressources embarquées, contraintes énergétiques et exécution locale.",
+      label: "Volet 6 · Green Edge Tiny Engine",
+      title: "Porter l’intelligence au plus près des besoins et des contraintes du terrain",
       intro:
-        "Portez l'intelligence sur les systèmes Edge et environnements contraints grâce au TinyML. Exécution locale selon les cas d'usage, avec mesure conjointe de l'exactitude, de la latence et de l'énergie.",
-      imageAlt: "Architecture matérielle Green Edge Tiny Engine",
-      capabilities: {
-        label: "Capacités",
-        title: "Capacités techniques",
-        intro:
-          "Green Edge Tiny Engine adapte et évalue les modèles pour des appareils à ressources limitées sur matériel cible réel.",
-        sublabel: "Techniques d'adaptation",
-        items: [
-          {
-            title: "Élagage & Quantification",
-            description: "Réduction mesurée de l'empreinte mémoire avec comparaison avant et après adaptation.",
-          },
-          {
-            title: "Distillation",
-            description: "Transfert vers des modèles compacts adaptés à l'exécution rapide sur Edge.",
-          },
-          {
-            title: "Exécution multi-cibles",
-            description: "Interfaces vérifiables pour Raspberry Pi, Jetson Nano et microcontrôleurs ESP32.",
-          },
-          {
-            title: "Profilage matériel",
-            description: "Sélection et validation des modèles sous contraintes strictes de latence et d'énergie.",
-          },
-        ],
-        specsTitle: "Spécifications cibles",
-        specs: [
-          { term: "Processeurs", def: "ARM Cortex-M, RISC-V, x86 basse consommation" },
-          { term: "Mémoire", def: "De 64 Ko à 8 Go de RAM" },
-          { term: "Alimentation", def: "Adapté aux systèmes sur batterie et solaires" },
-          { term: "Mises à jour", def: "Déploiement OTA signé et vérifiable" },
-        ],
-      },
-      useCases: {
-        label: "Cas d'usage",
-        title: "Cas d'usage Edge",
-        items: [
-          {
-            title: "Surveillance IoT",
-            description: "Détection locale d'anomalies sur flux capteurs ou caméra embarquée.",
-            metrics: "Cible : faible latence, traitement local",
-          },
-          {
-            title: "Agriculture de précision",
-            description: "Analyse embarquée d'images et de mesures hydriques sur parcelle.",
-            metrics: "Autonomie énergétique sur terrain isolé",
-          },
-          {
-            title: "Dispositifs portables",
-            description: "Suivi continu de signaux physiologiques sans transfert cloud systématique.",
-            metrics: "Confidentialité des données personnelles",
-          },
-          {
-            title: "Mobilité contrainte",
-            description: "Perception locale d'obstacles en environnement sans connectivité fiable.",
-            metrics: "Fonctionnement hors ligne",
-          },
-          {
-            title: "Industrie",
-            description: "Analyse vibratoire pour la maintenance préventive d'équipements.",
-            metrics: "Filtrage local avant remontée d'alertes",
-          },
-          {
-            title: "Énergies renouvelables",
-            description: "Estimation locale de production solaire et éolienne à court horizon.",
-            metrics: "Couplage capteurs locaux",
-          },
-        ],
-      },
-      performance: {
-        label: "Mesure",
-        title: "Mesure & Déploiement",
-        intro:
-          "La frugalité se vérifie sur le matériel cible : exactitude, latence, mémoire et énergie sont mesurées ensemble plutôt que supposées.",
-        metricsTitle: "Indicateurs suivis",
-        metrics: [
-          { metric: "Exactitude post-compression", value: "Évaluée", detail: "Comparée au modèle de référence" },
-          { metric: "Consommation énergétique", value: "Mesurée", detail: "En mW / mJ par inférence sur cible" },
-          { metric: "Latence d'inférence", value: "Locale", detail: "Sans aller-retour réseau requis" },
-          { metric: "Empreinte mémoire", value: "Bornée", detail: "Adaptée à la RAM et à la flash disponibles" },
-        ],
-        runtimesTitle: "Environnements cibles",
-        runtimes: ["MicroPython", "TF Lite Micro", "ONNX Runtime", "Rust embarqué"],
-        deployTitle: "Chaîne de validation",
-        deployText: "Qualification progressive avant mise en service sur le terrain.",
-        deploySteps: [
-          "Préparation et compression du modèle",
-          "Construction du binaire embarqué",
-          "Banc de mesure sur matériel cible",
-          "Déploiement signé et suivi",
-        ],
-      },
-      contactTitle: "Prêt à déployer sur Edge ?",
-      contactSubtitle: "Décrivez vos contraintes matérielles et votre cas d'usage.",
+        "Green Edge Tiny Engine se consacre aux environnements Edge et aux dispositifs de calcul contraints : ressources embarquées, contraintes énergétiques, compatibilité matérielle et exécution locale selon les cas d’usage.",
+      imageAlt: "Green Edge Tiny Engine OXTONIA",
+      relationLabel: "Articulation avec le Lab 6",
+      relationTitle: "Complémentarité entre méthode scientifique et matériel Edge",
+      relationIntro:
+        "Le volet est complémentaire du Deployment & Frugal AI Lab d’AI Model Factory, tout en conservant sa vocation matérielle et opérationnelle propre.",
+      relationCards: [
+        {
+          title: "Deployment & Frugal AI Lab (Volet 1)",
+          text: "Développe et évalue les méthodes scientifiques d’adaptation, de compression (élagage, quantification, distillation) et de frugalité, y compris pour les méthodes non neuronales.",
+        },
+        {
+          title: "Green Edge Tiny Engine (Volet 6)",
+          text: "Porte les dispositifs, les environnements d’exécution en périphérie et les besoins réels de mise en œuvre au niveau Edge.",
+        },
+      ],
+      rigorLabel: "Exigences de mesure (Monographie Ch. II.6)",
+      rigorTitle: "Mesurer plutôt que qualifier a priori",
+      rigorItems: [
+        {
+          title: "TinyML et Edge AI distingués",
+          text: "TinyML concerne des systèmes fortement limités (tels que certains microcontrôleurs), à distinguer de l’Edge AI au sens large qui peut mobiliser des processeurs ou accélérateurs plus puissants.",
+        },
+        {
+          title: "Mesure conjointe sur cible",
+          text: "L’évaluation porte conjointement sur l’exactitude, la latence, la mémoire, la stabilité et la consommation énergétique sur le matériel cible, avec comparaison avant et après adaptation.",
+        },
+        {
+          title: "Distinction artefact / composant qualifié",
+          text: "Un modèle exportable techniquement disponible n’est pas un composant qualifié pour l’exploitation tant qu’il n’a pas été validé sur l’équipement cible.",
+        },
+        {
+          title: "Périmètre public",
+          text: "Les configurations expérimentales internes, les essais non rendus publics et les orientations de conception matérielle réservées ne sont pas publiés dans les documents publics.",
+        },
+      ],
+      contactTitle: "Échanger autour de Green Edge Tiny Engine",
+      contactSubtitle:
+        "Présentez vos contraintes d’environnement embarqué ou de calcul en périphérie.",
     },
     smartUp: {
-      metaTitle: "Smart-UP — Accompagnement entrepreneurial | OXTONIA",
+      metaTitle: "Smart-UP — Idées, projets et entrepreneuriat | OXTONIA",
       metaDescription:
-        "Accompagnement des idées, projets et initiatives entrepreneuriales avec formalisation de besoins, modèles économiques et mobilisation d'experts.",
-      label: "Smart-UP",
-      title: "Smart-UP — Accompagnement d'idées",
+        "Transformer une intuition en projet structuré : besoin, proposition de valeur, compétences, modèle économique et mobilisation de mentors.",
+      label: "Volet 7 · Smart-UP",
+      title: "De l’intuition au projet structuré",
       intro:
-        "Accompagnez vos idées et projets entrepreneuriaux avec formalisation de besoins, modèles économiques et mobilisation d'experts, mentors et partenaires.",
-      imageAlt: "Parcours entrepreneurial Smart-UP OXTONIA",
-      process: {
-        label: "Processus",
-        title: "Notre méthode",
-        intro:
-          "Un parcours structuré pour passer d'une intuition à un projet documenté, techniquement crédible et économiquement viable.",
-        steps: [
-          {
-            title: "Explorer",
-            text: "Identifier le problème réel, valider le besoin et cartographier l'écosystème.",
-          },
-          {
-            title: "Concevoir",
-            text: "Construire un prototype traçable et définir le modèle économique.",
-          },
-          {
-            title: "Valider",
-            text: "Confronter l'hypothèse aux utilisateurs, experts et mentors.",
-          },
-          {
-            title: "Déployer",
-            text: "Structurer la mise en production et mobiliser les partenaires adaptés.",
-          },
-        ],
-        teamTitle: "Accompagnement pluridisciplinaire",
-        team: [
-          { name: "Julien Moreau", role: "Mentor produit IA", expertise: "Amorçage de projets" },
-          { name: "Fatima Zahra", role: "Conseillère stratégique", expertise: "Modèles économiques" },
-          { name: "Thomas Klein", role: "Ingénieur R&D", expertise: "Prototypage & architecture" },
-        ],
-      },
-      stories: {
-        label: "Trajectoires",
-        title: "Exemples de démarches accompagnées",
-        items: [
-          {
-            title: "Triage clinique hors ligne",
-            description:
-              "Prototype d'aide à l'orientation basé sur des capteurs portables et des modèles compacts exécutés localement.",
-            status: "Prototype terrain",
-            team: "Équipe pluridisciplinaire",
-          },
-          {
-            title: "Suivi hydrique agricole",
-            description:
-              "Système de prévision d'irrigation couplant imagerie et capteurs locaux pour réduire la consommation d'eau.",
-            status: "Pilote régional",
-            team: "Co-conception agronomique",
-          },
-        ],
-        pillarsTitle: "Ce que Smart-UP réunit",
-        pillars: [
-          { label: "Cadrage", value: "Besoins & valeur" },
-          { label: "Prototypage", value: "Accès aux Labs" },
-          { label: "Expertise", value: "Réseau SOS EXPERT" },
-          { label: "Déploiement", value: "Passerelle Marketplace" },
-        ],
-      },
-      support: {
-        label: "Soutien",
-        title: "Espace d'accompagnement",
-        intro:
-          "Rejoignez des mentors, des chercheurs et des praticiens pour tester vos hypothèses et structurer votre initiative.",
-        channelsTitle: "Canaux dédiés",
-        channels: [
-          {
-            title: "Ateliers porteurs de projets",
-            text: "Retours d'expérience techniques et revue d'architecture.",
-          },
-          {
-            title: "Comités de mentors",
-            text: "Échanges réguliers avec des experts sectoriels et scientifiques.",
-          },
-          {
-            title: "Cliniques méthodologiques",
-            text: "Aide au choix des modèles, à l'éthique et au cadre juridique.",
-          },
-        ],
-        benefitsTitle: "Apports du programme",
-        benefits: [
-          "Accès aux ressources pédagogiques et méthodologiques",
-          "Mise en relation avec des experts qualifiés SOS EXPERT",
-          "Préparation à la publication sur le Marketplace OXTONIA",
-          "Expérimentation traçable dans les Labs",
-        ],
-      },
-      contactTitle: "Prêt à structurer votre projet ?",
-      contactSubtitle: "Partagez votre idée et les compétences dont vous avez besoin.",
+        "Smart-UP accompagne les porteurs d’idées et les équipes qui souhaitent transformer une intuition en projet structuré : préciser le besoin, formaliser la proposition de valeur, organiser les compétences et préparer les étapes de création et de développement.",
+      imageAlt: "Smart-UP OXTONIA",
+      capabilitiesLabel: "Capacités envisagées",
+      capabilitiesTitle: "Structurer l’initiative sans imposer un parcours unique",
+      capabilities: [
+        {
+          title: "Boîte à idées et appels à contributions",
+          text: "Recueillir les idées, faire émerger des projets collaboratifs et solliciter les retours constructifs de la communauté.",
+        },
+        {
+          title: "Business model et évaluation d’hypothèses",
+          text: "Business model et business plan assistés (distinction entre valeur scientifique, valeur d’usage et valeur économique) avec examen des hypothèses.",
+        },
+        {
+          title: "Mobilisation d’experts et de mentors",
+          text: "Identifier des talents complémentaires, mentors et partenaires via SOS EXPERT selon les besoins du projet.",
+        },
+        {
+          title: "Orientation financement et coopération",
+          text: "Orientation vers les dispositifs de financement et de partenariat pertinents, selon les règles applicables.",
+        },
+      ],
+      networkLabel: "Synergies possibles",
+      networkTitle: "L’innovation en mouvement dans OXTONIA",
+      networkText:
+        "Un porteur de projet peut structurer son idée avec Smart-UP, étudier la faisabilité scientifique d’une méthode dans AI Model Factory, réunir des talents via SOS EXPERT et choisir ultérieurement, si la solution atteint le niveau requis, une diffusion sur AI Solutions Marketplace.",
+      caveat:
+        "Mobiliser AI Model Factory pour étudier la faisabilité scientifique d’une idée ne démontre pas, à lui seul, la viabilité commerciale d’une entreprise.",
+      contactTitle: "Présenter votre projet à Smart-UP",
+      contactSubtitle:
+        "Partagez votre idée, votre besoin d’accompagnement ou votre souhait de contribuer comme mentor.",
     },
     ast: {
       metaTitle: "AST — Agents de Survie Technologique | OXTONIA",
       metaDescription:
-        "Accompagnement de l'adoption des technologies dans les activités professionnelles pour préserver la continuité et l'autonomie des personnes.",
-      label: "AST",
+        "Accompagnement humain de l'adoption technologique : sensibiliser, diagnostiquer les besoins, former et assurer la continuité des pratiques.",
+      label: "Volet 8 · AST",
       title: "AST — Agents de Survie Technologique",
       intro:
-        "Accompagnement de l'adoption des technologies dans les activités professionnelles. Former les personnes à apprivoiser les nouveaux outils et faciliter la continuité des pratiques.",
-      imageAlt: "Accompagnement AST — Agents de Survie Technologique OXTONIA",
-      mission: {
-        label: "Mission",
-        title: "Notre mission",
-        intro:
-          "L'AST accompagne les personnes et les organisations dans l'appropriation lucide et responsable des technologies numériques et d'IA dans le paysage technologique actuel.",
-        approachLabel: "Notre approche",
-        items: [
-          {
-            title: "Pratique d'abord",
-            text: "Nous formons par l'expérience, à partir de situations concrètes et de cas d'usage réels.",
-          },
-          {
-            title: "Continuité professionnelle",
-            text: "Nous aidons les personnes à maintenir et faire évoluer leurs savoir-faire face aux transformations.",
-          },
-          {
-            title: "Adaptation responsable",
-            text: "Nous évaluons les impacts d'usage et partageons des repères clairs sur les limites des outils.",
-          },
-          {
-            title: "Collectif et entraide",
-            text: "Nos accompagnements s'appuient sur une communauté de pairs et de formateurs de terrain.",
-          },
-        ],
-        valuesTitle: "Valeurs clés",
-        values: [
-          "Maîtrise concrète des outils numériques",
-          "Transparence sur les choix technologiques",
-          "Sensibilité aux enjeux éthiques de l'IA et des données",
-          "Respect de l'autonomie des personnes",
-        ],
-      },
-      training: {
-        label: "Ateliers",
-        title: "Formations & accompagnements",
-        actionLabel: "En savoir plus",
-        items: [
-          {
-            title: "Découverte de l'IA",
-            duration: "1 jour",
-            level: "Tout public",
-            description: "Comprendre les bases, les usages concrets et les limites des systèmes d'IA.",
-          },
-          {
-            title: "Outils numériques au quotidien",
-            duration: "2 jours",
-            level: "Professionnels",
-            description: "Maîtrise pratique des assistants numériques et vérification des résultats.",
-          },
-          {
-            title: "IA responsable",
-            duration: "3 jours",
-            level: "Encadrants",
-            description: "Gouvernance, biais, éthique et accompagnement humain des équipes.",
-          },
-          {
-            title: "Systèmes Edge & autonomie",
-            duration: "4 jours",
-            level: "Techniciens",
-            description: "Comprendre les déploiements locaux, la sobriété et la maintenance.",
-          },
-          {
-            title: "Usages des modèles génératifs",
-            duration: "2 jours",
-            level: "Métiers créatifs",
-            description: "Cadre d'usage, droit d'auteur, citation et esprit critique.",
-          },
-          {
-            title: "Culture des données pour tous",
-            duration: "5 jours",
-            level: "Analystes",
-            description: "Lire, documenter et vérifier des données et indicateurs au quotidien.",
-          },
-        ],
-      },
-      support: {
-        label: "Accompagnement",
-        title: "Accompagnement continu",
-        intro:
-          "L'accompagnement ne s'arrête pas à la fin d'un atelier. Les Agents de Survie Technologique restent mobilisables pour aider à ancrer les pratiques.",
-        servicesTitle: "Services d'accompagnement",
-        services: [
-          {
-            title: "Relais de proximité",
-            description: "Accompagnement personnalisé lors de la prise en main d'un nouvel outil.",
-          },
-          {
-            title: "Diagnostics d'usage",
-            description: "Analyse des pratiques existantes et repérage des points de friction.",
-          },
-          {
-            title: "Ateliers collaboratifs",
-            description: "Sessions pratiques en binôme pour lever les blocages quotidiens.",
-          },
-          {
-            title: "Groupes de retour d'expérience",
-            description: "Partage d'astuces, de bonnes pratiques et de vigilance entre pairs.",
-          },
-        ],
-        testimonialsTitle: "Retours du terrain",
-        testimonials: [
-          {
-            quote:
-              "L'accompagnement AST m'a permis de reprendre la main sur mes outils numériques sans subir les changements.",
-            author: "Sophie — Responsable administrative",
-          },
-          {
-            quote:
-              "Clarifier ce que l'IA sait faire et ce qu'elle ne doit pas décider seule a rassuré toute l'équipe.",
-            author: "Pierre — Responsable numérique",
-          },
-        ],
-      },
-      contactTitle: "Prêt pour votre transition technologique ?",
-      contactSubtitle: "Contactez-nous pour devenir Agent Technologique ou organiser un accompagnement.",
+        "Une transformation technologique réussit lorsque les personnes comprennent ses apports, savent l’utiliser, l’adaptent à leurs contraintes et en conservent la maîtrise. AST place l’accompagnement humain au centre de cette transition.",
+      imageAlt: "AST — Agents de Survie Technologique OXTONIA",
+      identityNoteTitle: "AST, ce sont des personnes",
+      identityNoteText:
+        "Ce programme d’accompagnement humain ne doit pas être confondu avec les agents logiciels d’intelligence artificielle étudiés dans le NLP & LLM Lab. Les agents IA peuvent assister les professionnels AST, sans se substituer à eux.",
+      activitiesLabel: "Au contact des réalités professionnelles",
+      activitiesTitle: "Quatre missions d’accompagnement sur le terrain",
+      activities: [
+        {
+          title: "Sensibiliser et expliquer",
+          text: "Expliquer avec clarté les possibilités réelles et les limites des technologies émergentes.",
+        },
+        {
+          title: "Diagnostiquer les besoins concrets",
+          text: "Aider les petites et grandes structures à identifier les usages pertinents au regard de leurs activités.",
+        },
+        {
+          title: "Accompagner l’adoption et la continuité",
+          text: "Soutenir les premiers pas, la formation des utilisateurs et l’évolution maîtrisée des pratiques professionnelles.",
+        },
+        {
+          title: "Orienter vers l’expertise adaptée",
+          text: "Orienter vers les experts SOS EXPERT ou les solutions complémentaires lorsque le besoin le justifie.",
+        },
+      ],
+      complementarityLabel: "Complémentarité OXTONIA",
+      complementarityTitle: "Donner aux personnes les capacités d’agir",
+      complementarityText:
+        "AST, AI Education & Training et SOS EXPERT partagent une même préoccupation à des niveaux complémentaires : initiation, apprentissage, expertise et accompagnement sur le terrain. L’existence du programme ne garantit pas automatiquement l’obtention d’un emploi ou d’une mission rémunérée.",
+      contactTitle: "Échanger autour d’AST",
+      contactSubtitle:
+        "Contactez-nous pour vous informer sur l’accompagnement technologique ou la démarche AST.",
     },
   },
   cta: {
     label: "Accès anticipé",
-    title: "Une communauté qui partage, qui crée, dans le respect de chaque contribution.",
-    subtitle: "Demandez un accès anticipé. Nous vous écrirons à l’ouverture des premiers accès.",
+    title: "Les idées avancent plus loin lorsqu’elles rencontrent les bonnes personnes.",
+    subtitle:
+      "Découvrez les compétences, les outils et les communautés capables de faire grandir vos projets. Demandez un accès anticipé.",
     name: "Nom",
     namePh: "Votre nom",
     email: "E-mail",
@@ -1262,10 +1007,10 @@ const fr = {
     profile: "Profil",
     profilePh: "Sélectionnez votre profil",
     profiles: {
-      student: "Étudiant",
-      researcher: "Chercheur",
-      engineer: "Ingénieur",
-      organization: "Organisation",
+      student: "Étudiant / Doctorant",
+      researcher: "Chercheur / Enseignant",
+      engineer: "Ingénieur / Expert",
+      organization: "Entreprise / Organisation",
     },
     message: "Message",
     messagePh: "Parlez-nous de votre projet ou de vos attentes (facultatif)",
@@ -1281,12 +1026,12 @@ const fr = {
   },
   footer: {
     tagline: "Where Minds Create Value",
-    platformsTitle: "Plateformes de l'écosystème",
-    legalTitle: "Mentions légales",
+    platformsTitle: "Les huit univers",
+    legalTitle: "Statut et mentions",
     legalText:
-      "OXTONIA — Initiative scientifique et technologique dédiée à la traçabilité, la reproductibilité et la souveraineté des travaux en intelligence artificielle.",
+      "Vision de l’écosystème à maturité et cadre scientifique de référence (novembre 2026) — distinct d’un inventaire vérifié de services en production.",
     rights: "© 2026 OXTONIA",
-    status: "Version provisoire, novembre 2026",
+    status: "Édition de travail, novembre 2026",
     vision: "Vision de l’écosystème à maturité. Certains services sont en préparation.",
   },
 };
@@ -1349,7 +1094,7 @@ const en: Dict = {
     note: "Methods envisaged in the vision of the mature ecosystem.",
   },
   ethics: {
-    label: "Ethics",
+    label: "Ethics and trust",
     title: "AI proposes. People decide.",
     intro:
       "Intelligent systems can propose, analyse and prioritise. Decisions that affect people, their reputation, their rights, a certification or contractual obligations remain governed by explicit rules, appropriate oversight and opportunities for appeal.",
@@ -1387,7 +1132,7 @@ const en: Dict = {
       "Every contribution retains its authorship. Sharing permissions and evaluation contexts are respected.",
   },
   sovereignty: {
-    label: "Sovereignty",
+    label: "Sovereignty and protection",
     title: "Keep control of your data, your contributions and the technology.",
     intro:
       "A trusted platform does not ask you to give up control. OXTONIA is designed so that people and organisations decide what is shared, with whom, and under what conditions.",
@@ -1415,18 +1160,18 @@ const en: Dict = {
     menu: "Open menu",
     closeMenu: "Close menu",
     expand: "Show description",
-    homeTitle: "OXTONIA AI Model Factory — Where Minds Create Value",
+    homeTitle: "OXTONIA — Where Minds Create Value",
     homeDescription:
-      "Discover our 8 complementary platforms for designing, testing and documenting your AI models. Six specialised Labs, SOS EXPERT for skill recognition, and an interconnected ecosystem.",
+      "OXTONIA brings together knowledge, skills, technologies and initiatives within a shared ecosystem of eight complementary universes.",
   },
   nav: {
     home: "Home",
-    aiModelFactory: "Model Factory",
+    aiModelFactory: "AI Model Factory",
     sosExpert: "SOS EXPERT",
     marketplace: "Marketplace",
     research: "Research",
     education: "Education",
-    edge: "Edge",
+    edge: "Green Edge",
     smartUp: "Smart-UP",
     ast: "AST",
     contact: "Contact",
@@ -1435,326 +1180,361 @@ const en: Dict = {
     label: "OXTONIA — Where knowledge meets talent and becomes achievement",
     title: "Artificial intelligence has no shortage of algorithms. It lacks clarity.",
     subtitle:
-      "OXTONIA AI Model Factory brings designing, testing and documenting your AI models into one environment. Every result stays traceable and reproducible.",
-    primary: "Request access",
-    secondary: "Watch the 60-second film",
+      "An ecosystem of eight universes to explore AI, recognise skills, share solutions, accelerate research and support transformation.",
+    primary: "Discover the ecosystem",
+    secondary: "Watch the film",
     manifesto: "Circulate intelligence. Give value to talent.",
   },
   problem: {
     label: "The challenge",
-    title: "Three questions every AI project eventually raises",
+    title: "Three scientific and practical difficulties addressed",
     items: [
       {
-        title: "Which method should you choose?",
-        text: "Tools are scattered: each family of methods lives in its own ecosystem.",
+        title: "Unequal access to AI tools",
+        text: "Access to methods remains uneven across programming skills, compute resources, disciplines and institutional environments.",
       },
       {
-        title: "Where does your data come from?",
-        text: "Access to resources and their documentation is often reserved for experts.",
+        title: "Fragmented experiments",
+        text: "Data, scripts, parameters, models, plots and conclusions are often scattered across separate tools without preserved provenance links.",
       },
       {
-        title: "Are your results reproducible?",
-        text: "Without a history of data and parameters, nobody can reproduce a result.",
+        title: "Responsible valorisation of contributions",
+        text: "Moving from a paper or prototype to a usable resource requires documenting rights, limitations and qualification conditions.",
       },
     ],
   },
   concept: {
     label: "The concept",
-    title: "A model factory, multi-paradigm by design",
+    title: "AI science, from the first dataset to the reproducible method",
     quote:
-      "AI is not just neural networks. Depending on the problem, you need to predict, reason, decide under constraints or optimize. Every approach keeps its place.",
-    paradigmsLabel: "Four ways to solve a problem",
-    paradigms: ["Predict", "Reason", "Decide", "Optimize"],
+      "AI is not just neural networks. Depending on the problem, you need to predict, infer, decide under constraints or optimize. Every approach keeps its place.",
+    paradigmsLabel: "Four distinct methodological reasonings",
+    paradigms: ["Predict", "Infer", "Decide", "Optimize"],
     engineTitle: "Common Intelligence Engine",
     engineText:
-      "The shared foundation links every Lab and follows each project from one Lab to the next.",
+      "A conceptual framework for pooling scientific capabilities and interfaces across the Labs, without replacing specialised methods.",
     engineFeatures: [
       {
-        title: "Resource identification",
-        text: "It clearly references data, models and their authors.",
+        title: "Identification and provenance",
+        text: "Links experiments to data, methods, configurations, results and authors (FAIR and W3C PROV-O).",
       },
-      { title: "Project history", text: "It keeps every step and every version." },
-      { title: "Documentation", text: "It makes assumptions and method choices explicit." },
+      {
+        title: "Continuity of work",
+        text: "Preserves versions, parameters and context across Labs while respecting access rights.",
+      },
+      {
+        title: "Explicit documentation",
+        text: "Separates observations, metrics and interpretations without hiding assumptions or limits.",
+      },
     ],
   },
   labs: {
-    label: "The six Labs",
+    label: "The six Scientific AI Labs",
     title: "Every family of methods has its own lab",
     subtitle:
-      "Six specialised environments, connected by one foundation. Open a Lab to read what it does.",
+      "Six complementary scientific environments linked by the Common Intelligence Engine. They are specialised domains of competence rather than a mandatory step-by-step path.",
     exploreTitle: "What you can explore",
-    cautionTitle: "Keep in mind",
-    note: "Scientific scope of the Labs, as described in the monograph (provisional version, November 2026).",
+    cautionTitle: "Interpretation precautions",
+    note: "Scientific scope of the Labs as described in the OXTONIA AI Model Factory monograph (Prof. Abdellah Azmani, provisional version, November 2026).",
     items: [
       {
         name: "Data Lab",
-        question: "Is my data ready to use?",
+        question: "Understanding, preparing, transforming and controlled generation of data",
         intro:
-          "Data is not just a file. The Data Lab helps you understand where it comes from, what it describes and what you can reasonably do with it, before running any model. It covers examining existing data as well as the controlled generation of synthetic datasets.",
+          "Dedicated to understanding, preparing, documenting and controlled generation of data resources, covering both inspection of existing datasets and specification-driven generation.",
         explore: [
-          "Tables, time series, images, texts and sensor measurements",
-          "Exploration and diagnosis: types, distributions, missing values, duplicates, outliers",
-          "Cleaning and transformations, preserving the original resource and every prepared version",
-          "Missing values: deletion, imputation and associated assumptions",
-          "Class imbalance and resampling, without leakage between training and evaluation",
-          "Dataset provenance and documentation, following FAIR principles",
+          "Tables, time series, images, texts, sensor measurements and decision matrices",
+          "Exploration and diagnosis: dimensions, types, distributions, missing values, duplicates, outliers",
+          "Cleaning and transformations while preserving original datasets and prepared versions",
+          "Missing values (deletion, imputation) and class imbalance (e.g. SMOTE) without data leakage",
+          "Synthetic data generation driven by specifications and constraints",
+          "Dataset provenance and governance (FAIR principles, Datasheets for Datasets)",
         ],
         caution:
-          "An extreme value may be a data-entry error, or the most important observation in the dataset. Nothing should be deleted automatically. And documenting a dataset does not remove the rights attached to it: confidentiality, contractual restrictions and personal data protection.",
+          "An extreme value may be an entry error or the most important observation in the dataset. Synthetic data is not automatically anonymous, and documenting a dataset does not remove confidentiality or usage rights.",
       },
       {
         name: "Learning & Neuronal Lab",
-        question: "Which model learns best from my data?",
+        question: "Statistical, neural and reinforcement learning methods",
         intro:
-          "Machine learning builds models from examples. This Lab ranges from classical statistical models to deep architectures, comparing methods under conditions consistent with their assumptions. Training a model is only one step: evaluation, interpretation and reproducibility matter just as much.",
+          "Dedicated to machine learning methods, from classical statistical models to deep architectures, comparing approaches under conditions consistent with their assumptions.",
         explore: [
-          "Supervised learning: classification and regression (linear models, trees, random forests, support vector machines)",
-          "Unsupervised learning: clustering and dimensionality reduction",
-          "Neural networks and deep learning: convolutional networks, Transformers, residual architectures",
+          "Supervised learning: classification and regression (linear models, trees, random forests, SVMs)",
+          "Unsupervised learning: clustering, dimensionality reduction, anomaly detection",
+          "Neural networks and deep learning: convolutional architectures, Transformers, residual networks",
           "Representation learning and documented use of pretrained models",
-          "Reinforcement learning",
+          "Reinforcement learning: decision policies and reward evaluation",
+          "Explainability, error analysis and limitation documentation (Model Cards)",
         ],
         caution:
-          "A training score does not estimate the ability to generalise, and a more sophisticated architecture does not guarantee better results. A numerical cluster does not automatically correspond to a real scientific category.",
+          "A training score does not estimate generalisation ability, and architectural sophistication does not guarantee better results. A numerical cluster does not automatically correspond to a real scientific category, and correlation is not causation.",
       },
       {
         name: "Intelligent Reasoning Lab",
-        question: "How do I decide when rules and uncertainty matter?",
+        question: "Symbolic, probabilistic, fuzzy reasoning, decision support and optimization",
         intro:
-          "Not all AI relies on a training dataset. This Lab brings together approaches that explicitly represent knowledge, manage uncertainty and support decisions, while keeping their formalisms clearly distinct.",
+          "Brings together approaches that explicitly represent knowledge, model uncertainty, support multi-criteria decisions and optimize under constraints while keeping formalisms distinct.",
         explore: [
-          "Knowledge representation: logic, ontologies, rule-based systems",
-          "Bayesian networks to estimate uncertain situations",
-          "Fuzzy sets and linguistic inference (“high”, “low”, “close”)",
-          "Multi-criteria decision support: AHP, TOPSIS, PROMETHEE, ELECTRE",
-          "Sensitivity and robustness analysis of rankings",
-          "Constrained optimization: planning, resource allocation, scheduling",
+          "Knowledge representation: propositional and predicate logic, ontologies, rule-based systems",
+          "Symbolic reasoning: forward chaining, backward chaining and consistency checking",
+          "Bayesian networks and probabilistic graphical models",
+          "Fuzzy sets, linguistic inference and probabilistic-fuzzy combinations",
+          "Multi-criteria decision aid: AHP, TOPSIS, PROMETHEE, ELECTRE and sensitivity analysis",
+          "Convex, combinatorial, constrained and multi-objective optimization (e.g. NSGA-II)",
         ],
         caution:
-          "A rule is not valid just because it exists. An edge in a Bayesian network does not prove causality, a fuzzy membership degree is not a probability, and a TOPSIS coefficient is not a probability of success.",
+          "The existence of a rule does not prove its validity. An edge in a Bayesian network does not demonstrate causality, a fuzzy membership degree is not a probability, and a TOPSIS coefficient is not a probability of success.",
       },
       {
         name: "NLP & LLM Lab",
-        question: "How do I put a language model to work on my texts?",
+        question: "Natural language processing, generative models and assistants",
         intro:
-          "Language is not limited to large generative models. This Lab supports experimentation with and evaluation of classical, statistical and neural methods according to language, domain and use, as well as the study of conversational systems.",
+          "Dedicated to classical, statistical and neural linguistic methods, as well as generative models, RAG and conversational systems across languages and domains.",
         explore: [
-          "Classical methods: tokenisation, morphological analysis, lemmatisation, rules, n-grams",
-          "Contextualised representations and encoder models for understanding and classification",
-          "Generative models and their limits",
-          "Model adaptation: prompting, in-context examples, fine-tuning, external resources",
-          "Multilingualism, including French and Arabic",
+          "Classical linguistic methods: tokenisation, morphological analysis, lemmatisation, rules, n-grams",
+          "Contextualised representations and encoder models (e.g. BERT) for understanding and classification",
+          "Generative models, instruction adaptation, in-context examples and specialisation",
+          "Multilingualism (XLM-R, AraBERT) and handling diverse languages and dialects",
+          "Document retrieval and retrieval-augmented generation (RAG) with source traceability",
+          "Conversational assistants and tool-using agents bound by explicit access rights",
         ],
         caution:
-          "A plausible text is not an accurate text. Good performance in English does not guarantee the same quality in French or Arabic, and a specialised model is not automatically more reliable than a general-purpose model. A classical method may suffice when transparent rules are the priority.",
+          "A plausible text is not an accurate text and generative models can hallucinate. Strong performance in English does not ensure the same quality in French or Arabic, and a linguistic response never replaces verified scientific computation.",
       },
       {
         name: "Hybrid AI Lab",
-        question: "Should I combine several approaches?",
+        question: "Scientific combination of learning, symbolic and decision approaches",
         intro:
-          "AI paradigms complement one another: networks learn representations, rules carry explicit knowledge, probabilistic models handle uncertainty, and optimization searches under constraints. This Lab examines when combining them addresses a problem better than a single method, not just how to stack them.",
+          "Studies architectures combining multiple paradigms when their articulation addresses a problem better than a single method, evaluating each component's contribution.",
         explore: [
-          "Sequential, parallel, hierarchical or integrated hybridisation",
-          "Neuro-symbolic approaches",
-          "Probabilistic-fuzzy approaches",
-          "Example pipeline: detect an event from data, interpret it using rules, then search for an action that respects business constraints",
+          "Sequential, parallel, hierarchical or integrated architectures",
+          "Neuro-symbolic approaches linking learning and explicit rules",
+          "Probabilistic-fuzzy approaches (e.g. Bayesian networks and fuzzy logic)",
+          "Learning-optimization and learning-multicriteria decision couplings",
+          "Ablation studies and comparison against simpler baselines",
         ],
         caution:
-          "Putting several algorithms in the same catalogue does not make a hybrid architecture. Hybridisation is not a guarantee of improvement: it must be justified, compared and analysed. A prediction passed to a reasoning engine remains an estimate, not a verified fact.",
+          "Putting several algorithms in the same catalog does not create a hybrid architecture, and hybridisation does not automatically improve results. A prediction passed into a reasoning engine remains an estimate, not a verified fact.",
       },
       {
         name: "Deployment & Frugal AI Lab",
-        question: "Can my model run on a small device?",
+        question: "Adaptation, frugality evaluation and operational constraints",
         intro:
-          "An excellent method in the laboratory does not necessarily work in the field: memory, latency, energy, communication, security and maintenance change the situation. This Lab studies how to adapt and evaluate models for different environments through measurement rather than labels such as “lightweight” or “green”.",
+          "Studies how to adapt and evaluate models and methods across target environments (workstations, servers, Cloud, Edge and TinyML) through documented measurements.",
         explore: [
-          "Execution on workstations, servers, Cloud or Edge devices",
-          "TinyML and highly constrained devices",
-          "Efficient neural architectures",
-          "Compression: pruning, quantisation, distillation",
-          "Comparison before and after adaptation, on the target hardware",
-          "Joint measurement of accuracy, latency and energy",
+          "Portability from a scientific model to an operational software component",
+          "Efficient neural architectures and compression (pruning, quantisation, distillation)",
+          "TinyML and highly constrained devices (evaluating accuracy, latency and energy together)",
+          "Adapting non-neural methods (rules, probabilistic models, optimization) under compute budgets",
+          "Joint measurement of quality of service, energy use and security / maintenance (MLOps)",
         ],
         caution:
-          "Frugality does not automatically reduce environmental impact. An exportable model is not a component qualified for operation until it has been validated on the target hardware.",
+          "Frugality must be established through measurements rather than unverified labels such as “lightweight” or “green”. A technically exportable artefact is not a qualified operational component until validated on the target hardware.",
       },
     ],
   },
   video: {
-    label: "Video",
-    title: "Discover OXTONIA in 60 seconds",
-    placeholder: "The presentation film will be added soon.",
-    playLabel: "OXTONIA presentation film",
+    label: "Video storyboards",
+    title: "OXTONIA in motion",
+    placeholder:
+      "The presentation films (30-second short cut and 75–90 second manifesto) are in preparation.",
+    playLabel: "OXTONIA presentation",
   },
   sosExpert: {
     label: "SOS EXPERT",
-    title: "Recognize skills, form teams, mobilize expertise",
-    subtitle: "An open federation for AI, DATA and automation talent",
+    title: "A generalist platform for recognising, mobilising and valuing expertise",
+    subtitle:
+      "SOS EXPERT denotes the generalist platform open to scientific, technological, industrial, professional and sector-specific expertise. Its branch dedicated to AI, DATA and automation carries the provisional name AI Federation / AIFedExpert.",
     intro:
-      "SOS EXPERT is a platform for skill recognition, team formation and on-demand expertise mobilization. Each skill is evaluated, measured and certified according to a grade and finish system.",
-    badgeLabel: "Badge G1-G9",
-    badgeTitle: "Meritocratic badges from G1 to G9",
+      "From declared skill to demonstrated competence; from an isolated profile to a complementary team; from a one-off assignment to a recognised professional trajectory.",
+    badgeLabel: "Meritocratic federation",
+    badgeTitle: "Badges, finishes, grades and steps",
     badgeIntro:
-      "Each expertise is recognized by a grade that progresses with experience, production and validation. Mat, Satin or LaQUO finishes testify to the quality of acquisition.",
-    finitionsLabel: "Finishes",
-    badges: [
+      "The reference structure comprises 9 grades (G1 to G9), each with 3 steps (1, 2, 3), giving 27 general positions. Every badge has three distinct finishes — Mat, Satin and Lacquered — showing progression within a badge without conflating disciplines. Badge count alone does not mechanically determine grade.",
+    finitionsLabel: "Working interpretation",
+    finishes: [
       {
-        grade: "G1-G3",
-        level: "Discovery",
-        description: "Foundational skills, mastery of basics",
-        finitions: "Satin",
+        grade: "Mat finish",
+        level: "First threshold",
+        description: "Competence demonstrated at the badge's initial requirement level.",
+        finitions: "Training elements, tests, supervised achievements",
       },
       {
-        grade: "G4-G6",
-        level: "Expertise",
-        description: "Advanced skills, ability to train and guide",
-        finitions: "Mat",
+        grade: "Satin finish",
+        level: "Confirmed mastery",
+        description: "Confirmed mastery across real-world situations or more complex work.",
+        finitions: "Validated assignments, autonomy, evaluated contributions",
       },
       {
-        grade: "G7-G9",
-        level: "Master",
-        description: "Leading-edge skills, leadership and innovation",
-        finitions: "LaQUO",
+        grade: "Lacquered finish",
+        level: "Reference mastery",
+        description: "Superior mastery or benchmark contribution under the badge framework.",
+        finitions: "Demanding outcomes, multiple proofs, expert reviews",
       },
     ],
+    taxonomyTitle: "Badge taxonomy and proof statuses",
+    taxonomyNote:
+      "The earlier grid referencing “nine badges” and groups G1–G3, G4–G6 and G7–G9 reflects a historical presentation. Every item in a skill record keeps a distinct status: Declared, Documented, Verified, Evaluated or Certified / attested.",
+    taxonomyFamilies: [
+      "Disciplinary skills (AI, data, cybersecurity, mechanics, management, law, training, maintenance…)",
+      "Cross-cutting skills (leadership, quality, innovation, communication, ethics, mentoring, scientific review)",
+      "Achievements (completed projects, created products, publications, code, prototypes, reused contributions)",
+      "Roles and authorisations (qualified reviewer, team lead, jury member, accredited trainer, mission lead)",
+      "Community engagement (scientific contribution, knowledge transfer, participation in a challenge or course)",
+    ],
     portals: {
-      title: "Dedicated skill portals",
+      title: "The four SOS EXPERT portals",
       intro:
-        "Each portal offers an interface adapted to the specific needs of each professional community.",
+        "An integrated platform with dedicated interfaces tailored to each role in the mature vision.",
       items: [
         {
-          name: "AI Lab Portal",
-          benefit: "Access models, methods and results from AI Model Factory Labs",
+          name: "Public portal",
+          benefit: "Explore the federation, domains of expertise and publicly accessible work.",
           features: [
-            "Interface for searching by method",
-            "Access to qualified results",
-            "Reproducible documentation",
+            "Federation overview, public directory and search",
+            "Accessible achievements, publications, events and FAQ",
+            "Open missions, communities and trust rules",
           ],
         },
         {
-          name: "Data Science Portal",
-          benefit: "Explore datasets, analysis tools and transformation pipelines",
+          name: "Expert workspace",
+          benefit: "Manage your proof portfolio, progression, missions and career path.",
           features: [
-            "FAIR dataset catalog",
-            "Exploration and cleaning tools",
-            "Reproducible pipelines",
+            "Portfolio, proofs, badges, finishes, grades (G1–G9) and steps (1–3)",
+            "Career Intelligence, private calendars, offers, applications and missions",
+            "Teams, mentoring, publications, meetings, contracts and alerts",
           ],
         },
         {
-          name: "Automation Portal",
-          benefit: "Discover, configure and operate automation workflows",
+          name: "Client / requester workspace",
+          benefit: "Formalise a constrained need and mobilise reliable expertise.",
           features: [
-            "Catalog of automatable processes",
-            "Edge execution engines",
-            "Real-time monitoring",
+            "Need specification, mandatory requirements and offer publication",
+            "Sourcing, AHP/TOPSIS ranking and justified comparison",
+            "Team Builder, negotiation, scheduling, contracts, projects and claims",
           ],
         },
         {
-          name: "Research Portal",
-          benefit: "Organize projects, publications, scientific collaborations",
+          name: "Administration / oversight",
+          benefit: "Ensure integrity of frameworks, proofs and dispute procedures.",
           features: [
-            "Research project management",
-            "Bibliography and publications",
-            "Collaboration tools",
+            "Configurable taxonomies, rules, security and identities",
+            "Proofs, peer review, appeals, disputes and fraud signals",
+            "Data quality, AI agents, traceability and service settings",
           ],
         },
       ],
     },
     aiEngines: {
-      title: "AI Engines for evaluation and integration",
-      intro: "Specialized engines transform skills, data and results into actionable value.",
-      methodLabel: "Method",
-      outputLabel: "Output",
+      title: "Intelligent engines, search and team assembly",
+      intro:
+        "A combination of business rules, documented scientific methods and generative assistance under human oversight.",
+      methodLabel: "Role in SOS EXPERT",
+      outputLabel: "Safeguard",
       engines: [
         {
-          name: "Expertise Matching Engine",
-          purpose: "Link needs, skills and projects",
-          method: "Profile analysis, semantic matching, team recommendation",
-          output: "List of relevant experts, skill assessment",
+          name: "Sourcing & Multi-criteria Ranking (AHP / TOPSIS)",
+          purpose: "Filter eligible profiles and rank candidates transparently against weighted criteria.",
+          method:
+            "Automatic eligibility against mandatory constraints; similarity-based search showing explicit gaps when no exact match exists.",
+          output:
+            "Expose assumptions, sensitivity and divergences without silently relaxing mandatory criteria.",
         },
         {
-          name: "Team Composition Engine",
-          purpose: "Form optimal teams according to objectives and constraints",
-          method: "AHP, TOPSIS, constrained optimization",
-          output: "Recomposed teams, resource plans",
+          name: "Team Builder (GNN / BNN / Petri Nets / Optimization)",
+          purpose: "Assemble and compare complementary teams under skill, budget, schedule, availability and risk constraints.",
+          method:
+            "GNNs for complementarities, BNNs for uncertainty, Petri nets for workflows and constrained optimization for feasible team configurations.",
+          output:
+            "High individual scores do not ensure collective effectiveness; final choices stay with the client and team lead.",
         },
         {
-          name: "Certification Engine",
-          purpose: "Evaluate, validate and certify skills",
-          method: "Tests, exercises, peer validation, production audit",
-          output: "Awarded badge, Gx level, quality finish",
+          name: "Classical Negotiation & Nash Equilibrium",
+          purpose: "Support finding feasible agreements under explicit preferences and constraints.",
+          method:
+            "Structured negotiation workflow complemented by equilibrium scenario analysis when utility functions are documented.",
+          output:
+            "No agreement is imposed without consent; a Nash solution is not automatically fair or legally admissible.",
         },
         {
-          name: "AI Solutions Recommender",
-          purpose: "Recommend AI solutions appropriate to needs",
-          method: "Need analysis, catalog matching, impact estimation",
-          output: "Proposed solutions, integration plans",
+          name: "Career Intelligence & Skills Foresight",
+          purpose: "Support an expert's career trajectory and help employers anticipate future skill needs.",
+          method:
+            "Authorised multi-source monitoring, skill-gap analysis and workforce scenario planning (training, mobility, hiring, missions).",
+          output:
+            "Assists without prohibited automation on external platforms and without health-based automated screening.",
+        },
+        {
+          name: "LLM, Agents, RAG & e-Reputation / Anti-plagiarism",
+          purpose: "Assist portfolios, semantic discovery, anomaly detection and dispute review.",
+          method:
+            "Permission-aware semantic indexing, triangular peer review and structured review files.",
+          output:
+            "Produces review signals rather than automatic sanctions; human validation is required for decisions affecting people.",
         },
       ],
     },
     interoperability: {
-      title: "Interoperability with AI Model Factory",
-      intro: "Lab results feed SOS EXPERT, SOS EXPERT needs feed new research questions.",
+      title: "Interoperability and declared MEAN heritage",
+      intro:
+        "SOS EXPERT separates three statuses: TARGET (mature capabilities), DECLARED EXISTING (generic MEAN Stack base reported by the project sponsor, pending module audit) and OPEN (decisions to arbitrate).",
       flows: [
         {
-          from: "AI Model Factory",
-          to: "SOS EXPERT",
-          description: "Qualified models are integrated as evaluation engines",
+          from: "Proof → Recognition → Mobilisation → Mission",
+          to: "Interoperable OXTONIA loop",
+          description:
+            "Each verified achievement enriches badges and grades, enabling the mobilisation of experts and teams whose outcomes create new proofs with oversight and appeal.",
         },
         {
-          from: "SOS EXPERT",
-          to: "AI Model Factory",
-          description: "Field needs become research questions",
+          from: "AI Model Factory ↔ SOS EXPERT",
+          to: "Scientific transfer and field needs",
+          description:
+            "Methods qualified in AI Model Factory can feed SOS EXPERT engines after validation; field needs generate new research questions.",
         },
       ],
     },
   },
   modes: {
-    label: "Three ways to work",
-    title: "Choose your level. Your assumptions stay visible at every step.",
-    tabsLabel: "Ways of working",
+    label: "Three access modes",
+    title: "The same scientific rigour, three ways of working.",
+    tabsLabel: "Interaction modes",
     items: [
       {
         name: "NoCode",
-        lead: "Compose an experiment visually, step by step.",
+        lead: "Experiment with guided workflows without writing code directly.",
         points: [
-          "AI-guided exploration paths",
-          "Visual drag-and-drop interface",
-          "Hypotheses visible in the workspace",
-          "Automatic result validation",
-          "Interactive documentation export",
+          "Facilitates discovery and guided method configuration",
+          "Keeps hypotheses and outcome-shaping parameters visible",
+          "Helps users distinguish scientific families without conflating them",
         ],
       },
       {
         name: "LowCode",
-        lead: "Fine-tune key steps with configurable blocks.",
+        lead: "Customise workflows and tune key parameters.",
         points: [
-          "Modular block-based configuration",
-          "Custom scripts for business logic",
-          "Dashboard comparison of methods",
-          "Performance and metric tracking",
-          "Easy API integration",
+          "Combines assisted interfaces with targeted code interventions",
+          "Supports comparing approaches under consistent experimental conditions",
+          "Preserves project continuity and transformation traceability",
         ],
       },
       {
         name: "Code",
-        lead: "Access the whole pipeline and extend it freely.",
+        lead: "Edit programs directly and extend them where licences permit.",
         points: [
-          "Full control over every parameter",
-          "Extension via SDK and Python modules",
-          "Documented, versioned, reproducible export",
-          "CI/CD integration for deployment",
-          "Advanced debugging with detailed logs",
+          "Provides full access to implementations and parameters subject to rights",
+          "Preserves code, dependencies and execution settings for scientific review",
+          "Produces documented, reusable deliverables without imposing a single path",
         ],
       },
     ],
   },
   trace: {
-    label: "Traceability",
-    title: "Every dataset, every parameter, every result stays traceable and reproducible.",
+    label: "Traceability and reproducibility",
+    title: "Every dataset, every parameter, every result stays linked to its origin.",
     steps: ["Data", "Model", "Result"],
     verified: "Reproducible",
-    fairIntro: "Projects follow the FAIR principles.",
+    fairIntro:
+      "Resource organisation builds on the FAIR principles and the W3C PROV-O provenance model.",
     fair: [
       { letter: "F", word: "Findable" },
       { letter: "A", word: "Accessible" },
@@ -1763,765 +1543,485 @@ const en: Dict = {
     ],
   },
   audience: {
-    label: "Who it’s for",
-    title: "A platform for every way of doing science",
+    label: "For those who create",
+    title: "One ecosystem, many reasons to enter",
     items: [
-      { name: "Students", text: "Understand methods by working with them, assumptions included." },
-      { name: "Researchers", text: "Compare approaches and share reproducible results." },
-      { name: "Engineers", text: "Prototype, evaluate and deploy models fit for the field." },
-      { name: "Organizations", text: "Explore documented, well-understood AI solutions." },
+      {
+        name: "Researchers, doctoral students, faculty",
+        text: "Experiment, collaborate, publish, share and gain recognition for scientific contributions.",
+      },
+      {
+        name: "Engineers and experts",
+        text: "Demonstrate skills, join projects, pass on know-how and build professional reputation.",
+      },
+      {
+        name: "Enterprises and public institutions",
+        text: "Access solutions, identify talent and assemble teams fitted to objectives.",
+      },
+      {
+        name: "Students, retirees, diaspora and innovators",
+        text: "Learn, transmit experience, structure initiatives and bring complementary skills together.",
+      },
     ],
   },
   principles: {
-    label: "Our principles",
+    label: "The four pillars",
     items: [
-      "Humans remain accountable.",
-      "Frugality.",
-      "Respect for intellectual property and recognition of authors.",
+      "Evidence rather than mere declaration.",
+      "Quality rather than sheer feature count.",
+      "Cooperation rather than siloed platforms.",
+      "Recognition of contributions rather than erasing human work.",
     ],
   },
   ecosystem: {
     label: "The OXTONIA Ecosystem",
-    title: "Eight complementary universes for AI innovation",
-    text: "OXTONIA brings together knowledge, skills, technologies and initiatives within a shared ecosystem for creating value. The world doesn't lack ideas, researchers, experts, or tools. What often lacks are bridges: between discovery and application, between a skill and the project that needs it, between entrepreneurial ambition and the resources to realize it.",
+    title: "Eight universes. One movement.",
+    text: "OXTONIA brings together knowledge, skills, technologies and initiatives within a shared ecosystem for creating value. What is often missing are bridges: between a discovery and its application, between a skill and the project that needs it, between an entrepreneurial ambition and the resources to realise it.",
     current: "this platform",
     universities: [
       {
         name: "AI Model Factory",
-        benefit: "Explore, create, compare and make AI methods and models reproducible",
-        key1: "Rigorous scientific experimentation",
-        key2: "Six specialized Labs with traceability",
-        link: "See the six Labs",
+        benefit: "Explore, create, compare and make AI methods and models reproducible.",
+        key1: "Six specialised Scientific AI Labs",
+        key2: "Traceable NoCode, LowCode & Code",
+        link: "Explore AI Model Factory",
       },
       {
         name: "SOS EXPERT / AI Experts Federation",
-        benefit: "Recognize skills, form teams and mobilize expertise on demand",
-        key1: "Meritocratic badges G1-G9 with Mat/Satin/LaQUO finishes",
-        key2: "Open federation for AI, DATA and automation talent",
+        benefit: "Recognise skills, form teams and mobilise expertise on demand.",
+        key1: "Generalist platform; AI/DATA/automation branch (provisional AIFed)",
+        key2: "Badges (Mat, Satin, Lacquered), G1–G9 grades & 3 steps",
         link: "Discover SOS EXPERT",
       },
       {
         name: "AI Solutions Marketplace",
-        benefit: "Provide AI solutions for use or integration",
-        key1: "Catalog of qualified solutions for practical use",
-        key2: "Integration assisted by SOS EXPERT experts",
-        link: "Explore the solutions",
+        benefit: "Provide AI solutions as a service or for integration into organisational systems.",
+        key1: "Online usage (SaaS)",
+        key2: "Custom integration via SOS EXPERT",
+        link: "Explore Marketplace",
       },
       {
         name: "Scientific Research Platform",
-        benefit: "Organize projects, publications, collaborations and scientific productions",
-        key1: "Spaces dedicated to projects, labs, teams",
-        key2: "Valorization of publications and contributions",
-        link: "Join the research",
+        benefit: "Organise projects, publications, collaborations and scientific outputs.",
+        key1: "Dedicated project, lab and team spaces",
+        key2: "Valorisation of publications and contributions",
+        link: "Explore Research Platform",
       },
       {
         name: "AI Education & Training",
-        benefit: "Train, support, transmit knowledge and develop skills",
-        key1: "Guided paths and hands-on workshops",
-        key2: "Training by field experts",
-        link: "Propose a training",
+        benefit: "Train, support, transmit knowledge and build practical skills.",
+        key1: "Guided learning paths and hands-on workshops",
+        key2: "Mentoring by faculty and field experts",
+        link: "Explore Education & Training",
       },
       {
         name: "Green Edge Tiny Engine",
-        benefit: "Bring intelligence to Edge systems and constrained environments",
-        key1: "TinyML on highly constrained devices",
-        key2: "Local execution according to use cases",
-        link: "Discover Edge AI",
+        benefit: "Bring intelligence to Edge systems and constrained computing environments.",
+        key1: "Embedded resources and energy constraints",
+        key2: "Local execution tailored to use cases",
+        link: "Explore Green Edge",
       },
       {
         name: "Smart-UP",
-        benefit: "Support ideas, projects and entrepreneurial initiatives",
-        key1: "Formalizing needs and business models",
-        key2: "Mobilizing experts, mentors, partners",
-        link: "Structure your project",
+        benefit: "Support ideas, projects and entrepreneurial initiatives.",
+        key1: "Value proposition and business model framing",
+        key2: "Mobilising experts, mentors and partners",
+        link: "Explore Smart-UP",
       },
       {
-        name: "AST - Tech Survival Agents",
-        benefit: "Support technology adoption in activities",
-        key1: "Train people to tame new technologies",
-        key2: "Enable continuity of professional practices",
-        link: "Become a Tech Agent",
+        name: "AST — Tech Survival Agents",
+        benefit: "Help people and organisations adopt technologies in their daily work.",
+        key1: "Human accompaniment of technology adoption",
+        key2: "Awareness, diagnostics and workflow continuity",
+        link: "Explore AST",
       },
     ],
   },
   pages: {
+    home: {
+      storiesLabel: "Three stories, one vision",
+      storiesTitle: "Pathways connecting universes without conflating them",
+      storiesIntro:
+        "OXTONIA offers multiple entry points. Each user activates the services needed for their own project, with no mandatory funnel.",
+      stories: [
+        {
+          actor: "I represent an organisation",
+          title: "An organisation wants to integrate AI",
+          text: "It identifies a solution on AI Solutions Marketplace. An SOS EXPERT team helps evaluate integration. AST accompanies end users. AI Education & Training delivers the needed training. New needs can feed back into AI Model Factory or a research collaboration.",
+        },
+        {
+          actor: "I am a researcher",
+          title: "A researcher wants to valorise her work",
+          text: "She runs experiments in AI Model Factory, organises collaborations through Scientific Research Platform, documents her results, and chooses whether to share a contribution, train others or join an SOS EXPERT mission — according to her rights and preferences.",
+        },
+        {
+          actor: "I am leading a project",
+          title: "A project lead wants to accelerate",
+          text: "He structures his idea with Smart-UP, gathers community feedback, mobilises talent via SOS EXPERT, draws on appropriate scientific resources, organises services and can, once a solution matures, choose commercial distribution.",
+        },
+      ],
+      valueLabel: "Our difference",
+      valueTitle: "One ambition, four forms of value",
+      values: [
+        {
+          name: "Scientific",
+          text: "Documented methods, inspectable results, collaborations and learning.",
+        },
+        {
+          name: "Human",
+          text: "Recognised skills, mentoring, talent mobilisation and knowledge transfer.",
+        },
+        {
+          name: "Technological",
+          text: "Integrable solutions, guided workflows, cooperation interfaces and useful AI.",
+        },
+        {
+          name: "Economic & societal",
+          text: "Mission opportunities, entrepreneurship, product creation and adoption support.",
+        },
+      ],
+    },
     aiModelFactory: {
-      metaTitle: "AI Model Factory — Six Specialised Labs | OXTONIA",
+      metaTitle: "AI Model Factory — Six Scientific AI Labs | OXTONIA",
       metaDescription:
-        "Explore, build, compare and make AI methods and models reproducible across the six specialised Labs of OXTONIA AI Model Factory.",
-      label: "AI Model Factory",
-      title: "AI Lab — Six Specialised Labs",
+        "At the scientific core of OXTONIA: six Scientific AI Labs, the Common Intelligence Engine and three access modes (NoCode, LowCode, Code).",
+      label: "Pillar 1 · AI Model Factory",
+      title: "AI science, from the first dataset to the reproducible method",
       intro:
-        "A multi-paradigm model factory to explore, experiment and make your AI research reproducible. Every approach keeps its trace, and every result can be reproduced.",
-      imageAlt: "Diagram of the six specialised OXTONIA Labs",
-      connectedLabel: "Bridges",
-      connectedTitle: "Connected to the OXTONIA Ecosystem",
+        "At the scientific heart of OXTONIA, AI Model Factory brings together six experimental environments covering multiple paradigms: learning, reasoning, language, hybrid methods, optimization and decision.",
+      imageAlt: "Conceptual layout of the six OXTONIA Scientific AI Labs",
+      connectedLabel: "OXTONIA Complementarities",
+      connectedTitle: "Optional bridges that respect contributor rights",
       connectedIntro:
-        "AI Model Factory sits at the heart of the eight interconnected platforms. Qualified models feed SOS EXPERT, the Marketplace, research and Edge.",
-      contactTitle: "Ready to start exploring?",
+        "Research resources can support other pillars subject to qualification and explicit permissions, without imposing a single mandatory path.",
+      contactTitle: "Connect around AI Model Factory",
       contactSubtitle:
-        "Request early access to the six specialised Labs and the Common Intelligence Engine.",
+        "Request early access or share a scientific experimentation need.",
     },
     sosExpert: {
-      metaTitle: "SOS EXPERT — Skill Recognition | OXTONIA",
+      metaTitle: "SOS EXPERT / AI Federation — Expertise Recognition | OXTONIA",
       metaDescription:
-        "SOS EXPERT recognises skills, builds teams and mobilises expertise through meritocratic G1-G9 badges (Mat, Satin, LaQUO).",
-      label: "SOS EXPERT",
-      title: "SOS EXPERT — Skill Recognition",
+        "Generalist platform for recognising, mobilising and valuing expertise (Mat/Satin/Lacquered badges, grades G1–G9, 3 steps).",
+      label: "Pillar 2 · SOS EXPERT",
+      title: "SOS EXPERT: competence becomes a mobilisable force",
       intro:
-        "A meritocratic system for recognising skills, building teams and mobilising AI, DATA and automation expertise.",
-      imageAlt: "SOS EXPERT federation architecture",
-      contactTitle: "Join the SOS EXPERT ecosystem",
+        "A federation open to scientific, technological, industrial and professional talent — with a specialised branch for AI, DATA and automation (provisional name AI Federation / AIFedExpert).",
+      imageAlt: "SOS EXPERT diagram — Proof, Recognition, Mobilisation, Mission",
+      statusesLabel: "Reading rule · V0.1",
+      statusesTitle: "Three statuses not to be confused",
+      statuses: [
+        {
+          code: "TARGET",
+          text: "Mature target experience and capabilities across the four portals and twenty functional domains D01–D20.",
+        },
+        {
+          code: "DECLARED EXISTING",
+          text: "Generic MEAN Stack core and AI models reported by the project sponsor as designed or partially integrated, pending module-by-module audit.",
+        },
+        {
+          code: "OPEN",
+          text: "Method choices, final AI branch naming, progression thresholds, governance and interoperability options to arbitrate.",
+        },
+      ],
+      contactTitle: "Join or mobilise SOS EXPERT",
       contactSubtitle:
-        "Have your skills recognised or mobilise a qualified team for your projects.",
+        "Register your interest as an expert, researcher, organisation or partner.",
     },
     marketplace: {
-      metaTitle: "AI Solutions Marketplace — Qualified AI Solutions | OXTONIA",
+      metaTitle: "AI Solutions Marketplace — Solution Distribution | OXTONIA",
       metaDescription:
-        "Catalog of AI solutions documented under FAIR principles and integrated with certified SOS EXPERT specialists.",
-      label: "Marketplace",
-      title: "AI Solutions Marketplace",
+        "From scientific resources to solutions accessible to organisations: online SaaS usage or custom integration assisted by SOS EXPERT.",
+      label: "Pillar 3 · AI Solutions Marketplace",
+      title: "From scientific resources to solutions accessible to organisations",
       intro:
-        "Share documented, testable and reproducible AI solutions. A catalog of qualified solutions for real-world use, ready for integration by SOS EXPERT specialists.",
-      imageAlt: "OXTONIA AI Solutions Marketplace catalog",
-      catalog: {
-        label: "Catalog",
-        title: "Qualified solutions",
-        intro:
-          "Every solution in the catalog is evaluated, documented following FAIR principles and linked to validated skill badges.",
-        badgeText: "Solution",
-        actionLabel: "Request brief",
-        items: [
-          {
-            title: "AI Anomaly Detector",
-            description: "Behavioural analysis and deviation detection across tabular and text streams.",
-            tags: ["ML", "Tabular", "NLP"],
-            certified: "AI Expert G5",
-          },
-          {
-            title: "Regulatory Assistant",
-            description: "Documented conversational assistant for compliance support and administrative review.",
-            tags: ["LLM", "RAG", "Workflow"],
-            certified: "Compliance Expert G4",
-          },
-          {
-            title: "Logistics Planner",
-            description: "Constrained optimization for supply-chain planning and resource scheduling.",
-            tags: ["Optimization", "Constraints", "Simulation"],
-            certified: "Logistics Expert G3",
-          },
-        ],
-      },
-      integration: {
-        label: "Integration",
-        title: "Expert-assisted integration",
-        intro:
-          "Every solution can be integrated into your environment by certified SOS EXPERT specialists to ensure technical fit and domain alignment.",
-        steps: [
-          {
-            title: "Needs audit",
-            text: "Identify functional goals and technical constraints.",
-          },
-          {
-            title: "Catalog matching",
-            text: "Select the solution or combination suited to your context.",
-          },
-          {
-            title: "Expert validation",
-            text: "Engage a certified specialist for integration and testing.",
-          },
-          {
-            title: "Traceable deployment",
-            text: "Move to production with complete, reproducible documentation.",
-          },
-        ],
-        providerTitle: "For solution providers",
-        providerText:
-          "Publish your solution in the OXTONIA catalog and reach a community of qualified experts and organisations.",
-        providerCta: "Submit a solution",
-      },
-      quality: {
-        label: "Quality",
-        title: "Quality and sovereignty commitments",
-        cards: [
-          {
-            title: "FAIR documentation",
-            text: "Each solution includes complete, traceable and reproducible documentation.",
-          },
-          {
-            title: "Reproducible evaluation",
-            text: "Evaluation protocols and reference datasets documenting known limits.",
-          },
-          {
-            title: "SOS EXPERT certification",
-            text: "Integrators are assessed through a transparent meritocratic badge system.",
-          },
-        ],
-        sovereigntyTitle: "Digital sovereignty",
-        sovereigntyItems: [
-          "Data remains under your control",
-          "Modular architecture with no forced lock-in",
-          "Full execution logging and auditability",
-          "Transparent documentation of assumptions",
-        ],
-      },
-      contactTitle: "Ready to integrate or publish?",
-      contactSubtitle: "Write to us to access the catalog or submit a qualified solution.",
+        "The OXTONIA marketplace is the place to discover, distribute and valorise intelligent solutions: applications, domain tools, services and components qualified for their intended use.",
+      imageAlt: "OXTONIA AI Solutions Marketplace",
+      modesLabel: "Delivery modes",
+      modesTitle: "Two ways to adopt a solution",
+      modes: [
+        {
+          title: "Online usage · SaaS",
+          text: "Access an AI product or service in a managed environment under the offered delivery model.",
+        },
+        {
+          title: "Custom integration",
+          text: "Identify a solution and mobilise SOS EXPERT specialists for configuration, integration, training and support.",
+        },
+      ],
+      bridgeLabel: "Connecting research to practice",
+      bridgeTitle: "Chosen continuity, never automatic",
+      bridgeIntro:
+        "AI Model Factory helps design and qualify methods. AI Solutions Marketplace organises distribution for real-world uses. SOS EXPERT mobilises competent people when deployment requires expertise and human intervention.",
+      bridgeCards: [
+        {
+          title: "Science vs. product distinction",
+          text: "A scientific component may contribute to a solution without being a full product. A journal publication does not automatically become a commercial offering.",
+        },
+        {
+          title: "Required verifications",
+          text: "Turning a method or prototype into an operational application requires verifying quality, security, rights and support conditions.",
+        },
+        {
+          title: "Sovereignty and licensing",
+          text: "Depositing a resource in a scientific workspace does not grant a blanket right to sell it: licences, IP ownership and permissions remain explicit.",
+        },
+      ],
+      diffQuote:
+        "Our difference: pairing the quality of intelligent resources with the human capacity to adopt and sustain them.",
+      contactTitle: "Discuss Marketplace access",
+      contactSubtitle:
+        "Share your integration needs or your interest in distributing qualified solutions.",
     },
     research: {
-      metaTitle: "Research Platform — Scientific Platform | OXTONIA",
+      metaTitle: "Scientific Research Platform — Research & Publications | OXTONIA",
       metaDescription:
-        "Organise projects, publications and scientific collaborations in an environment built for researchers and laboratories.",
-      label: "Research",
-      title: "Scientific Research Platform",
+        "Project structuring, research team building, publications, academic collaborations and industry partnerships.",
+      label: "Pillar 4 · Scientific Research Platform",
+      title: "Giving knowledge a space to advance",
       intro:
-        "Organise your projects, publications and scientific collaborations in an environment built for researchers and laboratories.",
-      imageAlt: "OXTONIA collaborative research cycle",
-      projects: {
-        label: "Projects",
-        title: "Scientific project management",
-        intro:
-          "Every project follows the scientific lifecycle: design, execution, analysis and publication. All data and methods are documented under FAIR principles.",
-        items: [
-          {
-            title: "Epidemiological Forecasting Project",
-            status: "Active",
-            description: "Spatio-temporal modelling for anticipating public health dynamics.",
-          },
-          {
-            title: "Multilingual Sentiment Analysis",
-            status: "In progress",
-            description: "Cross-lingual evaluation across fifteen documented languages.",
-          },
-          {
-            title: "Carbon-Energy Optimization",
-            status: "Planned",
-            description: "Multi-objective optimization for lowering industrial energy footprints.",
-          },
-        ],
-        lifecycleTitle: "Project lifecycle",
-        lifecycle: [
-          { stage: "Design", detail: "Explicit hypotheses and experimental protocol" },
-          { stage: "Execution", detail: "Documented data collection and experimentation" },
-          { stage: "Analysis", detail: "Comparative results, uncertainty and validation" },
-          { stage: "Publication", detail: "Artifact sharing and reproducibility" },
-        ],
-      },
-      publications: {
-        label: "Publications",
-        title: "Papers and preprints",
-        items: [
-          {
-            title: "Towards Multimodal Language Models",
-            authors: "M. Dupont, A. Martin, et al.",
-            venue: "Multimodal Workshop, 2025",
-            status: "Published",
-          },
-          {
-            title: "FAIR Data Practices in AI Research",
-            authors: "L. Chen, S. Kumar, et al.",
-            venue: "FAIR Practices Workshop, 2025",
-            status: "Accepted",
-          },
-          {
-            title: "Reproducible ML Pipelines",
-            authors: "T. Schneider, OXTONIA Team",
-            venue: "Technical Report, 2025",
-            status: "Preprint",
-          },
-          {
-            title: "Constraint-Based Reasoning for LLMs",
-            authors: "P. Dubois, K. Li",
-            venue: "Hybrid Reasoning Symposium, 2026",
-            status: "Under review",
-          },
-          {
-            title: "Edge vs Cloud: Energy-Accuracy Trade-offs",
-            authors: "S. Rossi, M. Tanaka",
-            venue: "Frugal AI Workshop, 2026",
-            status: "Submitted",
-          },
-        ],
-      },
-      collaboration: {
-        label: "Collaboration",
-        title: "Collaborations and partnerships",
-        intro:
-          "OXTONIA fosters international and interdisciplinary collaboration between laboratories, independent researchers and R&D teams.",
-        typesLabel: "Collaboration formats",
-        types: [
-          {
-            title: "Research teams",
-            text: "Cross-university groups and shared experimental protocols",
-          },
-          {
-            title: "International exchanges",
-            text: "Scientific visits and joint supervision across communities",
-          },
-          {
-            title: "Academic-industry",
-            text: "Methodological transfer and measured field use cases",
-          },
-          {
-            title: "Open science",
-            text: "Seminars, benchmark suites and reproducible notebooks",
-          },
-        ],
-        ctaTitle: "Become a collaborator",
-        ctaText:
-          "Join our open research network backed by traceable infrastructure and clear attribution.",
-        ctaButton: "Propose a collaboration",
-      },
-      contactTitle: "Ready to collaborate?",
-      contactSubtitle: "Tell us about your laboratory or research topic.",
+        "This universe supports scientific activity: project structuring, research team building, publications and intellectual outputs, collaborations, academic events and organisational partnerships.",
+      imageAlt: "OXTONIA Scientific Research Platform",
+      pillarsLabel: "Envisaged capabilities",
+      pillarsTitle: "Supporting scientific production while respecting authorship",
+      pillarsIntro:
+        "It brings researchers, institutions and industry partners together while preserving attribution (CRediT taxonomy), provenance (W3C PROV-O) and distribution terms.",
+      pillars: [
+        {
+          title: "Dedicated research spaces",
+          text: "Spaces devoted to research projects, laboratories, teams and outputs.",
+        },
+        {
+          title: "Contribution valorisation",
+          text: "Highlighting publications, creations and scientific contributions without conflating authorship with legal ownership.",
+        },
+        {
+          title: "Collaborations and funding",
+          text: "Organising collaborations, peer review, calls for projects and relevant funding opportunities.",
+        },
+      ],
+      caveat:
+        "Document-assistance tools never replace peer review or the decisions of editorial and scientific leads.",
+      heritageLabel: "Illustrated scientific heritage (Annex C)",
+      heritageTitle: "Example attributable publications cited in the monograph",
+      heritageIntro:
+        "These four works associated with Prof. Abdellah Azmani's team illustrate methodological directions studied. Their inclusion does not mean a corresponding implementation is integrated or commercialised on the platform.",
+      publications: [
+        {
+          ref: "[16]",
+          title:
+            "Specification-Driven Synthetic Tabular Data Generation for System Validation and Management Decision Support",
+          authors: "Boukhryss, M. S., Lechhab Ouadrassi, N., Azmani, A., & Jebari Hassani, K.",
+          venue: "Journal of System and Management Sciences, 16(1), 37–55 (2026)",
+          scope: "Specification- and constraint-driven synthetic tabular data generation (Data Lab).",
+        },
+        {
+          ref: "[35]",
+          title:
+            "Symbiotic Combination of a Bayesian Network and Fuzzy Logic to Quantify the QoS in a VANET: Application in Logistic 4.0",
+          authors: "Khalfaoui, H., Azmani, A., Farchane, A., & Safi, S.",
+          venue: "Computers, 12(2), Article 40 (2023)",
+          scope: "Explicit combination of Bayesian network and fuzzy logic for QoS under uncertainty.",
+        },
+        {
+          ref: "[36]",
+          title:
+            "Using a Fuzzy-Bayesian Approach for Predictive Analysis of Delivery Delay Risk",
+          authors: "El Bouhadi, O., Azmani, M., Azmani, A., & Atik el ftouh, M.",
+          venue: "IJACSA, 13(7) (2022)",
+          scope: "Predictive analysis of delivery delay risks and scenario interpretation.",
+        },
+        {
+          ref: "[57]",
+          title:
+            "The Using Bayesian Networks and Fuzzy Logic to Predict Warehouse Planning Disruption Risks",
+          authors: "Kerouich, A., Azmani, A., & Azmani, M.",
+          venue: "ITEGAM-JETIA, 11(53), 112–121 (2025)",
+          scope: "Linking operational risk factors with fuzzy-Bayesian reasoning.",
+        },
+      ],
+      contactTitle: "Propose a research collaboration",
+      contactSubtitle:
+        "Write to us to explore a scientific partnership, publication or joint project.",
     },
     education: {
-      metaTitle: "AI Education & Training — AI Training | OXTONIA",
+      metaTitle: "AI Education & Training — Knowledge & Skills | OXTONIA",
       metaDescription:
-        "Guided learning paths, hands-on workshops and mentoring by field experts to master AI rigorously.",
-      label: "Education",
-      title: "AI Education & Training",
+        "Turning knowledge into learning paths and concrete skills: guided tracks, hands-on workshops, mentoring and bridges.",
+      label: "Pillar 5 · AI Education & Training",
+      title: "Turning knowledge into learning paths and concrete skills",
       intro:
-        "Train, support and share knowledge with courses led by field experts, hands-on workshops and guided paths.",
-      imageAlt: "OXTONIA AI Education & Training paths",
-      programs: {
-        label: "Programs",
-        title: "Training programs",
-        actionLabel: "Request syllabus",
-        badgePrefix: "Badge",
-        items: [
-          {
-            title: "Applied AI Foundations",
-            level: "Level 1-2",
-            duration: "12 weeks",
-            description: "Master core AI principles through hands-on projects and explicit assumptions.",
-            badge: "G2",
-          },
-          {
-            title: "Advanced Machine Learning Practice",
-            level: "Level 3-4",
-            duration: "8 weeks",
-            description: "Model comparison, rigorous evaluation and reproducibility.",
-            badge: "G4",
-          },
-          {
-            title: "Edge AI Engineering",
-            level: "Level 5",
-            duration: "6 weeks",
-            description: "Deployment on constrained devices, TinyML and energy measurement.",
-            badge: "G5",
-          },
-        ],
-        certTitle: "Qualifying paths",
-        certText:
-          "Each track prepares learners for peer review and SOS EXPERT badge certification.",
-        certDetails: [
-          { term: "Pedagogy", def: "Problem-based learning, concrete projects, mentoring" },
-          { term: "Methods", def: "Hands-on workshops, code reviews, peer validation" },
-          { term: "Format", def: "Online and in-person with tailored follow-up" },
-        ],
-      },
-      methods: {
-        label: "Methods",
-        title: "Active learning approach",
-        intro:
-          "Our teaching model centres on problem-solving. Every module pairs theory with practical workshops and peer review.",
-        workshopsTitle: "Core workshops",
-        workshops: [
-          {
-            title: "Data exploration",
-            duration: "2h",
-            description: "Diagnostics, FAIR documentation and exploratory analysis.",
-          },
-          {
-            title: "Modelling",
-            duration: "3h",
-            description: "Experiment design, cross-validation and metric comparison.",
-          },
-          {
-            title: "Deployment",
-            duration: "2.5h",
-            description: "Packaging, reproducibility and production monitoring.",
-          },
-          {
-            title: "Ethics & Accountability",
-            duration: "1.5h",
-            description: "Bias, fairness, privacy and decision traceability.",
-          },
-        ],
-        testimonialsTitle: "Learner feedback",
-        testimonials: [
-          {
-            quote:
-              "The workshops taught me not just how to train a model, but how to justify every assumption.",
-            author: "Marie — ML Engineer",
-          },
-          {
-            quote:
-              "The Edge module helped me measure latency and power draw directly on constrained hardware.",
-            author: "Jean — Robotics Researcher",
-          },
-        ],
-      },
-      experts: {
-        label: "Instructors",
-        title: "SOS EXPERT reference instructors",
-        intro:
-          "Learn alongside practitioners and researchers recognised for their work, or propose your own track.",
-        items: [
-          {
-            name: "Dr. Amélie Martin",
-            specialization: "Machine Learning",
-            certifications: "G3, G5",
-            rating: "4.9 / 5",
-          },
-          {
-            name: "Prof. Karim Ben Ali",
-            specialization: "Optimization & Operations Research",
-            certifications: "G4",
-            rating: "4.8 / 5",
-          },
-          {
-            name: "Sara Kim",
-            specialization: "AI Ethics & Regulation",
-            certifications: "G5",
-            rating: "5.0 / 5",
-          },
-        ],
-      },
-      contactTitle: "Ready to start your training?",
-      contactSubtitle: "Let us know which track interests you or propose a workshop.",
+        "Students, educators, professionals and organisations find courses, workshops, resources, guidance and mentoring tailored to their objectives.",
+      imageAlt: "OXTONIA AI Education & Training",
+      offerLabel: "Envisaged offerings",
+      offerTitle: "Where research meets teaching",
+      offerItems: [
+        {
+          title: "Guided paths and practical workshops",
+          text: "Guided learning tracks and hands-on workshops drawing on the six Scientific AI Labs where authorised and appropriate.",
+        },
+        {
+          title: "Training and field mentoring",
+          text: "Courses and mentoring led by teachers, researchers and experienced field practitioners.",
+        },
+        {
+          title: "Governed assessments and credentials",
+          text: "Assessments and certificates issued under rules defined by competent institutions and bodies.",
+        },
+        {
+          title: "Bridges to projects",
+          text: "Optional pathways toward real projects, outputs and expert communities, with no single mandatory route.",
+        },
+      ],
+      principlesLabel: "Pedagogical principles (Monograph)",
+      principlesTitle: "Understanding assumptions rather than passive automation",
+      principles: [
+        {
+          title: "For students and learners",
+          text: "The environment avoids presenting automated algorithm execution as mastery of scientific inquiry: learning requires understanding the question, data, assumptions and limits.",
+        },
+        {
+          title: "For faculty and institutions",
+          text: "Resources can support coursework and labs (such as comparing prediction, inference, decision and optimization) without replacing degree curricula or institutional accreditation.",
+        },
+      ],
+      quote:
+        "Knowledge does not diminish when shared: when research meets teaching, discovery becomes a resource; when experience meets mentoring, know-how becomes a transmissible legacy.",
+      contactTitle: "Connect around AI Education & Training",
+      contactSubtitle:
+        "Reach out as a student, educator, institution or practitioner.",
     },
     edge: {
-      metaTitle: "Green Edge Tiny Engine — Frugal & Edge AI | OXTONIA",
+      metaTitle: "Green Edge Tiny Engine — Edge & Constrained Computing | OXTONIA",
       metaDescription:
-        "Bring intelligence to Edge systems and constrained environments with TinyML and measured local execution.",
-      label: "Green Edge",
-      title: "Green Edge Tiny Engine",
+        "Bring intelligence to Edge systems and constrained computing environments: embedded resources, energy limits and local execution.",
+      label: "Pillar 6 · Green Edge Tiny Engine",
+      title: "Bringing intelligence closer to field needs and hardware constraints",
       intro:
-        "Bring intelligence to Edge systems and constrained environments with TinyML. Local execution tailored to each use case, measuring accuracy, latency and energy together.",
-      imageAlt: "Green Edge Tiny Engine hardware architecture",
-      capabilities: {
-        label: "Capabilities",
-        title: "Technical capabilities",
-        intro:
-          "Green Edge Tiny Engine adapts and evaluates models for resource-constrained devices on real target hardware.",
-        sublabel: "Adaptation techniques",
-        items: [
-          {
-            title: "Pruning & Quantisation",
-            description: "Measured memory footprint reduction with before-and-after comparison.",
-          },
-          {
-            title: "Distillation",
-            description: "Knowledge transfer into compact models built for fast Edge execution.",
-          },
-          {
-            title: "Multi-target execution",
-            description: "Verifiable interfaces for Raspberry Pi, Jetson Nano and ESP32 microcontrollers.",
-          },
-          {
-            title: "Hardware profiling",
-            description: "Model selection and validation under strict latency and power budgets.",
-          },
-        ],
-        specsTitle: "Target specifications",
-        specs: [
-          { term: "Processors", def: "ARM Cortex-M, RISC-V, low-power x86" },
-          { term: "Memory", def: "From 64 KB to 8 GB RAM" },
-          { term: "Power", def: "Suited to battery and solar-powered systems" },
-          { term: "Updates", def: "Signed, verifiable OTA deployment" },
-        ],
-      },
-      useCases: {
-        label: "Use cases",
-        title: "Edge use cases",
-        items: [
-          {
-            title: "IoT monitoring",
-            description: "Local anomaly detection on sensor streams or embedded cameras.",
-            metrics: "Goal: low latency, local processing",
-          },
-          {
-            title: "Precision agriculture",
-            description: "On-device image and soil moisture analysis directly in the field.",
-            metrics: "Energy autonomy in remote plots",
-          },
-          {
-            title: "Wearable health devices",
-            description: "Continuous vital-signal monitoring without constant cloud round-trips.",
-            metrics: "Personal data privacy",
-          },
-          {
-            title: "Constrained mobility",
-            description: "Local obstacle perception where connectivity is intermittent.",
-            metrics: "Offline operation",
-          },
-          {
-            title: "Industry",
-            description: "Vibration analysis for predictive equipment maintenance.",
-            metrics: "Local filtering before raising alerts",
-          },
-          {
-            title: "Renewable energy",
-            description: "Short-horizon local estimation of solar and wind output.",
-            metrics: "Coupled with local sensors",
-          },
-        ],
-      },
-      performance: {
-        label: "Measurement",
-        title: "Measurement & Deployment",
-        intro:
-          "Frugality is verified on the target hardware: accuracy, latency, memory and energy are measured together rather than assumed.",
-        metricsTitle: "Tracked indicators",
-        metrics: [
-          { metric: "Post-compression accuracy", value: "Evaluated", detail: "Compared against the baseline model" },
-          { metric: "Energy draw", value: "Measured", detail: "In mW / mJ per inference on target" },
-          { metric: "Inference latency", value: "Local", detail: "No network round-trip required" },
-          { metric: "Memory footprint", value: "Bounded", detail: "Fitted to available RAM and flash" },
-        ],
-        runtimesTitle: "Target runtimes",
-        runtimes: ["MicroPython", "TF Lite Micro", "ONNX Runtime", "Embedded Rust"],
-        deployTitle: "Qualification pipeline",
-        deployText: "Stepwise qualification before field operation.",
-        deploySteps: [
-          "Model preparation and compression",
-          "Embedded firmware build",
-          "Target hardware testbench",
-          "Signed deployment and monitoring",
-        ],
-      },
-      contactTitle: "Ready to deploy on the Edge?",
-      contactSubtitle: "Describe your hardware constraints and target use case.",
+        "Green Edge Tiny Engine focuses on Edge environments and constrained computing devices: embedded resources, power constraints, hardware compatibility and local execution tailored to each use case.",
+      imageAlt: "OXTONIA Green Edge Tiny Engine",
+      relationLabel: "Link with Lab 6",
+      relationTitle: "Complementarity between scientific methods and Edge hardware",
+      relationIntro:
+        "This pillar complements the Deployment & Frugal AI Lab in AI Model Factory while retaining its own hardware and deployment focus.",
+      relationCards: [
+        {
+          title: "Deployment & Frugal AI Lab (Pillar 1)",
+          text: "Develops and evaluates scientific adaptation, compression (pruning, quantisation, distillation) and frugality methods, including non-neural approaches.",
+        },
+        {
+          title: "Green Edge Tiny Engine (Pillar 6)",
+          text: "Addresses physical devices, peripheral execution environments and practical deployment needs at the Edge.",
+        },
+      ],
+      rigorLabel: "Measurement discipline (Monograph Ch. II.6)",
+      rigorTitle: "Measure rather than label upfront",
+      rigorItems: [
+        {
+          title: "TinyML vs. broader Edge AI",
+          text: "TinyML targets severely constrained devices (such as certain microcontrollers), distinct from broader Edge AI which may rely on relatively capable processors and accelerators.",
+        },
+        {
+          title: "Joint target-hardware measurement",
+          text: "Evaluation jointly measures accuracy, latency, memory, stability and energy draw on target hardware, comparing before and after adaptation.",
+        },
+        {
+          title: "Exportable artefact vs. qualified component",
+          text: "A technically exportable model is not a qualified operational component until validated under load on the target device.",
+        },
+        {
+          title: "Public scope",
+          text: "Internal experimental setups, unpublished test results and proprietary hardware design choices are not disclosed in public documentation.",
+        },
+      ],
+      contactTitle: "Discuss Green Edge Tiny Engine",
+      contactSubtitle:
+        "Share your embedded environment constraints or Edge deployment goals.",
     },
     smartUp: {
-      metaTitle: "Smart-UP — Entrepreneurial Support | OXTONIA",
+      metaTitle: "Smart-UP — Ideas, Projects & Entrepreneurship | OXTONIA",
       metaDescription:
-        "Support ideas, projects and entrepreneurial initiatives with needs formalisation, business models and expert mobilisation.",
-      label: "Smart-UP",
-      title: "Smart-UP — Venture Support",
+        "Turn intuition into a structured project: clarifying needs, value proposition, skills, business model and mobilising mentors.",
+      label: "Pillar 7 · Smart-UP",
+      title: "From intuition to a structured venture",
       intro:
-        "Support your ideas and entrepreneurial initiatives with needs formalisation, business models and access to experts, mentors and partners.",
-      imageAlt: "OXTONIA Smart-UP entrepreneurial journey",
-      process: {
-        label: "Process",
-        title: "Our method",
-        intro:
-          "A structured path to turn an early idea into a documented, technically sound and viable venture.",
-        steps: [
-          {
-            title: "Explore",
-            text: "Identify the real problem, validate the need and map the ecosystem.",
-          },
-          {
-            title: "Design",
-            text: "Build a traceable prototype and define the business model.",
-          },
-          {
-            title: "Validate",
-            text: "Test assumptions with users, domain experts and mentors.",
-          },
-          {
-            title: "Launch",
-            text: "Structure deployment and mobilise the right partners.",
-          },
-        ],
-        teamTitle: "Multidisciplinary support",
-        team: [
-          { name: "Julien Moreau", role: "AI Product Mentor", expertise: "Early-stage ventures" },
-          { name: "Fatima Zahra", role: "Strategy Advisor", expertise: "Business models" },
-          { name: "Thomas Klein", role: "R&D Engineer", expertise: "Prototyping & architecture" },
-        ],
-      },
-      stories: {
-        label: "Trajectories",
-        title: "Example supported initiatives",
-        items: [
-          {
-            title: "Offline clinical triage",
-            description:
-              "Prototype guidance tool combining portable sensors with compact models running locally.",
-            status: "Field prototype",
-            team: "Multidisciplinary team",
-          },
-          {
-            title: "Agricultural water tracking",
-            description:
-              "Irrigation forecasting combining imagery and local sensors to reduce water usage.",
-            status: "Regional pilot",
-            team: "Agronomic co-design",
-          },
-        ],
-        pillarsTitle: "What Smart-UP brings together",
-        pillars: [
-          { label: "Framing", value: "Needs & value" },
-          { label: "Prototyping", value: "Lab access" },
-          { label: "Expertise", value: "SOS EXPERT network" },
-          { label: "Rollout", value: "Marketplace bridge" },
-        ],
-      },
-      support: {
-        label: "Support",
-        title: "Support space",
-        intro:
-          "Work with mentors, researchers and practitioners to test your assumptions and structure your venture.",
-        channelsTitle: "Dedicated channels",
-        channels: [
-          {
-            title: "Founder workshops",
-            text: "Technical feedback and architecture reviews.",
-          },
-          {
-            title: "Mentor committees",
-            text: "Regular sessions with domain and scientific specialists.",
-          },
-          {
-            title: "Methodology clinics",
-            text: "Guidance on model selection, ethics and legal framing.",
-          },
-        ],
-        benefitsTitle: "Program benefits",
-        benefits: [
-          "Access to educational and methodological resources",
-          "Matching with qualified SOS EXPERT specialists",
-          "Preparation for listing on the OXTONIA Marketplace",
-          "Traceable experimentation inside the Labs",
-        ],
-      },
-      contactTitle: "Ready to structure your project?",
-      contactSubtitle: "Share your idea and the expertise you are looking for.",
+        "Smart-UP supports idea holders and teams who want to turn an intuition into a structured project: clarifying the need, formalising the value proposition, organising skills and preparing creation and growth stages.",
+      imageAlt: "OXTONIA Smart-UP",
+      capabilitiesLabel: "Envisaged capabilities",
+      capabilitiesTitle: "Structuring initiatives without imposing a rigid path",
+      capabilities: [
+        {
+          title: "Idea box and calls for contribution",
+          text: "Capture ideas, foster collaborative projects and gather constructive community feedback.",
+        },
+        {
+          title: "Assisted business model & hypothesis review",
+          text: "Assisted business model and business plan tools distinguishing scientific, usage and economic value while testing assumptions.",
+        },
+        {
+          title: "Expert and mentor mobilisation",
+          text: "Identify complementary talent, mentors and partners through SOS EXPERT according to project needs.",
+        },
+        {
+          title: "Funding & partnership orientation",
+          text: "Guidance toward relevant funding schemes and collaborations under applicable rules.",
+        },
+      ],
+      networkLabel: "Possible synergies",
+      networkTitle: "Innovation in motion across OXTONIA",
+      networkText:
+        "A project lead can structure an idea with Smart-UP, study scientific feasibility in AI Model Factory, assemble talent via SOS EXPERT and later, once a solution matures, choose distribution via AI Solutions Marketplace.",
+      caveat:
+        "Using AI Model Factory to examine the scientific feasibility of an idea does not, by itself, establish the commercial viability of a business.",
+      contactTitle: "Share your project with Smart-UP",
+      contactSubtitle:
+        "Tell us about your initiative, support needs or interest in contributing as a mentor.",
     },
     ast: {
       metaTitle: "AST — Tech Survival Agents | OXTONIA",
       metaDescription:
-        "Support technology adoption in professional activities to preserve continuity and human autonomy.",
-      label: "AST",
+        "Human accompaniment for technology adoption: raising awareness, diagnosing needs, training users and sustaining daily practices.",
+      label: "Pillar 8 · AST",
       title: "AST — Tech Survival Agents",
       intro:
-        "Support technology adoption in professional activities. Help people tame new tools and sustain continuity in their daily work.",
-      imageAlt: "OXTONIA AST — Tech Survival Agents support",
-      mission: {
-        label: "Mission",
-        title: "Our mission",
-        intro:
-          "AST supports individuals and organisations in adopting digital and AI tools thoughtfully and responsibly in today’s fast-changing landscape.",
-        approachLabel: "Our approach",
-        items: [
-          {
-            title: "Practice first",
-            text: "We train through hands-on experience anchored in real workflows and concrete situations.",
-          },
-          {
-            title: "Professional continuity",
-            text: "We help people preserve and evolve their craft as tools transform.",
-          },
-          {
-            title: "Responsible adoption",
-            text: "We assess real-world impact and provide clear guidance on tool boundaries.",
-          },
-          {
-            title: "Peer community",
-            text: "Support relies on a community of peers and field practitioners.",
-          },
-        ],
-        valuesTitle: "Core values",
-        values: [
-          "Practical command of digital tools",
-          "Transparency about technology choices",
-          "Awareness of AI and data ethics",
-          "Respect for human autonomy",
-        ],
-      },
-      training: {
-        label: "Workshops",
-        title: "Training & support",
-        actionLabel: "Learn more",
-        items: [
-          {
-            title: "Discovering AI",
-            duration: "1 day",
-            level: "All audiences",
-            description: "Understand fundamentals, practical uses and limits of AI systems.",
-          },
-          {
-            title: "Daily digital tools",
-            duration: "2 days",
-            level: "Professionals",
-            description: "Hands-on mastery of digital assistants and output verification.",
-          },
-          {
-            title: "Responsible AI",
-            duration: "3 days",
-            level: "Managers",
-            description: "Governance, bias, ethics and human support across teams.",
-          },
-          {
-            title: "Edge systems & autonomy",
-            duration: "4 days",
-            level: "Technicians",
-            description: "Understanding local deployments, frugality and maintenance.",
-          },
-          {
-            title: "Using generative models",
-            duration: "2 days",
-            level: "Creative roles",
-            description: "Usage boundaries, copyright, attribution and critical review.",
-          },
-          {
-            title: "Data literacy for everyone",
-            duration: "5 days",
-            level: "Analysts",
-            description: "Reading, documenting and verifying data and metrics every day.",
-          },
-        ],
-      },
-      support: {
-        label: "Support",
-        title: "Continuous support",
-        intro:
-          "Support does not stop when a workshop ends. Tech Survival Agents remain available to help anchor new practices.",
-        servicesTitle: "Support services",
-        services: [
-          {
-            title: "Local relays",
-            description: "Personalised guidance when adopting a new tool in daily work.",
-          },
-          {
-            title: "Usage diagnostics",
-            description: "Reviewing existing workflows and identifying friction points.",
-          },
-          {
-            title: "Collaborative sessions",
-            description: "Pair-working sessions to resolve day-to-day blockers.",
-          },
-          {
-            title: "Peer feedback groups",
-            description: "Sharing tips, good practices and vigilance across practitioners.",
-          },
-        ],
-        testimonialsTitle: "Field feedback",
-        testimonials: [
-          {
-            quote:
-              "AST support helped me regain confidence with my digital tools instead of feeling overwhelmed by change.",
-            author: "Sophie — Administrative Lead",
-          },
-          {
-            quote:
-              "Clarifying what AI can do—and what it should never decide alone—reassured our whole team.",
-            author: "Pierre — Digital Lead",
-          },
-        ],
-      },
-      contactTitle: "Ready for your technology transition?",
-      contactSubtitle: "Contact us to become a Tech Agent or organise team support.",
+        "A technological transformation succeeds when people understand what a tool brings, know how to use it, adapt it to their constraints and remain in control. AST puts human accompaniment at the centre of that transition.",
+      imageAlt: "OXTONIA AST — Tech Survival Agents",
+      identityNoteTitle: "AST means people",
+      identityNoteText:
+        "This human accompaniment program must not be confused with software AI agents studied in the NLP & LLM Lab. AI agents can assist AST professionals, without replacing them.",
+      activitiesLabel: "Close to real workflows",
+      activitiesTitle: "Four field accompaniment missions",
+      activities: [
+        {
+          title: "Raise awareness and explain",
+          text: "Explain clearly both the real possibilities and the limits of emerging technologies.",
+        },
+        {
+          title: "Diagnose concrete needs",
+          text: "Help small and large organisations identify relevant uses grounded in their actual activities.",
+        },
+        {
+          title: "Support adoption and continuity",
+          text: "Guide initial steps, user training and controlled evolution of professional practices.",
+        },
+        {
+          title: "Connect with suitable expertise",
+          text: "Direct teams toward SOS EXPERT specialists or complementary solutions when justified.",
+        },
+      ],
+      complementarityLabel: "OXTONIA complementarity",
+      complementarityTitle: "Empowering people to act",
+      complementarityText:
+        "AST, AI Education & Training and SOS EXPERT share one goal at complementary levels: initiation, learning, expertise and field support. Program participation does not automatically guarantee employment or paid assignments.",
+      contactTitle: "Connect around AST",
+      contactSubtitle:
+        "Contact us to learn more about human technology-adoption support or the AST program.",
     },
   },
   cta: {
     label: "Early access",
-    title: "A community that shares and creates, respecting every contribution.",
-    subtitle: "Request early access. We will write to you when the first access opens.",
+    title: "Ideas go further when they meet the right people.",
+    subtitle:
+      "Discover the skills, tools and communities able to grow your projects. Request early access.",
     name: "Name",
     namePh: "Your name",
     email: "Email",
@@ -2529,10 +2029,10 @@ const en: Dict = {
     profile: "Profile",
     profilePh: "Select your profile",
     profiles: {
-      student: "Student",
-      researcher: "Researcher",
-      engineer: "Engineer",
-      organization: "Organization",
+      student: "Student / Doctoral candidate",
+      researcher: "Researcher / Faculty",
+      engineer: "Engineer / Expert",
+      organization: "Enterprise / Organisation",
     },
     message: "Message",
     messagePh: "Tell us about your project or expectations (optional)",
@@ -2548,12 +2048,12 @@ const en: Dict = {
   },
   footer: {
     tagline: "Where Minds Create Value",
-    platformsTitle: "Ecosystem platforms",
-    legalTitle: "Legal notice",
+    platformsTitle: "The eight universes",
+    legalTitle: "Status and notice",
     legalText:
-      "OXTONIA — Scientific and technological initiative dedicated to traceability, reproducibility and sovereignty in artificial intelligence.",
+      "Vision of the mature ecosystem and reference scientific framework (November 2026) — distinct from a verified inventory of production services.",
     rights: "© 2026 OXTONIA",
-    status: "Provisional version, November 2026",
+    status: "Working edition, November 2026",
     vision: "Vision of the mature ecosystem. Some services are in preparation.",
   },
 };

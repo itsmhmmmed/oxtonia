@@ -18,7 +18,7 @@ export function Hero() {
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button asChild variant="primary" size="xl">
-              <a href="#contact">{t.hero.primary}</a>
+              <a href="#ecosystem">{t.hero.primary}</a>
             </Button>
             <Button asChild variant="quiet" size="xl">
               <a href="#video">{t.hero.secondary}</a>

@@ -403,31 +403,68 @@ export function Ecosystem() {
   );
 }
 
-/* SOS EXPERT - Badges, Portals, AI Engines */
+/* Three user stories & four value dimensions (Vision doc Studio 01 & Notre Différence) */
+export function UserStories() {
+  const { t } = useLang();
+  const h = t.pages.home;
+  return (
+    <Section id="stories" label={h.storiesLabel}>
+      <Heading>{h.storiesTitle}</Heading>
+      <p className="mt-6 max-w-[62ch] text-muted-foreground">{h.storiesIntro}</p>
+      <div className="mt-12 grid gap-4 lg:grid-cols-3">
+        {h.stories.map((story) => (
+          <article
+            key={story.title}
+            className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
+          >
+            <p className="font-mono text-xs text-primary-hover">{story.actor}</p>
+            <h3 className="mt-3 text-xl font-medium text-foreground">{story.title}</h3>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{story.text}</p>
+          </article>
+        ))}
+      </div>
+
+      <div className="mt-16">
+        <p className="font-mono text-xs uppercase tracking-wider text-subtle">{h.valueLabel}</p>
+        <h3 className="mt-3 text-2xl font-medium text-foreground">{h.valueTitle}</h3>
+        <dl className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {h.values.map((v) => (
+            <div key={v.name} className="rounded-xl border border-border bg-card p-5">
+              <dt className="text-base font-medium text-foreground">{v.name}</dt>
+              <dd className="mt-2 text-sm leading-relaxed text-muted-foreground">{v.text}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </Section>
+  );
+}
+
+/* SOS EXPERT - Finishes, Grades/Steps, Taxonomy, Portals, AI Engines */
 export function SosExpert() {
   const { t } = useLang();
   const s = t.sosExpert;
   return (
     <Section id="sos-expert" label={s.label}>
       <Heading>{s.title}</Heading>
-      <p className="mt-6 max-w-[62ch] text-muted-foreground">{s.subtitle}</p>
+      <p className="mt-6 max-w-[68ch] text-muted-foreground">{s.subtitle}</p>
 
-      <div className="mt-8 max-w-[62ch] space-y-6 text-muted-foreground">
-        <p>{s.intro}</p>
-      </div>
+      <blockquote className="mt-8 max-w-[62ch] border-l-2 border-primary pl-4 text-lg leading-relaxed text-foreground">
+        {s.intro}
+      </blockquote>
 
-      {/* Badges Section */}
+      {/* Badges, Finishes, Grades & Steps */}
       <div className="mt-12">
         <h3 className="text-[2rem] leading-[1.15] tracking-[-1px] text-foreground">{s.badgeTitle}</h3>
-        <p className="mt-4 max-w-[62ch] text-muted-foreground">{s.badgeIntro}</p>
+        <p className="mt-4 max-w-[68ch] text-muted-foreground">{s.badgeIntro}</p>
 
         <div className="mt-8 grid gap-4 md:grid-cols-3">
-          {s.badges.map((b) => (
+          {s.finishes.map((b) => (
             <div
               key={b.grade}
               className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
             >
-              <h4 className="font-mono text-xl leading-[1.3] tracking-[-0.3px] text-primary">
+              <h4 className="font-mono text-xl leading-[1.3] tracking-[-0.3px] text-primary-hover">
                 {b.grade}
               </h4>
               <p className="mt-2 font-medium text-foreground">{b.level}</p>
@@ -437,6 +474,20 @@ export function SosExpert() {
               </p>
             </div>
           ))}
+        </div>
+
+        <div className="mt-8 rounded-xl border border-border bg-card p-6">
+          <h4 className="text-lg font-medium text-foreground">{s.taxonomyTitle}</h4>
+          <ul className="mt-4 grid gap-3 md:grid-cols-2">
+            {s.taxonomyFamilies.map((fam) => (
+              <li key={fam} className="text-sm leading-relaxed text-muted-foreground">
+                • {fam}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 border-t border-border pt-4 text-xs leading-relaxed text-subtle">
+            {s.taxonomyNote}
+          </p>
         </div>
       </div>
 

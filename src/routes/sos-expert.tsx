@@ -3,11 +3,12 @@ import { Contact } from "@/components/landing/Contact";
 import { Ethics, Sovereignty } from "@/components/landing/GovernanceSections";
 import { PageShell, PlatformHero } from "@/components/landing/PageShell";
 import { SosExpert } from "@/components/landing/Sections";
+import { Heading, Section } from "@/components/landing/Trace";
 import { useLang } from "@/lib/i18n";
 
-const TITLE = "SOS EXPERT — Reconnaissance des compétences | OXTONIA";
+const TITLE = "SOS EXPERT / AI Federation — Reconnaissance des expertises | OXTONIA";
 const DESCRIPTION =
-  "SOS EXPERT reconnaît les compétences, constitue des équipes et mobilise l'expertise grâce aux badges méritocratiques G1-G9 avec finitions Mat, Satin et LaQUO.";
+  "Plateforme généraliste de reconnaissance, de mobilisation et de valorisation des expertises (badges Mat/Satiné/Laqué, grades G1–G9, 3 échelons).";
 
 export const Route = createFileRoute("/sos-expert")({
   head: () => ({
@@ -38,6 +39,19 @@ function SosExpertPage() {
         imageSrc="/images/sos-expert.svg"
         imageAlt={p.imageAlt}
       />
+
+      <Section id="statuses" label={p.statusesLabel}>
+        <Heading>{p.statusesTitle}</Heading>
+        <dl className="mt-12 grid gap-4 md:grid-cols-3">
+          {p.statuses.map((item) => (
+            <div key={item.code} className="rounded-xl border border-border bg-card p-6">
+              <dt className="font-mono text-sm font-medium text-primary-hover">{item.code}</dt>
+              <dd className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.text}</dd>
+            </div>
+          ))}
+        </dl>
+      </Section>
+
       <SosExpert />
       <Ethics />
       <Sovereignty />
