@@ -2,7 +2,6 @@ import { useState, type FormEvent, type ReactNode } from "react";
 import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLang } from "@/lib/i18n";
-import { cn } from "@/lib/utils";
 import {
   PROFILES,
   validateContact,
@@ -34,23 +33,23 @@ export function Contact() {
 
   return (
     <section id="contact" className="section-space-xl">
-      <div className={`${COLUMN}`}>
+      <div className={COLUMN}>
         <TraceMark label={c.label} filled />
-        <div className="mt-8 grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-24">
+        <div className="mt-6 grid gap-12 lg:grid-cols-2 lg:gap-12">
           <div>
             <Heading>{c.title}</Heading>
-            <p className="mt-6 max-w-[52ch] text-lg text-muted-foreground md:text-xl">{c.subtitle}</p>
+            <p className="mt-6 max-w-[52ch] leading-relaxed text-muted-foreground">{c.subtitle}</p>
           </div>
 
-          <div className="lg:pt-3">
+          <div>
             {sent ? (
-              <div role="status" className="rounded-xl border p-8 md:p-10 border-t-trace/30 bg-card/30">
-                <h3 className="font-display text-3xl text-foreground">{c.successTitle}</h3>
+              <div role="status" className="rounded-2xl border border-border bg-card p-6 md:p-12">
+                <h3 className="text-2xl leading-[1.15] tracking-[-1px] text-foreground">{c.successTitle}</h3>
                 <p className="mt-4 text-muted-foreground">{c.successText}</p>
                 <Button
                   variant="quiet"
                   size="xl"
-                  className="mt-6 border border-border hover:border-foreground hover:bg-accent/10"
+                  className="mt-6"
                   onClick={() => {
                     setValues(EMPTY);
                     setSent(false);
@@ -60,7 +59,7 @@ export function Contact() {
                 </Button>
               </div>
             ) : (
-              <form noValidate onSubmit={onSubmit} className="rounded-xl border p-8 md:p-10 space-y-6 bg-card/30">
+              <form noValidate onSubmit={onSubmit} className="space-y-6 rounded-2xl border border-border bg-card p-6 md:p-12">
                 <div className="grid gap-6 sm:grid-cols-2">
                   <Field id="name" label={c.name} error={errors.name && c.errors.name}>
                     <input
@@ -105,14 +104,14 @@ export function Contact() {
                         {c.profilePh}
                       </option>
                       {PROFILES.map((p) => (
-                        <option key={p} value={p} className="bg-background text-foreground">
+                        <option key={p} value={p} className="bg-card text-foreground">
                           {c.profiles[p]}
                         </option>
                       ))}
                     </select>
                     <ChevronDown
                       aria-hidden
-                      className="pointer-events-none absolute top-1/2 right-4 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+                      className="pointer-events-none absolute top-1/2 right-3 h-4 w-4 -translate-y-1/2 text-subtle"
                     />
                   </div>
                 </Field>
@@ -127,7 +126,7 @@ export function Contact() {
                     onChange={update("message")}
                   />
                 </Field>
-                <Button type="submit" variant="primary" size="xl" className="w-full sm:w-auto hover:scale-up transition-transform duration-300">
+                <Button type="submit" variant="primary" size="xl" className="w-full sm:w-auto">
                   {c.submit}
                 </Button>
               </form>
@@ -157,8 +156,10 @@ function Field({
       </label>
       {children}
       {error && (
-        <p id={`${id}-error`} className="text-sm text-destructive flex items-center gap-2">
-          <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+        <p id={`${id}-error`} className="flex items-center gap-2 text-sm text-muted-foreground">
+          <svg aria-hidden className="h-4 w-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" />
+          </svg>
           {error}
         </p>
       )}

@@ -6,30 +6,30 @@ import { COLUMN, TraceMark } from "./Trace";
 export function Hero() {
   const { t } = useLang();
   return (
-    <section id="top" className="section-space section-space-xl">
-      <div className={`${COLUMN} grid items-center gap-28 lg:grid-cols-[1.15fr_0.85fr] lg:gap-32`}>
+    <section id="top" className="py-16 md:py-24">
+      <div className={`${COLUMN} grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12`}>
         <div>
           <TraceMark label={t.hero.label} filled />
-          <h1 className="mt-12 max-w-[14ch] text-balance text-[3.5rem] font-bold leading-[1.06] tracking-[-0.02em] text-foreground sm:text-[4.6rem] lg:text-[5.2rem]">
+          <h1 className="mt-8 max-w-[14ch] text-balance text-[2.5rem] leading-none tracking-[-1.5px] text-foreground md:text-[4.75rem] md:tracking-[-3px]">
             {t.hero.title}
           </h1>
-          <p className="mt-12 max-w-[52ch] text-lg leading-relaxed text-muted-foreground">
+          <p className="mt-6 max-w-[58ch] leading-relaxed text-muted-foreground">
             {t.hero.subtitle}
           </p>
-          <div className="mt-16 flex flex-col gap-5 sm:flex-row">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button asChild variant="primary" size="xl">
-              <a href="#contact" className="shimmer">{t.hero.primary}</a>
+              <a href="#contact">{t.hero.primary}</a>
             </Button>
             <Button asChild variant="quiet" size="xl">
-              <a href="#video" className="hover:scale-up transition-transform duration-300">{t.hero.secondary}</a>
+              <a href="#video">{t.hero.secondary}</a>
             </Button>
           </div>
         </div>
 
-        <div className="relative isolate">
+        <div className="rounded-3xl border border-border bg-card p-6">
           <AssemblingSphere
             label={t.meta.sphereLabel}
-            className="mx-auto aspect-square w-full max-w-[30rem] lg:max-w-[36rem]"
+            className="mx-auto aspect-square w-full max-w-[30rem] text-muted-foreground lg:max-w-[36rem]"
           />
         </div>
       </div>
