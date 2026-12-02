@@ -1,21 +1,16 @@
 import { useEffect, useState } from "react";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { useLang, type Lang } from "@/lib/i18n";
+import { PLATFORM_ROUTES, useLang, type Dict, type Lang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import { Logo } from "./Logo";
 import { COLUMN } from "./Trace";
 
-const LINKS = [
-  "concept",
-  "labs",
-  "science",
-  "ethique",
-  "souverainete",
-  "ecosystem",
-  "sos-expert",
-  "contact",
-] as const;
+const LINKS: ReadonlyArray<{ href: string; key: keyof Dict["nav"] }> = [
+  { href: "/", key: "home" },
+  ...PLATFORM_ROUTES,
+];
 
 function LangToggle() {
   const { lang, setLang, t } = useLang();
@@ -47,6 +42,7 @@ function LangToggle() {
 
 export function Navbar() {
   const { t } = useLang();
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -64,28 +60,35 @@ export function Navbar() {
         scrolled || open ? "border-[var(--hairline-strong)]" : "border-border",
       )}
     >
-      <nav className={cn(COLUMN, "flex h-16 items-center justify-between gap-6")}>
-        <a href="#top" aria-label="OXTONIA" onClick={() => setOpen(false)}>
+      <nav className={cn(COLUMN, "flex h-16 items-center justify-between gap-4")}>
+        <Link to="/" aria-label="OXTONIA" onClick={() => setOpen(false)} className="shrink-0">
           <Logo />
-        </a>
+        </Link>
 
-        <ul className="hidden items-center gap-6 xl:flex">
-          {LINKS.map((id) => (
-            <li key={id}>
-              <a
-                href={`#${id}`}
-                className="whitespace-nowrap text-sm font-medium text-muted-foreground transition-colors duration-200 hover:text-foreground"
-              >
-                {t.nav[id]}
-              </a>
-            </li>
-          ))}
+        <ul className="hidden items-center gap-4 xl:flex">
+          {LINKS.map(({ href, key }) => {
+            const active = pathname === href;
+            return (
+              <li key={href}>
+                <Link
+                  to={href}
+                  aria-current={active ? "page" : undefined}
+                  className={cn(
+                    "whitespace-nowrap text-xs font-medium transition-colors duration-200 hover:text-foreground",
+                    active ? "text-foreground" : "text-muted-foreground",
+                  )}
+                >
+                  {t.nav[key]}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
 
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-3">
           <LangToggle />
           <Button asChild variant="primary" size="sm" className="hidden sm:inline-flex">
-            <a href="#contact">{t.nav.cta}</a>
+            <a href="#contact">{t.nav.contact}</a>
           </Button>
           <button
             type="button"
@@ -107,21 +110,28 @@ export function Navbar() {
           )}
         >
           <ul className="flex flex-col">
-            {LINKS.map((id) => (
-              <li key={id}>
-                <a
-                  href={`#${id}`}
-                  onClick={() => setOpen(false)}
-                  className="block border-b border-border py-4 text-sm font-medium text-muted-foreground transition-colors duration-200 hover:bg-card hover:text-foreground"
-                >
-                  {t.nav[id]}
-                </a>
-              </li>
-            ))}
+            {LINKS.map(({ href, key }) => {
+              const active = pathname === href;
+              return (
+                <li key={href}>
+                  <Link
+                    to={href}
+                    aria-current={active ? "page" : undefined}
+                    onClick={() => setOpen(false)}
+                    className={cn(
+                      "block border-b border-border py-4 text-sm font-medium transition-colors duration-200 hover:bg-card hover:text-foreground",
+                      active ? "text-foreground" : "text-muted-foreground",
+                    )}
+                  >
+                    {t.nav[key]}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
           <Button asChild variant="primary" size="xl" className="mt-6 w-full">
             <a href="#contact" onClick={() => setOpen(false)}>
-              {t.nav.cta}
+              {t.nav.contact}
             </a>
           </Button>
         </div>

@@ -1,5 +1,7 @@
 import { useId, useState } from "react";
-import { VIDEO_EMBED_URL, useLang } from "@/lib/i18n";
+import { Link } from "@tanstack/react-router";
+import { ArrowUpRight } from "lucide-react";
+import { PLATFORM_ROUTES, VIDEO_EMBED_URL, useLang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import { LAB_GLYPHS } from "./LabGlyphs";
 import { Heading, Section } from "./Trace";
@@ -193,7 +195,7 @@ export function Modes() {
   const [active, setActive] = useState(0);
   const mode = t.modes.items[active];
   return (
-    <Section label={t.modes.label}>
+    <Section id="modes" label={t.modes.label}>
       <Heading>{t.modes.title}</Heading>
       <div
         role="tablist"
@@ -222,10 +224,11 @@ export function Modes() {
       </div>
       {mode && (
         <div
+          key={active}
           id="mode-panel"
           role="tabpanel"
           aria-labelledby={`mode-tab-${active}`}
-          className="grid gap-8 pt-8 md:grid-cols-2 md:gap-12"
+          className="animate-fade-in-up grid gap-8 pt-8 md:grid-cols-2 md:gap-12"
         >
           <p className="max-w-[34ch] text-2xl leading-[1.3] tracking-[-0.3px] text-foreground">
             {mode.lead}
@@ -248,7 +251,7 @@ export function Traceability() {
   const { t } = useLang();
   const steps = [...t.trace.steps, t.trace.verified];
   return (
-    <Section label={t.trace.label}>
+    <Section id="traceability" label={t.trace.label}>
       <Heading>{t.trace.title}</Heading>
       <ol className="mt-12 flex max-w-5xl flex-col md:flex-row">
         {steps.map((step, i) => {
@@ -345,26 +348,56 @@ export function Ecosystem() {
       <Heading>{t.ecosystem.title}</Heading>
       <p className="mt-6 max-w-[62ch] text-muted-foreground">{t.ecosystem.text}</p>
 
-      <div className="mt-12 grid gap-4">
-        {t.ecosystem.universities.map((uni) => (
-          <div
-            key={uni.name}
-            className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:bg-secondary"
-          >
-            <h3 className="text-2xl leading-[1.15] tracking-[-1px] text-foreground">{uni.name}</h3>
-            <p className="mt-3 font-medium text-muted-foreground">{uni.benefit}</p>
-            <ul className="mt-6 flex flex-wrap gap-2">
-              <li className="flex items-start gap-2 rounded-full border border-border bg-card px-3 py-1.5 text-[13px]">
-                <span className="text-subtle">•</span>
-                <span className="text-muted-foreground">{uni.key1}</span>
-              </li>
-              <li className="flex items-start gap-2 rounded-full border border-border bg-card px-3 py-1.5 text-[13px]">
-                <span className="text-subtle">•</span>
-                <span className="text-muted-foreground">{uni.key2}</span>
-              </li>
-            </ul>
-          </div>
-        ))}
+      <div className="mt-12 grid gap-4 md:grid-cols-2">
+        {t.ecosystem.universities.map((uni, i) => {
+          const route = PLATFORM_ROUTES[i];
+          const cardContent = (
+            <div className="flex h-full flex-col justify-between gap-6">
+              <div>
+                <div className="flex items-start justify-between gap-4">
+                  <h3 className="text-2xl leading-[1.15] tracking-[-1px] text-foreground transition-colors duration-200 group-hover:text-primary-hover">
+                    {uni.name}
+                  </h3>
+                  <ArrowUpRight
+                    aria-hidden
+                    className="h-5 w-5 shrink-0 text-subtle transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-foreground"
+                  />
+                </div>
+                <p className="mt-3 font-medium text-muted-foreground">{uni.benefit}</p>
+                <ul className="mt-6 flex flex-wrap gap-2">
+                  <li className="flex items-start gap-2 rounded-full border border-border bg-secondary px-3 py-1.5 text-[13px]">
+                    <span className="text-subtle">•</span>
+                    <span className="text-muted-foreground">{uni.key1}</span>
+                  </li>
+                  <li className="flex items-start gap-2 rounded-full border border-border bg-secondary px-3 py-1.5 text-[13px]">
+                    <span className="text-subtle">•</span>
+                    <span className="text-muted-foreground">{uni.key2}</span>
+                  </li>
+                </ul>
+              </div>
+              <span className="font-mono text-xs text-primary transition-colors duration-200 group-hover:text-primary-hover">
+                {uni.link}
+              </span>
+            </div>
+          );
+
+          return route ? (
+            <Link
+              key={uni.name}
+              to={route.href}
+              className="group block rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
+            >
+              {cardContent}
+            </Link>
+          ) : (
+            <div
+              key={uni.name}
+              className="group rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:bg-secondary"
+            >
+              {cardContent}
+            </div>
+          );
+        })}
       </div>
     </Section>
   );
@@ -390,12 +423,17 @@ export function SosExpert() {
 
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {s.badges.map((b) => (
-            <div className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:bg-secondary">
-              <h4 className="text-xl leading-[1.3] tracking-[-0.3px] text-foreground">{b.grade}</h4>
-              <p className="mt-2 font-medium text-muted-foreground">{b.level}</p>
+            <div
+              key={b.grade}
+              className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
+            >
+              <h4 className="font-mono text-xl leading-[1.3] tracking-[-0.3px] text-primary">
+                {b.grade}
+              </h4>
+              <p className="mt-2 font-medium text-foreground">{b.level}</p>
               <p className="mt-4 text-sm text-muted-foreground">{b.description}</p>
-              <p className="mt-4 text-[13px] text-subtle">
-                Finitions: {b.finitions}
+              <p className="mt-4 font-mono text-[13px] text-subtle">
+                {s.finitionsLabel}: {b.finitions}
               </p>
             </div>
           ))}
@@ -409,7 +447,10 @@ export function SosExpert() {
 
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {s.portals.items.map((p) => (
-            <div className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:bg-secondary">
+            <div
+              key={p.name}
+              className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
+            >
               <h4 className="text-xl leading-[1.3] tracking-[-0.3px] text-foreground">{p.name}</h4>
               <p className="mt-2 text-muted-foreground">{p.benefit}</p>
               <ul className="mt-4 list-inside list-disc space-y-2 text-sm text-muted-foreground">
@@ -429,7 +470,7 @@ export function SosExpert() {
 
         <div className="mt-8 space-y-4">
           {s.aiEngines.engines.map((e) => (
-            <div className="rounded-xl border border-border bg-card p-6">
+            <div key={e.name} className="rounded-xl border border-border bg-card p-6">
               <h4 className="text-xl leading-[1.3] tracking-[-0.3px] text-foreground">{e.name}</h4>
               <p className="mt-2 font-medium text-muted-foreground">{e.purpose}</p>
               <div className="mt-4 grid gap-4 text-sm md:grid-cols-2">

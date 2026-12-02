@@ -4,6 +4,14 @@ import { cn } from "@/lib/utils";
 /** The shared 1120px page column, with the trace aligned in its left padding. */
 export const COLUMN = "relative mx-auto w-full max-w-[70rem] pl-12 pr-5 md:pl-24 md:pr-10";
 
+export function Column({ children, className, ...props }: { children: ReactNode; className?: string } & React.HTMLAttributes<HTMLDivElement>) {
+  return (
+    <div className={cn(COLUMN, className)} {...props}>
+      {children}
+    </div>
+  );
+}
+
 export function TraceLine() {
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0">

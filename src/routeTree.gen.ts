@@ -10,33 +10,141 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AiModelFactoryRouteImport } from './routes/ai-model-factory'
+import { Route as AstRouteImport } from './routes/ast'
+import { Route as EdgeRouteImport } from './routes/edge'
+import { Route as EducationRouteImport } from './routes/education'
+import { Route as MarketplaceRouteImport } from './routes/marketplace'
+import { Route as ResearchRouteImport } from './routes/research'
+import { Route as SmartUpRouteImport } from './routes/smart-up'
+import { Route as SosExpertRouteImport } from './routes/sos-expert'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AiModelFactoryRoute = AiModelFactoryRouteImport.update({
+  id: '/ai-model-factory',
+  path: '/ai-model-factory',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AstRoute = AstRouteImport.update({
+  id: '/ast',
+  path: '/ast',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EdgeRoute = EdgeRouteImport.update({
+  id: '/edge',
+  path: '/edge',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EducationRoute = EducationRouteImport.update({
+  id: '/education',
+  path: '/education',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MarketplaceRoute = MarketplaceRouteImport.update({
+  id: '/marketplace',
+  path: '/marketplace',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResearchRoute = ResearchRouteImport.update({
+  id: '/research',
+  path: '/research',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SmartUpRoute = SmartUpRouteImport.update({
+  id: '/smart-up',
+  path: '/smart-up',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SosExpertRoute = SosExpertRouteImport.update({
+  id: '/sos-expert',
+  path: '/sos-expert',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ai-model-factory': typeof AiModelFactoryRoute
+  '/ast': typeof AstRoute
+  '/edge': typeof EdgeRoute
+  '/education': typeof EducationRoute
+  '/marketplace': typeof MarketplaceRoute
+  '/research': typeof ResearchRoute
+  '/smart-up': typeof SmartUpRoute
+  '/sos-expert': typeof SosExpertRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ai-model-factory': typeof AiModelFactoryRoute
+  '/ast': typeof AstRoute
+  '/edge': typeof EdgeRoute
+  '/education': typeof EducationRoute
+  '/marketplace': typeof MarketplaceRoute
+  '/research': typeof ResearchRoute
+  '/smart-up': typeof SmartUpRoute
+  '/sos-expert': typeof SosExpertRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ai-model-factory': typeof AiModelFactoryRoute
+  '/ast': typeof AstRoute
+  '/edge': typeof EdgeRoute
+  '/education': typeof EducationRoute
+  '/marketplace': typeof MarketplaceRoute
+  '/research': typeof ResearchRoute
+  '/smart-up': typeof SmartUpRoute
+  '/sos-expert': typeof SosExpertRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/ai-model-factory'
+    | '/ast'
+    | '/edge'
+    | '/education'
+    | '/marketplace'
+    | '/research'
+    | '/smart-up'
+    | '/sos-expert'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/ai-model-factory'
+    | '/ast'
+    | '/edge'
+    | '/education'
+    | '/marketplace'
+    | '/research'
+    | '/smart-up'
+    | '/sos-expert'
+  id:
+    | '__root__'
+    | '/'
+    | '/ai-model-factory'
+    | '/ast'
+    | '/edge'
+    | '/education'
+    | '/marketplace'
+    | '/research'
+    | '/smart-up'
+    | '/sos-expert'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AiModelFactoryRoute: typeof AiModelFactoryRoute
+  AstRoute: typeof AstRoute
+  EdgeRoute: typeof EdgeRoute
+  EducationRoute: typeof EducationRoute
+  MarketplaceRoute: typeof MarketplaceRoute
+  ResearchRoute: typeof ResearchRoute
+  SmartUpRoute: typeof SmartUpRoute
+  SosExpertRoute: typeof SosExpertRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +156,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ai-model-factory': {
+      id: '/ai-model-factory'
+      path: '/ai-model-factory'
+      fullPath: '/ai-model-factory'
+      preLoaderRoute: typeof AiModelFactoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ast': {
+      id: '/ast'
+      path: '/ast'
+      fullPath: '/ast'
+      preLoaderRoute: typeof AstRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/edge': {
+      id: '/edge'
+      path: '/edge'
+      fullPath: '/edge'
+      preLoaderRoute: typeof EdgeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/education': {
+      id: '/education'
+      path: '/education'
+      fullPath: '/education'
+      preLoaderRoute: typeof EducationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/marketplace': {
+      id: '/marketplace'
+      path: '/marketplace'
+      fullPath: '/marketplace'
+      preLoaderRoute: typeof MarketplaceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/research': {
+      id: '/research'
+      path: '/research'
+      fullPath: '/research'
+      preLoaderRoute: typeof ResearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/smart-up': {
+      id: '/smart-up'
+      path: '/smart-up'
+      fullPath: '/smart-up'
+      preLoaderRoute: typeof SmartUpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sos-expert': {
+      id: '/sos-expert'
+      path: '/sos-expert'
+      fullPath: '/sos-expert'
+      preLoaderRoute: typeof SosExpertRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AiModelFactoryRoute: AiModelFactoryRoute,
+  AstRoute: AstRoute,
+  EdgeRoute: EdgeRoute,
+  EducationRoute: EducationRoute,
+  MarketplaceRoute: MarketplaceRoute,
+  ResearchRoute: ResearchRoute,
+  SmartUpRoute: SmartUpRoute,
+  SosExpertRoute: SosExpertRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

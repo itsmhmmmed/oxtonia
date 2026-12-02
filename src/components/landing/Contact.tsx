@@ -12,7 +12,13 @@ import { COLUMN, Heading, TraceMark } from "./Trace";
 
 const EMPTY: ContactValues = { name: "", email: "", profile: "", message: "" };
 
-export function Contact() {
+export function Contact({
+  title,
+  subtitle,
+}: {
+  title?: string;
+  subtitle?: string;
+} = {}) {
   const { t } = useLang();
   const c = t.cta;
   const [values, setValues] = useState<ContactValues>(EMPTY);
@@ -37,8 +43,10 @@ export function Contact() {
         <TraceMark label={c.label} filled />
         <div className="mt-6 grid gap-12 lg:grid-cols-2 lg:gap-12">
           <div>
-            <Heading>{c.title}</Heading>
-            <p className="mt-6 max-w-[52ch] leading-relaxed text-muted-foreground">{c.subtitle}</p>
+            <Heading>{title ?? c.title}</Heading>
+            <p className="mt-6 max-w-[52ch] leading-relaxed text-muted-foreground">
+              {subtitle ?? c.subtitle}
+            </p>
           </div>
 
           <div>
