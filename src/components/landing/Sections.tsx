@@ -1,10 +1,21 @@
 import { useId, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
-import { PLATFORM_ROUTES, VIDEO_EMBED_URL, useLang } from "@/lib/i18n";
+import { PLATFORM_ROUTES, VIDEO_EMBED_URL, useLang, type PlatformNavKey } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import { LAB_GLYPHS } from "./LabGlyphs";
 import { Heading, Section } from "./Trace";
+
+const PLATFORM_ART: Record<PlatformNavKey, string> = {
+  aiModelFactory: "/images/ai-model-factory.svg",
+  sosExpert: "/images/sos-expert.svg",
+  marketplace: "/images/marketplace.svg",
+  research: "/images/research.svg",
+  education: "/images/education.svg",
+  edge: "/images/edge-tiny.svg",
+  smartUp: "/images/smart-up.svg",
+  ast: "/images/ast.svg",
+};
 
 /* Problem — a plain text block */
 export function Problem() {
@@ -351,9 +362,24 @@ export function Ecosystem() {
       <div className="mt-12 grid gap-4 md:grid-cols-2">
         {t.ecosystem.universities.map((uni, i) => {
           const route = PLATFORM_ROUTES[i];
+          const artwork = route ? PLATFORM_ART[route.key] : undefined;
           const cardContent = (
             <div className="flex h-full flex-col justify-between gap-6">
               <div>
+                {artwork && (
+                  <div
+                    aria-hidden="true"
+                    className="mb-6 aspect-[2.4/1] overflow-hidden rounded-lg border border-border bg-card"
+                  >
+                    <img
+                      src={artwork}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04] group-focus-visible:scale-[1.04] motion-reduce:scale-100 motion-reduce:transition-none"
+                    />
+                  </div>
+                )}
                 <div className="flex items-start justify-between gap-4">
                   <h3 className="text-2xl leading-[1.15] tracking-[-1px] text-foreground transition-colors duration-200 group-hover:text-primary-hover">
                     {uni.name}
