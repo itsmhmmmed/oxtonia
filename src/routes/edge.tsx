@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Contact } from "@/components/landing/Contact";
 import { PageShell, PlatformHero } from "@/components/landing/PageShell";
+import { PlatformDiagram } from "@/components/landing/LandingVisuals";
+import { EdgeBenchmarkIllustration } from "@/components/landing/SectionIllustrations";
 import { Heading, Section } from "@/components/landing/Trace";
 import { useLang } from "@/lib/i18n";
 
@@ -43,6 +45,7 @@ function EdgePage() {
         <p className="mt-6 max-w-[68ch] leading-relaxed text-muted-foreground">
           {p.relationIntro}
         </p>
+        <PlatformDiagram platform="edge" />
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {p.relationCards.map((card) => (
             <div key={card.title} className="rounded-xl border border-border bg-card p-6">
@@ -55,6 +58,7 @@ function EdgePage() {
 
       <Section id="rigor" label={p.rigorLabel}>
         <Heading>{p.rigorTitle}</Heading>
+        <EdgeBenchmarkIllustration />
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {p.rigorItems.map((item) => (
             <article

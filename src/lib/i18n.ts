@@ -130,6 +130,8 @@ const fr = {
     sphereLabel:
       "Des fragments épars se rassemblent en une sphère de nœuds reliés, image des méthodes d’IA réunies",
     langToggle: "Changer de langue",
+    themeToLight: "Passer au thème clair",
+    themeToDark: "Passer au thème sombre",
     menu: "Ouvrir le menu",
     closeMenu: "Fermer le menu",
     expand: "Afficher la description",
@@ -320,6 +322,9 @@ const fr = {
       "SOS EXPERT désigne la plateforme généraliste, ouverte aux expertises scientifiques, technologiques, industrielles, professionnelles et sectorielles. Sa communauté spécialisée IA, DATA et automatisation porte l’appellation provisoire AI Federation / AIFedExpert.",
     intro:
       "De la compétence déclarée à la compétence démontrée ; du profil isolé à l’équipe complémentaire ; de la mission ponctuelle à une trajectoire professionnelle reconnue.",
+    journeySteps: ["Profil", "Preuve", "Reconnaissance", "Mission"],
+    peopleAlt:
+      "Illustration de deux femmes et d’un homme en tenue professionnelle échangeant autour de preuves et d’une reconnaissance de compétences.",
     badgeLabel: "Fédération méritocratique",
     badgeTitle: "Badges, finitions, grades et échelons",
     badgeIntro:
@@ -1119,6 +1124,8 @@ const en: Dict = {
     sphereLabel:
       "Scattered fragments come together into a sphere of connected nodes, an image of AI methods brought together",
     langToggle: "Switch language",
+    themeToLight: "Switch to light mode",
+    themeToDark: "Switch to dark mode",
     menu: "Open menu",
     closeMenu: "Close menu",
     expand: "Show description",
@@ -1309,6 +1316,9 @@ const en: Dict = {
       "SOS EXPERT denotes the generalist platform open to scientific, technological, industrial, professional and sector-specific expertise. Its branch dedicated to AI, DATA and automation carries the provisional name AI Federation / AIFedExpert.",
     intro:
       "From declared skill to demonstrated competence; from an isolated profile to a complementary team; from a one-off assignment to a recognised professional trajectory.",
+    journeySteps: ["Profile", "Evidence", "Recognition", "Mission"],
+    peopleAlt:
+      "Illustration of two women and a man in business attire sharing expertise evidence and recognition.",
     badgeLabel: "Meritocratic federation",
     badgeTitle: "Badges, finishes, grades and steps",
     badgeIntro:

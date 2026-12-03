@@ -1,21 +1,28 @@
 import { useId, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
-import { PLATFORM_ROUTES, VIDEO_EMBED_URL, useLang, type PlatformNavKey } from "@/lib/i18n";
+import { PLATFORM_ROUTES, VIDEO_EMBED_URL, useLang } from "@/lib/i18n";
+import { useTheme } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 import { LAB_GLYPHS } from "./LabGlyphs";
+import {
+  EngineIllustration,
+  ModeIllustration,
+  PlatformDiagram,
+  ProblemIllustration,
+  StoryIllustration,
+} from "./LandingVisuals";
+import { PLATFORM_ART } from "./PlatformArt";
+import {
+  SosEngineIllustration,
+  SosExpertJourney,
+  SosFinishIllustration,
+  SosGradeMatrix,
+  SosPeopleIllustration,
+  SosPortalIllustration,
+  SosTaxonomyIllustration,
+} from "./SosExpertVisuals";
 import { Heading, Section } from "./Trace";
-
-const PLATFORM_ART: Record<PlatformNavKey, { src: string; offset: string }> = {
-  aiModelFactory: { src: "/images/ai-model-factory.svg", offset: "" },
-  sosExpert: { src: "/images/sos-expert.svg", offset: "-translate-x-[13%]" },
-  marketplace: { src: "/images/marketplace.svg", offset: "-translate-x-[16%]" },
-  research: { src: "/images/research.svg", offset: "-translate-x-[15%]" },
-  education: { src: "/images/education.svg", offset: "-translate-x-[17%]" },
-  edge: { src: "/images/edge-tiny.svg", offset: "-translate-x-[16%]" },
-  smartUp: { src: "/images/smart-up.svg", offset: "-translate-x-[9%]" },
-  ast: { src: "/images/ast.svg", offset: "-translate-x-[15%]" },
-};
 
 /* Problem — a plain text block */
 export function Problem() {
@@ -23,13 +30,18 @@ export function Problem() {
   return (
     <Section id="problem" label={t.problem.label}>
       <Heading>{t.problem.title}</Heading>
-      <div className="mt-12 max-w-3xl space-y-12">
-        {t.problem.items.map((item) => (
-          <div key={item.title}>
-            <h3 className="text-2xl leading-[1.15] tracking-[-1px] text-foreground md:text-[2rem]">{item.title}</h3>
-            <p className="mt-4 max-w-[60ch] leading-relaxed text-muted-foreground">{item.text}</p>
-          </div>
-        ))}
+      <div className="mt-12 grid items-center gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">
+        <div className="space-y-12">
+          {t.problem.items.map((item) => (
+            <div key={item.title}>
+              <h3 className="text-2xl leading-[1.15] tracking-[-1px] text-foreground md:text-[2rem]">{item.title}</h3>
+              <p className="mt-4 max-w-[60ch] leading-relaxed text-muted-foreground">{item.text}</p>
+            </div>
+          ))}
+        </div>
+        <div className="overflow-hidden rounded-2xl border border-border bg-card p-3 md:p-5">
+          <ProblemIllustration />
+        </div>
       </div>
     </Section>
   );
@@ -61,6 +73,9 @@ export function Concept() {
         </div>
 
         <div className="rounded-xl border border-border bg-card p-6 lg:mt-12">
+          <div className="mb-6 overflow-hidden rounded-lg border border-border bg-background px-2 py-3">
+            <EngineIllustration />
+          </div>
           <h3 className="text-2xl leading-[1.15] tracking-[-1px] text-foreground">{c.engineTitle}</h3>
           <p className="mt-4 max-w-[52ch] text-muted-foreground">{c.engineText}</p>
           <dl className="mt-8 border-t border-border">
@@ -78,7 +93,7 @@ export function Concept() {
 }
 
 /* Labs — a full-width directory; rows open on click */
-export function Labs() {
+export function Labs({ showPlatformDiagram = false }: { showPlatformDiagram?: boolean }) {
   const { t } = useLang();
   const [open, setOpen] = useState<number | null>(null);
   const baseId = useId();
@@ -86,6 +101,7 @@ export function Labs() {
     <Section id="labs" label={t.labs.label}>
       <Heading>{t.labs.title}</Heading>
       <p className="mt-6 max-w-[60ch] text-muted-foreground">{t.labs.subtitle}</p>
+      {showPlatformDiagram && <PlatformDiagram platform="aiModelFactory" />}
 
       <ul className="mt-12 border-t border-border">
         {t.labs.items.map((lab, i) => {
@@ -149,7 +165,19 @@ export function Labs() {
                 <div className="overflow-hidden">
                   <div className="px-4 pb-8 pt-2 md:px-6 md:pl-[4.5rem]">
                     <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
-                      <p className="max-w-[62ch] leading-relaxed text-muted-foreground">{lab.intro}</p>
+                      <div>
+                        {Glyph && (
+                          <div
+                            aria-hidden="true"
+                            className="relative mb-6 flex h-32 items-center justify-center overflow-hidden rounded-xl border border-border bg-background text-primary"
+                          >
+                            <span className="absolute h-24 w-24 rounded-full border border-border" />
+                            <span className="absolute h-16 w-16 rounded-full border border-primary/30" />
+                            <Glyph className="relative h-12 w-12" />
+                          </div>
+                        )}
+                        <p className="max-w-[62ch] leading-relaxed text-muted-foreground">{lab.intro}</p>
+                      </div>
                       <div>
                         <h4 className="text-xl leading-[1.3] tracking-[-0.3px] text-foreground">{t.labs.exploreTitle}</h4>
                         <ul className="mt-4 border-t border-border">
@@ -239,18 +267,21 @@ export function Modes() {
           id="mode-panel"
           role="tabpanel"
           aria-labelledby={`mode-tab-${active}`}
-          className="animate-fade-in-up grid gap-8 pt-8 md:grid-cols-2 md:gap-12"
+          className="animate-fade-in-up grid gap-8 pt-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12"
         >
-          <p className="max-w-[34ch] text-2xl leading-[1.3] tracking-[-0.3px] text-foreground">
-            {mode.lead}
-          </p>
-          <ul className="border-t border-border">
-            {mode.points.map((p) => (
-              <li key={p} className="border-b border-border py-4 text-muted-foreground">
-                {p}
-              </li>
-            ))}
-          </ul>
+          <div className="grid gap-8 md:grid-cols-2">
+            <p className="max-w-[34ch] text-2xl leading-[1.3] tracking-[-0.3px] text-foreground">
+              {mode.lead}
+            </p>
+            <ul className="border-t border-border">
+              {mode.points.map((p) => (
+                <li key={p} className="border-b border-border py-4 text-muted-foreground">
+                  {p}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <ModeIllustration active={active} />
         </div>
       )}
     </Section>
@@ -354,6 +385,7 @@ export function Principles() {
 /* Ecosystem */
 export function Ecosystem() {
   const { t } = useLang();
+  const { theme } = useTheme();
   return (
     <Section id="ecosystem" label={t.ecosystem.label}>
       <Heading>{t.ecosystem.title}</Heading>
@@ -369,10 +401,10 @@ export function Ecosystem() {
                 {artwork && (
                   <div
                     aria-hidden="true"
-                    className="mb-6 aspect-[2.4/1] overflow-hidden rounded-lg border border-border bg-card"
+                    className="mb-6 aspect-[2.4/1] overflow-hidden rounded-lg border border-border bg-background"
                   >
                     <img
-                      src={artwork.src}
+                      src={theme === "light" ? artwork.lightSrc : artwork.src}
                       alt=""
                       loading="lazy"
                       decoding="async"
@@ -441,11 +473,12 @@ export function UserStories() {
       <Heading>{h.storiesTitle}</Heading>
       <p className="mt-6 max-w-[62ch] text-muted-foreground">{h.storiesIntro}</p>
       <div className="mt-12 grid gap-4 lg:grid-cols-3">
-        {h.stories.map((story) => (
+        {h.stories.map((story, index) => (
           <article
             key={story.title}
-            className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
+            className="group rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
           >
+            <StoryIllustration index={index} />
             <p className="font-mono text-xs text-primary-hover">{story.actor}</p>
             <h3 className="mt-3 text-xl font-medium text-foreground">{story.title}</h3>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{story.text}</p>
@@ -482,17 +515,21 @@ export function SosExpert() {
         {s.intro}
       </blockquote>
 
+      <SosPeopleIllustration />
+      <SosExpertJourney />
+
       {/* Badges, Finishes, Grades & Steps */}
       <div className="mt-12">
         <h3 className="text-[2rem] leading-[1.15] tracking-[-1px] text-foreground">{s.badgeTitle}</h3>
         <p className="mt-4 max-w-[68ch] text-muted-foreground">{s.badgeIntro}</p>
 
         <div className="mt-8 grid gap-4 md:grid-cols-3">
-          {s.finishes.map((b) => (
+          {s.finishes.map((b, index) => (
             <div
               key={b.grade}
               className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
             >
+              <SosFinishIllustration index={index} />
               <h4 className="font-mono text-xl leading-[1.3] tracking-[-0.3px] text-primary-hover">
                 {b.grade}
               </h4>
@@ -505,12 +542,18 @@ export function SosExpert() {
           ))}
         </div>
 
+        <SosGradeMatrix label={s.badgeIntro} />
+
         <div className="mt-8 rounded-xl border border-border bg-card p-6">
           <h4 className="text-lg font-medium text-foreground">{s.taxonomyTitle}</h4>
           <ul className="mt-4 grid gap-3 md:grid-cols-2">
-            {s.taxonomyFamilies.map((fam) => (
-              <li key={fam} className="text-sm leading-relaxed text-muted-foreground">
-                • {fam}
+            {s.taxonomyFamilies.map((fam, index) => (
+              <li
+                key={fam}
+                className="flex items-start gap-3 rounded-lg border border-border bg-background p-4 text-sm leading-relaxed text-muted-foreground"
+              >
+                <SosTaxonomyIllustration index={index} />
+                <span>{fam}</span>
               </li>
             ))}
           </ul>
@@ -526,11 +569,12 @@ export function SosExpert() {
         <p className="mt-4 max-w-[62ch] text-muted-foreground">{s.portals.intro}</p>
 
         <div className="mt-8 grid gap-4 md:grid-cols-2">
-          {s.portals.items.map((p) => (
+          {s.portals.items.map((p, index) => (
             <div
               key={p.name}
               className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
             >
+              <SosPortalIllustration index={index} />
               <h4 className="text-xl leading-[1.3] tracking-[-0.3px] text-foreground">{p.name}</h4>
               <p className="mt-2 text-muted-foreground">{p.benefit}</p>
               <ul className="mt-4 list-inside list-disc space-y-2 text-sm text-muted-foreground">
@@ -549,11 +593,16 @@ export function SosExpert() {
         <p className="mt-4 max-w-[62ch] text-muted-foreground">{s.aiEngines.intro}</p>
 
         <div className="mt-8 space-y-4">
-          {s.aiEngines.engines.map((e) => (
+          {s.aiEngines.engines.map((e, index) => (
             <div key={e.name} className="rounded-xl border border-border bg-card p-6">
-              <h4 className="text-xl leading-[1.3] tracking-[-0.3px] text-foreground">{e.name}</h4>
-              <p className="mt-2 font-medium text-muted-foreground">{e.purpose}</p>
-              <div className="mt-4 grid gap-4 text-sm md:grid-cols-2">
+              <div className="flex items-start gap-4">
+                <SosEngineIllustration index={index} />
+                <div className="min-w-0 flex-1">
+                  <h4 className="text-xl leading-[1.3] tracking-[-0.3px] text-foreground">{e.name}</h4>
+                  <p className="mt-2 font-medium text-muted-foreground">{e.purpose}</p>
+                </div>
+              </div>
+              <div className="mt-5 grid gap-4 border-t border-border pt-5 text-sm md:grid-cols-2">
                 <div className="space-y-1">
                   <span className="font-medium text-foreground">{s.aiEngines.methodLabel}:</span>
                   <p className="leading-relaxed text-muted-foreground">{e.method}</p>

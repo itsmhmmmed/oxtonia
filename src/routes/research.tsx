@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Contact } from "@/components/landing/Contact";
 import { PageShell, PlatformHero } from "@/components/landing/PageShell";
+import { PlatformDiagram } from "@/components/landing/LandingVisuals";
+import { ResearchContributionIllustration } from "@/components/landing/SectionIllustrations";
 import { Heading, Section } from "@/components/landing/Trace";
 import { useLang } from "@/lib/i18n";
 
@@ -41,6 +43,8 @@ function ResearchPage() {
       <Section id="capabilities" label={p.pillarsLabel}>
         <Heading>{p.pillarsTitle}</Heading>
         <p className="mt-6 max-w-[68ch] leading-relaxed text-muted-foreground">{p.pillarsIntro}</p>
+        <PlatformDiagram platform="research" />
+        <ResearchContributionIllustration />
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {p.pillars.map((item) => (
             <div key={item.title} className="rounded-xl border border-border bg-card p-6">

@@ -77,7 +77,6 @@
   --primary-hover: #828fff;
   --primary-pressed: #5e69d1;
   --on-primary: #ffffff;
-
   --background: var(--canvas);
   --foreground: var(--ink);
   --card: var(--surface-1);
@@ -100,6 +99,23 @@
   --radius: 8px;
 }
 
+[data-theme="light"] {
+  color-scheme: light;
+
+  --canvas: #f4f5f9;
+  --surface-1: #ffffff;
+  --surface-2: #eceef5;
+  --hairline: rgba(25, 28, 45, 0.1);
+  --hairline-strong: rgba(25, 28, 45, 0.18);
+  --ink: #191a24;
+  --ink-muted: #4c4f5d;
+  --ink-subtle: #6f7381;
+  --primary: #505ec5;
+  --primary-hover: #414eaa;
+  --primary-pressed: #394698;
+  --on-primary: #ffffff;
+}
+
 @layer base {
   * {
     border-color: var(--border);
@@ -108,7 +124,6 @@
 
   html {
     scroll-behavior: smooth;
-    color-scheme: dark;
     font-size: 16px;
   }
 

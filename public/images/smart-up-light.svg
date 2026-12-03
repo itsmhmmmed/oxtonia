@@ -1,0 +1,14 @@
+<svg viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="600" fill="#f4f5f9"/>
+  <g stroke="#536080" stroke-opacity="0.2">
+    <path d="M460 470H1080M460 370H1080M460 270H1080M460 170H1080"/>
+  </g>
+  <path d="M480 440L630 370L770 290L940 160" stroke="#4c58b9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M480 440L630 370L770 290L940 160V470H480Z" fill="#4c58b9" fill-opacity="0.12"/>
+  <g fill="#e5e9f4" stroke="#4c58b9" stroke-width="2">
+    <circle cx="480" cy="440" r="10"/>
+    <circle cx="630" cy="370" r="10"/>
+    <circle cx="770" cy="290" r="10"/>
+    <circle cx="940" cy="160" r="12" fill="#4c58b9"/>
+  </g>
+</svg>

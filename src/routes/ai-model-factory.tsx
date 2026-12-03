@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Contact } from "@/components/landing/Contact";
 import { Science } from "@/components/landing/GovernanceSections";
 import { PageShell, PlatformHero } from "@/components/landing/PageShell";
+import { FactoryConnectionsIllustration } from "@/components/landing/SectionIllustrations";
 import { Labs } from "@/components/landing/Sections";
 import { Heading, Section } from "@/components/landing/Trace";
 import { PLATFORM_ROUTES, useLang } from "@/lib/i18n";
@@ -41,11 +42,12 @@ function AIModelFactoryPage() {
         imageSrc="/images/ai-model-factory.svg"
         imageAlt={p.imageAlt}
       />
-      <Labs />
+      <Labs showPlatformDiagram />
       <Science />
       <Section id="ecosystem" label={p.connectedLabel}>
         <Heading>{p.connectedTitle}</Heading>
         <p className="mt-6 max-w-[62ch] text-muted-foreground">{p.connectedIntro}</p>
+        <FactoryConnectionsIllustration />
         <div className="mt-12 grid gap-4 md:grid-cols-2">
           {connectedPlatforms.map((route, index) => {
             const uni = t.ecosystem.universities[index + 1];

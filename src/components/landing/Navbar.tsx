@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Menu, X } from "lucide-react";
+import { Menu, Moon, Sun, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PLATFORM_ROUTES, useLang, type Dict, type Lang } from "@/lib/i18n";
+import { useTheme } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 import { Logo } from "./Logo";
 import { COLUMN } from "./Trace";
@@ -37,6 +38,26 @@ function LangToggle() {
         </button>
       ))}
     </div>
+  );
+}
+
+function ThemeToggle() {
+  const { theme, toggleTheme } = useTheme();
+  const { t } = useLang();
+  const label = theme === "dark" ? t.meta.themeToLight : t.meta.themeToDark;
+  const Icon = theme === "dark" ? Sun : Moon;
+
+  return (
+    <button
+      type="button"
+      onClick={toggleTheme}
+      aria-label={label}
+      title={label}
+      aria-pressed={theme === "light"}
+      className="inline-flex h-8 w-9 cursor-pointer items-center justify-center rounded-lg border border-border bg-card text-muted-foreground transition-colors duration-200 hover:text-foreground"
+    >
+      <Icon aria-hidden="true" className="h-4 w-4" />
+    </button>
   );
 }
 
@@ -87,6 +108,7 @@ export function Navbar() {
 
         <div className="flex shrink-0 items-center gap-3">
           <LangToggle />
+          <ThemeToggle />
           <Button asChild variant="primary" size="sm" className="hidden sm:inline-flex">
             <a href="#contact">{t.nav.contact}</a>
           </Button>

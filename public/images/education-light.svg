@@ -1,0 +1,19 @@
+<svg viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="600" fill="#f4f5f9"/>
+  <g stroke="#536080" stroke-opacity="0.5" fill="#e5e9f4">
+    <rect x="520" y="130" width="480" height="72" rx="12"/>
+    <rect x="560" y="244" width="480" height="72" rx="12"/>
+    <rect x="600" y="358" width="480" height="72" rx="12"/>
+  </g>
+  <g stroke="#4c58b9" stroke-width="2">
+    <path d="M470 166H520M470 280H560M470 394H600M470 166V394"/>
+  </g>
+  <g fill="#4c58b9">
+    <circle cx="470" cy="166" r="7"/>
+    <circle cx="470" cy="280" r="7"/>
+    <circle cx="470" cy="394" r="7"/>
+  </g>
+  <g stroke="#536080" stroke-opacity="0.72" stroke-width="2" stroke-linecap="round">
+    <path d="M560 166H760M600 280H830M640 394H890"/>
+  </g>
+</svg>

@@ -1,4 +1,8 @@
 import { useLang } from "@/lib/i18n";
+import {
+  EthicalDecisionIllustration,
+  SovereigntyIllustration,
+} from "./SectionIllustrations";
 import { Heading, Section } from "./Trace";
 
 const LOOP_POINTS = [
@@ -73,10 +77,17 @@ export function Science() {
       {/* Simple method table */}
       <div className="mt-12">
         <div className="rounded-xl border border-border bg-card p-6 md:p-8">
-          <caption className="mb-6 block text-left text-2xl leading-[1.15] tracking-[-1px] text-foreground">
+          <h3
+            id="science-methods-title"
+            className="mb-6 text-left text-2xl leading-[1.15] tracking-[-1px] text-foreground"
+          >
             {s.tableTitle}
-          </caption>
-          <div className="grid md:grid-cols-3" role="table">
+          </h3>
+          <div
+            className="grid md:grid-cols-3"
+            role="table"
+            aria-labelledby="science-methods-title"
+          >
             {/* Header */}
             <div className="col-span-3 hidden border-b border-border pb-3 md:grid md:grid-cols-3" role="row">
               {s.columns.map((column) => (
@@ -128,6 +139,7 @@ export function Ethics() {
           <p className="mt-6 max-w-[68ch] leading-relaxed text-muted-foreground">
             {e.intro}
           </p>
+          <EthicalDecisionIllustration />
         </div>
         <div className="space-y-4">
           {e.items.map((item) => (
@@ -156,6 +168,7 @@ export function Sovereignty() {
         <Heading>{s.title}</Heading>
         <p className="mt-6 max-w-[72ch] leading-relaxed text-muted-foreground">{s.intro}</p>
       </div>
+      <SovereigntyIllustration />
       <dl className="mt-12 grid gap-4 md:grid-cols-3">
         {s.items.map((item) => (
           <div

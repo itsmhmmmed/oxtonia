@@ -12,6 +12,7 @@ import { useEffect, useMemo, useState, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { LangContext, dictionaries, type Lang } from "../lib/i18n";
+import { ThemeContext, type Theme } from "../lib/theme";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -127,17 +128,47 @@ function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const [lang, setLang] = useState<Lang>("fr");
   const langValue = useMemo(() => ({ lang, setLang, t: dictionaries[lang] }), [lang]);
+  const [theme, setTheme] = useState<Theme>("dark");
+  const themeValue = useMemo(
+    () => ({
+      theme,
+      toggleTheme: () => setTheme((current) => (current === "dark" ? "light" : "dark")),
+    }),
+    [theme],
+  );
+  const [themeReady, setThemeReady] = useState(false);
 
   useEffect(() => {
     document.documentElement.lang = lang;
   }, [lang]);
 
+  useEffect(() => {
+    const storedTheme = window.localStorage.getItem("oxtonia-theme");
+    const initialTheme: Theme = storedTheme === "light" ? "light" : "dark";
+    setTheme(initialTheme);
+    document.documentElement.dataset.theme = initialTheme;
+    document.documentElement.style.colorScheme = initialTheme;
+    setThemeReady(true);
+  }, []);
+
+  useEffect(() => {
+    if (!themeReady) return;
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme;
+    window.localStorage.setItem("oxtonia-theme", theme);
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", theme === "light" ? "#f4f5f9" : "#010102");
+  }, [theme, themeReady]);
+
   return (
     <QueryClientProvider client={queryClient}>
-      <LangContext.Provider value={langValue}>
-        {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-        <Outlet />
-      </LangContext.Provider>
+      <ThemeContext.Provider value={themeValue}>
+        <LangContext.Provider value={langValue}>
+          {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+          <Outlet />
+        </LangContext.Provider>
+      </ThemeContext.Provider>
     </QueryClientProvider>
   );
 }

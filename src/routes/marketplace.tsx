@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Contact } from "@/components/landing/Contact";
 import { PageShell, PlatformHero } from "@/components/landing/PageShell";
+import { PlatformDiagram } from "@/components/landing/LandingVisuals";
+import { MarketplaceBridgeIllustration } from "@/components/landing/SectionIllustrations";
 import { Heading, Section } from "@/components/landing/Trace";
 import { useLang } from "@/lib/i18n";
 
@@ -40,6 +42,7 @@ function MarketplacePage() {
 
       <Section id="delivery" label={p.modesLabel}>
         <Heading>{p.modesTitle}</Heading>
+        <PlatformDiagram platform="marketplace" />
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {p.modes.map((mode) => (
             <article
@@ -56,6 +59,7 @@ function MarketplacePage() {
       <Section id="bridge" label={p.bridgeLabel}>
         <Heading>{p.bridgeTitle}</Heading>
         <p className="mt-6 max-w-[68ch] leading-relaxed text-muted-foreground">{p.bridgeIntro}</p>
+        <MarketplaceBridgeIllustration />
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {p.bridgeCards.map((card) => (
             <div key={card.title} className="rounded-xl border border-border bg-card p-6">

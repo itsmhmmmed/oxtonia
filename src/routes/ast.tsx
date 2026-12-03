@@ -1,6 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Contact } from "@/components/landing/Contact";
 import { PageShell, PlatformHero } from "@/components/landing/PageShell";
+import { PlatformDiagram } from "@/components/landing/LandingVisuals";
+import {
+  ASTAdoptionIllustration,
+  ASTComplementarityIllustration,
+} from "@/components/landing/SectionIllustrations";
 import { Heading, Section } from "@/components/landing/Trace";
 import { useLang } from "@/lib/i18n";
 
@@ -40,6 +45,8 @@ function AstPage() {
 
       <Section id="activities" label={p.activitiesLabel}>
         <Heading>{p.activitiesTitle}</Heading>
+        <PlatformDiagram platform="ast" />
+        <ASTAdoptionIllustration />
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {p.activities.map((item) => (
             <article
@@ -65,6 +72,7 @@ function AstPage() {
         <p className="mt-6 max-w-[68ch] leading-relaxed text-muted-foreground">
           {p.complementarityText}
         </p>
+        <ASTComplementarityIllustration />
       </Section>
 
       <Contact title={p.contactTitle} subtitle={p.contactSubtitle} />

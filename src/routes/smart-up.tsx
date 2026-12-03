@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Contact } from "@/components/landing/Contact";
 import { PageShell, PlatformHero } from "@/components/landing/PageShell";
+import { PlatformDiagram } from "@/components/landing/LandingVisuals";
+import { SmartUpJourneyIllustration } from "@/components/landing/SectionIllustrations";
 import { Heading, Section } from "@/components/landing/Trace";
 import { useLang } from "@/lib/i18n";
 
@@ -40,6 +42,7 @@ function SmartUpPage() {
 
       <Section id="capabilities" label={p.capabilitiesLabel}>
         <Heading>{p.capabilitiesTitle}</Heading>
+        <PlatformDiagram platform="smartUp" />
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           {p.capabilities.map((item) => (
             <article
@@ -56,6 +59,7 @@ function SmartUpPage() {
       <Section id="synergies" label={p.networkLabel}>
         <Heading>{p.networkTitle}</Heading>
         <p className="mt-6 max-w-[68ch] leading-relaxed text-muted-foreground">{p.networkText}</p>
+        <SmartUpJourneyIllustration />
         <p className="mt-6 max-w-[68ch] rounded-xl border border-border bg-card p-6 text-sm leading-relaxed text-muted-foreground">
           {p.caveat}
         </p>

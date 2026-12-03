@@ -66,7 +66,7 @@ export function Heading({ children, className }: { children: ReactNode; classNam
   return (
     <h2
       className={cn(
-        "max-w-4xl text-[2.25rem] leading-[1.05] tracking-[-1.5px] text-foreground md:text-[3rem] md:tracking-[-2px]",
+        "max-w-4xl break-words text-[2.25rem] leading-[1.05] tracking-[-1.5px] text-foreground md:text-[3rem] md:tracking-[-2px]",
         className,
       )}
     >

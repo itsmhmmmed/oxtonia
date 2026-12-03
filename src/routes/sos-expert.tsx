@@ -3,6 +3,7 @@ import { Contact } from "@/components/landing/Contact";
 import { Ethics, Sovereignty } from "@/components/landing/GovernanceSections";
 import { PageShell, PlatformHero } from "@/components/landing/PageShell";
 import { SosExpert } from "@/components/landing/Sections";
+import { SosStatusIllustration } from "@/components/landing/SosExpertVisuals";
 import { Heading, Section } from "@/components/landing/Trace";
 import { useLang } from "@/lib/i18n";
 
@@ -43,8 +44,9 @@ function SosExpertPage() {
       <Section id="statuses" label={p.statusesLabel}>
         <Heading>{p.statusesTitle}</Heading>
         <dl className="mt-12 grid gap-4 md:grid-cols-3">
-          {p.statuses.map((item) => (
+          {p.statuses.map((item, index) => (
             <div key={item.code} className="rounded-xl border border-border bg-card p-6">
+              <SosStatusIllustration index={index} />
               <dt className="font-mono text-sm font-medium text-primary-hover">{item.code}</dt>
               <dd className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.text}</dd>
             </div>

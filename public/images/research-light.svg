@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="600" fill="#f4f5f9"/>
+  <g stroke="#4c58b9" stroke-opacity="0.72" stroke-width="1.5">
+    <path d="M520 340C520 200 650 120 790 120C930 120 1050 210 1050 320C1050 430 930 490 790 490C650 490 520 440 520 340Z"/>
+    <path d="M590 320C590 230 680 180 790 180C900 180 980 240 980 315C980 390 900 440 790 440C680 440 590 400 590 320Z" stroke-opacity="0.44"/>
+  </g>
+  <g stroke="#536080" stroke-opacity="0.48">
+    <path d="M520 340L790 120M790 120L1050 320M1050 320L790 490M790 490L520 340"/>
+  </g>
+  <g fill="#e5e9f4" stroke="#4c58b9" stroke-width="2">
+    <circle cx="520" cy="340" r="14"/>
+    <circle cx="790" cy="120" r="14"/>
+    <circle cx="1050" cy="320" r="14"/>
+    <circle cx="790" cy="490" r="14"/>
+    <circle cx="790" cy="310" r="22" fill="#4c58b9" fill-opacity="0.2"/>
+  </g>
+</svg>
