@@ -6,15 +6,15 @@ import { cn } from "@/lib/utils";
 import { LAB_GLYPHS } from "./LabGlyphs";
 import { Heading, Section } from "./Trace";
 
-const PLATFORM_ART: Record<PlatformNavKey, string> = {
-  aiModelFactory: "/images/ai-model-factory.svg",
-  sosExpert: "/images/sos-expert.svg",
-  marketplace: "/images/marketplace.svg",
-  research: "/images/research.svg",
-  education: "/images/education.svg",
-  edge: "/images/edge-tiny.svg",
-  smartUp: "/images/smart-up.svg",
-  ast: "/images/ast.svg",
+const PLATFORM_ART: Record<PlatformNavKey, { src: string; offset: string }> = {
+  aiModelFactory: { src: "/images/ai-model-factory.svg", offset: "" },
+  sosExpert: { src: "/images/sos-expert.svg", offset: "-translate-x-[13%]" },
+  marketplace: { src: "/images/marketplace.svg", offset: "-translate-x-[16%]" },
+  research: { src: "/images/research.svg", offset: "-translate-x-[15%]" },
+  education: { src: "/images/education.svg", offset: "-translate-x-[17%]" },
+  edge: { src: "/images/edge-tiny.svg", offset: "-translate-x-[16%]" },
+  smartUp: { src: "/images/smart-up.svg", offset: "-translate-x-[9%]" },
+  ast: { src: "/images/ast.svg", offset: "-translate-x-[15%]" },
 };
 
 /* Problem — a plain text block */
@@ -372,11 +372,14 @@ export function Ecosystem() {
                     className="mb-6 aspect-[2.4/1] overflow-hidden rounded-lg border border-border bg-card"
                   >
                     <img
-                      src={artwork}
+                      src={artwork.src}
                       alt=""
                       loading="lazy"
                       decoding="async"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04] group-focus-visible:scale-[1.04] motion-reduce:scale-100 motion-reduce:transition-none"
+                      className={cn(
+                        "h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04] group-focus-visible:scale-[1.04] motion-reduce:scale-100 motion-reduce:transition-none",
+                        artwork.offset,
+                      )}
                     />
                   </div>
                 )}
