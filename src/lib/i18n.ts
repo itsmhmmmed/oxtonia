@@ -779,44 +779,6 @@ const fr = {
       ],
       caveat:
         "L’existence d’outils d’assistance documentaire ne remplace pas l’évaluation par les pairs ni les décisions des responsables éditoriaux et scientifiques.",
-      heritageLabel: "Patrimoine scientifique illustré (Annexe C)",
-      heritageTitle: "Exemples de publications attribuables citées dans la monographie",
-      heritageIntro:
-        "Ces quatre travaux associés à l’équipe du Pr. Abdellah Azmani illustrent des orientations méthodologiques étudiées. Leur présence ne signifie pas qu’une implémentation correspondante est intégrée ou commercialisée dans la plateforme.",
-      publications: [
-        {
-          ref: "[16]",
-          title:
-            "Specification-Driven Synthetic Tabular Data Generation for System Validation and Management Decision Support",
-          authors: "Boukhryss, M. S., Lechhab Ouadrassi, N., Azmani, A., & Jebari Hassani, K.",
-          venue: "Journal of System and Management Sciences, 16(1), 37–55 (2026)",
-          scope: "Génération de données tabulaires synthétiques guidée par spécifications et contraintes (Data Lab).",
-        },
-        {
-          ref: "[35]",
-          title:
-            "Symbiotic Combination of a Bayesian Network and Fuzzy Logic to Quantify the QoS in a VANET: Application in Logistic 4.0",
-          authors: "Khalfaoui, H., Azmani, A., Farchane, A., & Safi, S.",
-          venue: "Computers, 12(2), Article 40 (2023)",
-          scope: "Combinaison explicite réseau bayésien et logique floue pour la qualité de service sous incertitude.",
-        },
-        {
-          ref: "[36]",
-          title:
-            "Using a Fuzzy-Bayesian Approach for Predictive Analysis of Delivery Delay Risk",
-          authors: "El Bouhadi, O., Azmani, M., Azmani, A., & Atik el ftouh, M.",
-          venue: "IJACSA, 13(7) (2022)",
-          scope: "Analyse prédictive des risques de retard de livraison et interprétation de scénarios.",
-        },
-        {
-          ref: "[57]",
-          title:
-            "The Using Bayesian Networks and Fuzzy Logic to Predict Warehouse Planning Disruption Risks",
-          authors: "Kerouich, A., Azmani, A., & Azmani, M.",
-          venue: "ITEGAM-JETIA, 11(53), 112–121 (2025)",
-          scope: "Articulation entre facteurs de risque opérationnels et raisonnement probabiliste–flou.",
-        },
-      ],
       contactTitle: "Proposer une collaboration de recherche",
       contactSubtitle:
         "Écrivez-nous pour explorer un partenariat scientifique, une publication ou un projet commun.",
@@ -1801,44 +1763,6 @@ const en: Dict = {
       ],
       caveat:
         "Document-assistance tools never replace peer review or the decisions of editorial and scientific leads.",
-      heritageLabel: "Illustrated scientific heritage (Annex C)",
-      heritageTitle: "Example attributable publications cited in the monograph",
-      heritageIntro:
-        "These four works associated with Prof. Abdellah Azmani's team illustrate methodological directions studied. Their inclusion does not mean a corresponding implementation is integrated or commercialised on the platform.",
-      publications: [
-        {
-          ref: "[16]",
-          title:
-            "Specification-Driven Synthetic Tabular Data Generation for System Validation and Management Decision Support",
-          authors: "Boukhryss, M. S., Lechhab Ouadrassi, N., Azmani, A., & Jebari Hassani, K.",
-          venue: "Journal of System and Management Sciences, 16(1), 37–55 (2026)",
-          scope: "Specification- and constraint-driven synthetic tabular data generation (Data Lab).",
-        },
-        {
-          ref: "[35]",
-          title:
-            "Symbiotic Combination of a Bayesian Network and Fuzzy Logic to Quantify the QoS in a VANET: Application in Logistic 4.0",
-          authors: "Khalfaoui, H., Azmani, A., Farchane, A., & Safi, S.",
-          venue: "Computers, 12(2), Article 40 (2023)",
-          scope: "Explicit combination of Bayesian network and fuzzy logic for QoS under uncertainty.",
-        },
-        {
-          ref: "[36]",
-          title:
-            "Using a Fuzzy-Bayesian Approach for Predictive Analysis of Delivery Delay Risk",
-          authors: "El Bouhadi, O., Azmani, M., Azmani, A., & Atik el ftouh, M.",
-          venue: "IJACSA, 13(7) (2022)",
-          scope: "Predictive analysis of delivery delay risks and scenario interpretation.",
-        },
-        {
-          ref: "[57]",
-          title:
-            "The Using Bayesian Networks and Fuzzy Logic to Predict Warehouse Planning Disruption Risks",
-          authors: "Kerouich, A., Azmani, A., & Azmani, M.",
-          venue: "ITEGAM-JETIA, 11(53), 112–121 (2025)",
-          scope: "Linking operational risk factors with fuzzy-Bayesian reasoning.",
-        },
-      ],
       contactTitle: "Propose a research collaboration",
       contactSubtitle:
         "Write to us to explore a scientific partnership, publication or joint project.",

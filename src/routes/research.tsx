@@ -52,31 +52,6 @@ function ResearchPage() {
         <p className="mt-8 max-w-[68ch] text-sm leading-relaxed text-subtle">{p.caveat}</p>
       </Section>
 
-      <Section id="publications" label={p.heritageLabel}>
-        <Heading>{p.heritageTitle}</Heading>
-        <p className="mt-6 max-w-[68ch] leading-relaxed text-muted-foreground">
-          {p.heritageIntro}
-        </p>
-        <div className="mt-12 grid gap-4 md:grid-cols-2">
-          {p.publications.map((pub) => (
-            <article
-              key={pub.ref}
-              className="rounded-xl border border-border bg-card p-6 transition-colors duration-200 hover:border-[var(--hairline-strong)] hover:bg-secondary"
-            >
-              <span className="font-mono text-xs text-primary-hover">{pub.ref}</span>
-              <h3 className="mt-2 text-base font-medium leading-snug text-foreground">
-                {pub.title}
-              </h3>
-              <p className="mt-2 text-sm text-muted-foreground">{pub.authors}</p>
-              <p className="mt-1 font-mono text-xs text-subtle">{pub.venue}</p>
-              <p className="mt-4 border-t border-border pt-3 text-xs leading-relaxed text-muted-foreground">
-                {pub.scope}
-              </p>
-            </article>
-          ))}
-        </div>
-      </Section>
-
       <Contact title={p.contactTitle} subtitle={p.contactSubtitle} />
     </PageShell>
   );
